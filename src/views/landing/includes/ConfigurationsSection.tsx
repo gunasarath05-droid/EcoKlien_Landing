@@ -13,19 +13,16 @@ export default function ConfigurationsSection() {
   const { configurations: t } = useMessages(landingMessages);
   const configs = [
     {
-      version: "ECOKlien V1",
       ...t.items.v1,
       image: images.product.product3,
       link: "/products/biomedical-liquid-waste-treatment-system",
     },
     {
-      version: "ECOKlien V2",
       ...t.items.v2,
       image: images.product.product1,
       link: "/products/hospital-effluent-treatment-systems",
     },
     {
-      version: "ECOKlien V3",
       ...t.items.v3,
       image: images.product.product2,
       link: "/products/biomedical-liquid-waste-disinfection-system",
@@ -107,7 +104,7 @@ export default function ConfigurationsSection() {
               className="bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-[10px] border border-white/[0.18] rounded-[24px] p-3 sm:p-3.5 flex flex-col justify-between group hover:border-white/35 transition-all duration-300 shadow-xl cursor-default"
             >
               <div className="flex flex-col flex-1">
-                {/* Image Container with Floating Badge, Overlay Title and Arrow Button */}
+                {/* Image Container with Overlay Title and Arrow Button */}
                 <div className="relative w-full h-[260px] sm:h-[300px] rounded-[14px] overflow-hidden mb-6 shrink-0">
                   <Image
                     src={item.image}
@@ -117,13 +114,6 @@ export default function ConfigurationsSection() {
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
                     priority={idx === 0}
                   />
-
-                  {/* Top-Right Pill Badge: Configuration Version */}
-                  <div className="absolute top-4 end-4 z-10">
-                    <span className="px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-white font-mono text-[11px] font-semibold tracking-wider uppercase">
-                      {item.version}
-                    </span>
-                  </div>
 
                   {/* Bottom Gradient Overlay for text readability */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent pointer-events-none" />

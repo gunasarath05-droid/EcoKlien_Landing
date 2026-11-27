@@ -2,7 +2,7 @@ import type { GalleryTranslations } from "../../gallery";
 
 /**
  * Arabic gallery translations: text fields only, keyed by `id` (see src/i18n/README.md).
- * Images, links, versions and category values come from src/data/gallery.ts.
+ * Images, links and category values come from src/data/gallery.ts.
  * Event names that are proper nouns (Medlab Middle East, certificate show names) stay as written.
  */
 
@@ -11,7 +11,7 @@ export const productGallery: GalleryTranslations["productGallery"] = [
     id: "v1",
     title: "أنظمة معالجة النفايات الطبية الحيوية السائلة",
     subtitle: "نظام عند نقطة المصدر",
-    filterLabel: "المعالجة الطبية الحيوية (V1)",
+    filterLabel: "المعالجة الطبية الحيوية",
     description:
       "لمصادر النفايات الطبية الحيوية السائلة الأصغر حجمًا أو اللامركزية. مفاعل كهروكيميائي مدمج في الموقع يقرّب المعالجة من مكان توليد النفايات.",
     designedFor: "المختبرات • مناطق الإجراءات الطبية • المنشآت الصحية الصغيرة",
@@ -52,7 +52,7 @@ export const productGallery: GalleryTranslations["productGallery"] = [
     id: "v2",
     title: "أنظمة معالجة مياه الصرف في المستشفيات",
     subtitle: "معالجة لامركزية داخل المنشأة",
-    filterLabel: "مياه الصرف في المستشفيات (V2)",
+    filterLabel: "مياه الصرف في المستشفيات",
     description:
       "لأحجام أكبر وأكثر استمرارية من مياه الصرف. بنية كهروكيميائية معيارية مصمّمة للتكامل مباشرةً مع شبكة صرف المياه في المنشآت الصحية.",
     designedFor: "المستشفيات • مراكز التشخيص • المجمّعات الصحية",
@@ -93,7 +93,7 @@ export const productGallery: GalleryTranslations["productGallery"] = [
     id: "v3",
     title: "نظام تطهير النفايات الطبية الحيوية السائلة",
     subtitle: "نظام عند نقطة المصدر",
-    filterLabel: "نظام التطهير (V3)",
+    filterLabel: "نظام التطهير",
     description:
       "تطهير كهروكيميائي كخطوة معالجة مستقلة أو كجزء من عملية أشمل لمعالجة مياه الصرف، يُحيّد مسببات الأمراض دون التعامل مع مواد كيميائية خطرة.",
     designedFor: "المستشفيات • المختبرات • المنشآت الصحية",

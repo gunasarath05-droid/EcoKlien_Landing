@@ -54,7 +54,7 @@ export default function ProductTreatmentFlowSection({
     }
   };
 
-  // Badges for Part 2: What It Treats
+  // Badges for Part 2: What ECOKlien Treats
   const streamBadges = [
     {
       id: "lab",

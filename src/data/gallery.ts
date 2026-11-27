@@ -18,7 +18,6 @@ export interface ProductViewItem {
 
 export interface ProductGalleryItem {
   id: string;
-  version: string;
   title: string;
   subtitle: string;
   description: string;
@@ -72,10 +71,9 @@ export interface EventItem {
 export const productGalleryItems: ProductGalleryItem[] = [
   {
     id: "v1",
-    version: "ECOKLIEN V1",
     title: "Biomedical Liquid Waste Treatment Systems",
     subtitle: "Point of Source System",
-    filterLabel: "Biomedical Treatment (V1)",
+    filterLabel: "Biomedical Treatment",
     description:
       "For smaller or decentralised biomedical liquid waste sources. Compact, on-site electrochemical reactor bringing treatment closer to where the waste is generated.",
     designedFor: "Laboratories • Procedure areas • Small healthcare facilities",
@@ -122,10 +120,9 @@ export const productGalleryItems: ProductGalleryItem[] = [
   },
   {
     id: "v2",
-    version: "ECOKLIEN V2",
     title: "Hospital Effluent Treatment Systems",
     subtitle: "Decentralised Facility Treatment",
-    filterLabel: "Hospital Effluent (V2)",
+    filterLabel: "Hospital Effluent",
     description:
       "For larger and more continuous wastewater volumes. Modular electrochemical architecture designed to integrate directly into healthcare facility wastewater plumbing.",
     designedFor: "Hospitals • Diagnostic centres • Healthcare campuses",
@@ -172,10 +169,9 @@ export const productGalleryItems: ProductGalleryItem[] = [
   },
   {
     id: "v3",
-    version: "ECOKLIEN V3",
     title: "Biomedical Liquid Waste Disinfection System",
     subtitle: "Point of Source System",
-    filterLabel: "Disinfection System (V3)",
+    filterLabel: "Disinfection System",
     description:
       "Electrochemical disinfection as a dedicated treatment step or as part of a broader wastewater treatment process, neutralizing pathogens without hazardous chemical handling.",
     designedFor: "Hospitals • Laboratories • Healthcare facilities",

@@ -14,7 +14,7 @@ interface ArticleRelatedSectionProps {
 }
 
 export default function ArticleRelatedSection({
-  currentSlug = "why-treatment-belongs-closer-to-the-source",
+  currentSlug = blogPosts[0].slug,
   posts = blogPosts,
 }: ArticleRelatedSectionProps) {
   const t = useMessages(blogMessages);

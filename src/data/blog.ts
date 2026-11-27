@@ -54,138 +54,11 @@ export interface BlogPostTranslation
 }
 
 export const blogPosts: BlogPost[] = [
-  {
-    slug: "why-treatment-belongs-closer-to-the-source",
-    title: "Why treatment belongs closer to the source",
-    readTime: "4 MIN READ",
-    category: "ON-SITE TREATMENT",
-    filterCategory: "Technology",
-    isFeatured: true,
-    excerpt:
-      "A practical look at biomedical liquid waste, the point of generation and the case for on-site treatment.",
-    image: "/assests/images/blog/why-treatment-belongs-closer-to-the-source.jpg",
-    content: {
-      leadParagraph:
-        "Biomedical liquid waste doesn't begin at a treatment plant. It begins where care, diagnosis and research happen.",
-      sections: [
-        {
-          id: "point-of-generation",
-          title: "Start at the point of generation",
-          paragraphs: [
-            "Healthcare facilities generate liquid waste across laboratories, diagnostic departments, surgical suites, and procedural rooms. By the time this waste reaches a remote facility STP or municipal drain, biological loads have multiplied, and risks of leakage or exposure during transport increase.",
-            "Point-of-source treatment tackles hazardous contaminants at origin — neutralizing infectious agents, denaturing pathogens, and aggregating solids before wastewater mixes with general sewer lines.",
-          ],
-        },
-        {
-          id: "electrochemical-approach",
-          title: "An electrochemical approach",
-          paragraphs: [
-            "ECOKlien uses a hybrid Primary Reactor and Secondary Reactor in a compact footprint. Rather than adding bulk chemical disinfectants that corrode infrastructure and create toxic byproducts, our in-situ treatment uses electrical potential to coagulate and oxidize contaminants rapidly.",
-            "Contaminants are destabilised into larger flocs that easily separate, leaving clear, sanitized effluent that complies with environmental standards.",
-          ],
-        },
-        {
-          id: "facility-assessment",
-          title: "Compact does not mean one-size-fits-all",
-          paragraphs: [
-            "A small laboratory sink has different hydraulic flow and contaminant characteristics than a central surgical theater washup. The ECOKlien platform is modular, allowing individual modules to be arrayed or sized specifically to the source volume.",
-            "Whether positioned directly beneath a laboratory discard sink or inside a departmental utility room, the footprint is designed around reality.",
-          ],
-        },
-        {
-          id: "before-discussion",
-          title: "Before the next conversation",
-          paragraphs: [
-            "A useful evaluation starts with understanding your facility's daily liquid volume and primary generation sources.",
-          ],
-        },
-      ],
-      calloutText: "Bring treatment closer to care. Build the approach around the waste.",
-      middleImage: {
-        src: images.productHeroBg || "/assests/images/landing/Hero.png",
-        alt: "ECOKlien On-Site System in Facility",
-        badge: "ECOKlien / ON-SITE SYSTEM",
-      },
-      checklist: [
-        {
-          title: "Map the sources",
-          description: "Identify departments and procedural areas producing bio-waste.",
-        },
-        {
-          title: "Understand the flow",
-          description: "Daily expected volumes and peak flow periods.",
-        },
-        {
-          title: "Space and utility",
-          description: "Determine installation point, power input and drain connections.",
-        },
-      ],
-    },
-  },
-  {
-    slug: "electrocoagulation-and-electro-oxidation-explained",
-    title: "Primary Reactor and Secondary Reactor, explained",
-    readTime: "4 MIN READ",
-    category: "TECHNOLOGY",
-    filterCategory: "Technology",
-    excerpt:
-      "Understanding the complementary stages inside a hybrid electrochemical treatment system.",
-    image: "/assests/images/blog/electrocoagulation-and-electro-oxidation-explained.jpg",
-  },
-  {
-    slug: "different-waste-streams-different-treatment-conversations",
-    title: "Different waste streams. Different treatment conversations.",
-    readTime: "4 MIN READ",
-    category: "BIOMEDICAL LIQUID WASTE",
-    filterCategory: "Applications",
-    excerpt:
-      "Why the source and composition of liquid waste matter when discussing a treatment approach.",
-    image: "/assests/images/blog/different-waste-streams-different-treatment-conversations.jpg",
-  },
-  {
-    slug: "what-to-prepare-before-a-facility-assessment",
-    title: "What to prepare before a facility assessment",
-    readTime: "4 MIN READ",
-    category: "FACILITY PLANNING",
-    filterCategory: "Facility planning",
-    excerpt:
-      "Wastewater volumes, available space and operating needs: the starting points for a useful discussion.",
-    image: "/assests/images/blog/what-to-prepare-before-a-facility-assessment.jpg",
-  },
-  {
-    slug: "one-platform-three-ways-to-deploy-it",
-    title: "One platform, three ways to deploy it",
-    readTime: "4 MIN READ",
-    category: "SYSTEMS",
-    filterCategory: "Technology",
-    excerpt:
-      "Point-of-source treatment, hospital effluent treatment and dedicated disinfection in context.",
-    image: "/assests/images/blog/one-platform-three-ways-to-deploy-it.jpg",
-  },
-  {
-    slug: "the-role-of-separation-in-liquid-waste-treatment",
-    title: "The role of separation in liquid waste treatment",
-    readTime: "3 MIN READ",
-    category: "TECHNOLOGY",
-    filterCategory: "Technology",
-    excerpt:
-      "How separating aggregated contaminants fits into the wider treatment pathway.",
-    image: "/assests/images/blog/the-role-of-separation-in-liquid-waste-treatment.jpg",
-  },
-  {
-    slug: "designing-around-care-and-science",
-    title: "Designing around care and science",
-    readTime: "4 MIN READ",
-    category: "APPLICATIONS",
-    filterCategory: "Applications",
-    excerpt:
-      "Compact, modular engineering for healthcare facilities and laboratories that cannot stand still.",
-    image: "/assests/images/blog/designing-around-care-and-science.jpg",
-  },
-  // Posts below are seeded from the ecoklien.com blog (/the-biomedical-blog/), newest first.
+  // Posts from the ecoklien.com blog (/the-biomedical-blog/), newest first.
   {
     slug: "a-paradox-of-plenty-water-scarcity-in-nepal",
     title: "A Paradox of Plenty – Water Scarcity in Nepal",
+    isFeatured: true,
     readTime: "4 MIN READ",
     category: "WATER SCARCITY",
     filterCategory: "Applications",
@@ -301,7 +174,7 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "ECOKlien advance hybrid wastewater treatment systems utilize chemical free and microbe free treatment methods and physical disinfection techniques to ensure the removal of harmful pathogens and antimicrobial compounds. With a chemical free approach, ECOKlien minimizes the risk of AMR in treated fluid.",
             "Unlike traditional treatment plants, ECOKlien not only treats the wastewater, but also disinfects it to the point where it’s completely safe to be discharged into the environment, or even reused. The system is meticulously designed to meet and exceed stringent regulatory requirements.",
-            "An added benefit of the ECOKlien Biomedical Liquid Waste Treatment System is that it is a completely automated treatment at source system. The plug and play system can be placed at the point of waste generation for immediate treatment, eliminating the hazards involved in the transportation of infectious liquid waste. The issues of noise and odor are also efficiently tackled to ensure an undisturbed healthcare environment."
+            "An added benefit of the ECOKlien Biomedical Liquid Waste Treatment System is that it is a completely automated treatment at source system. The plug and play system can be placed at the point of waste generation for immediate treatment, eliminating the hazards involved in the transportation of infectious liquid waste. The issues of noise and odour are also efficiently tackled to ensure an undisturbed healthcare environment."
           ]
         },
         {
@@ -341,7 +214,7 @@ export const blogPosts: BlogPost[] = [
           title: "The Stereotype",
           paragraphs: [
             "The prevailing mindset regarding treated water often revolves around the belief that any water subject to treatment, especially reclaimed water, remains unsuitable for reuse due to perceived contamination. Biomedical liquid waste, often deemed infectious, intensifies these apprehensions. The public perception of it being synonymous with unclean, infectious, or “dirty” water. This stereotype holds back efforts toward sustainability and water conservation overlooking the meticulous treatment processes employed by advanced systems.",
-            "There are a few valid concerns due to certain facilities that use outdated technologies or subpar wastewater treatment methods, contributing to the negative stereotype surrounding reclaimed water. Instances of inadequately treated water being released into the environment reinforce this perception, along with the output having an unpleasant color and odor.",
+            "There are a few valid concerns due to certain facilities that use outdated technologies or subpar wastewater treatment methods, contributing to the negative stereotype surrounding reclaimed water. Instances of inadequately treated water being released into the environment reinforce this perception, along with the output having an unpleasant color and odour.",
             "However, ECOKlien is actively challenging the public’s belief by delivering treated water outputs of exceptional quality and safety."
           ]
         },
@@ -350,9 +223,9 @@ export const blogPosts: BlogPost[] = [
           title: "Challenging the Perception of Biomedical Liquid Waste",
           paragraphs: [
             "ECOKlien’s Biomedical Liquid Waste Treatment System ([BML](/products/biomedical-liquid-waste-treatment-system)) stands out for its ability to not only disinfect but also treat hazardous liquid waste without the addition of harmful chemicals or microbes. With advanced innovative technology, we ensure that the treated water undergoes rigorous filtration, disinfection, and purification, resulting in an output that surpasses stringent quality standards.",
-            "Contrary to the stereotype, the output from ECOKlien’s system is crystal clear, odorless, and thoroughly disinfected, meeting the highest water quality standards for reuse or safe discharge.",
+            "Contrary to the stereotype, the output from ECOKlien’s system is crystal clear, odourless, and thoroughly disinfected, meeting the highest water quality standards for reuse or safe discharge.",
             "By challenging the stereotype of treated water being inferior, ECOKlien aims to reshape perceptions and promote awareness. The outputs are proven to meet and exceed regulatory guidelines, demonstrating that reclaimed water, when treated with advanced technologies, is a reliable resource that can be safely reused across various applications. By showcasing the high-quality outputs and emphasizing the safety of treated water, ECOKlien aims to transform the narrative around reclaimed water, encouraging its acceptance as a viable resource for various purposes.",
-            "To conclude, ECOKlien’s commitment to delivering treated water of impeccable quality challenges the stereotype that treated water is synonymous with dirty or unusable water. Through advanced technology wastewater treatment system and stringent processes, ECOKlien not only produces safe, clear, and odorless water but also plays a crucial role in altering perceptions, advocating for the acceptance and utilization of reclaimed water as a sustainable and valuable resource."
+            "To conclude, ECOKlien’s commitment to delivering treated water of impeccable quality challenges the stereotype that treated water is synonymous with dirty or unusable water. Through advanced technology wastewater treatment system and stringent processes, ECOKlien not only produces safe, clear, and odourless water but also plays a crucial role in altering perceptions, advocating for the acceptance and utilization of reclaimed water as a sustainable and valuable resource."
           ]
         }
       ]
@@ -629,7 +502,7 @@ export const blogPosts: BlogPost[] = [
           id: "citarum-river-indonesia",
           title: "Citarum River, Indonesia",
           paragraphs: [
-            "The Citarum is relied on by millions, but just the smell is enough to know the state of the river. A dense odor, dead animals and an unnatural color. Still, around [25 million](https://thediplomat.com/2018/04/indonesias-citarum-the-worlds-most-polluted-river/) people depend on it. A river with lead levels more than [1000 times the drinking water standards.](https://www.theguardian.com/global-development/2020/nov/02/rotten-river-life-on-one-of-the-worlds-most-polluted-waterways-photo-essay) From above, the river isn’t even visible, only waste and plastic. But underneath all that, it’s a mix of various toxic compounds from multiple sources."
+            "The Citarum is relied on by millions, but just the smell is enough to know the state of the river. A dense odour, dead animals and an unnatural color. Still, around [25 million](https://thediplomat.com/2018/04/indonesias-citarum-the-worlds-most-polluted-river/) people depend on it. A river with lead levels more than [1000 times the drinking water standards.](https://www.theguardian.com/global-development/2020/nov/02/rotten-river-life-on-one-of-the-worlds-most-polluted-waterways-photo-essay) From above, the river isn’t even visible, only waste and plastic. But underneath all that, it’s a mix of various toxic compounds from multiple sources."
           ]
         },
         {
@@ -723,7 +596,7 @@ export const blogPosts: BlogPost[] = [
           title: "Additional Benefits",
           paragraphs: [
             "• Chemical Free & Microbe Free: ECOKlien’s Biomedical Liquid Waste Treatment Systems do not require any addition of chemical or microbes for efficient treatment and output",
-            "• Odorless & Colorless: The output from ECOKlien’s Treatment systems are ideal for the healthcare industry considering its colorless and odorless nature.",
+            "• Odourless & Colorless: The output from ECOKlien’s Treatment systems are ideal for the healthcare industry considering its colorless and odourless nature.",
             "• Minimal Sludge Generation: Sludge is a byproduct of waste treatment. However, a reduced amount of sludge generation streamlines the process of waste management and disposal, making the process cleaner and more efficient with regards to the overall treatment, as well as cost."
           ]
         },
@@ -744,10 +617,10 @@ export const blogPosts: BlogPost[] = [
     readTime: "2 MIN READ",
     category: "RECLAIMED WATER",
     filterCategory: "Technology",
-    excerpt: "No odor, color, & for multiple non-potable uses.",
+    excerpt: "No odour, color, & for multiple non-potable uses.",
     image: "/assests/images/blog/redefining-hospital-and-biomedical-liquid-waste.jpg",
     content: {
-      leadParagraph: "In the healthcare and pharmaceutical industries, wastewater treatment is of utmost importance. Hospital and Biomedical Liquid Waste contain highly toxic compounds that demand precise and effective treatment to ensure safe and environmentally friendly disposal. This need for advanced wastewater treatment led to the development of a solution utilizing hybrid electrochemical technology. ECOKlien sets a new standard by rethinking wastewater treatment, producing reclaimed water that is free of odor and color, ideal for multiple non-potable uses.",
+      leadParagraph: "In the healthcare and pharmaceutical industries, wastewater treatment is of utmost importance. Hospital and Biomedical Liquid Waste contain highly toxic compounds that demand precise and effective treatment to ensure safe and environmentally friendly disposal. This need for advanced wastewater treatment led to the development of a solution utilizing hybrid electrochemical technology. ECOKlien sets a new standard by rethinking wastewater treatment, producing reclaimed water that is free of odour and color, ideal for multiple non-potable uses.",
       sections: [
         {
           id: "the-advantages-of-reclaimed-water-in-healthcare",

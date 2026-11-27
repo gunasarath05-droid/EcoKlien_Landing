@@ -56,8 +56,7 @@ export default function ProductGalleryGrid({
       .map((product) => {
         const matchesProduct =
           product.title.toLowerCase().includes(query) ||
-          product.subtitle.toLowerCase().includes(query) ||
-          product.version.toLowerCase().includes(query);
+          product.subtitle.toLowerCase().includes(query);
 
         if (matchesProduct) return product;
 
@@ -170,7 +169,7 @@ export default function ProductGalleryGrid({
                     <div className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 bg-[#00A859] shrink-0" />
                       <span className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#00A859] font-medium">
-                        {product.version} · {product.subtitle.toUpperCase()}
+                        ECOKLIEN · {product.subtitle.toUpperCase()}
                       </span>
                     </div>
                     <h2 className="text-[24px] sm:text-[28px] font-semibold text-[#0E291E] tracking-tight">
@@ -216,7 +215,7 @@ export default function ProductGalleryGrid({
                           openLightbox(
                             view.image,
                             view.title,
-                            `${product.version} / ${view.viewTag.toUpperCase()}`
+                            `ECOKLIEN / ${view.viewTag.toUpperCase()}`
                           )
                         }
                       >
@@ -245,7 +244,7 @@ export default function ProductGalleryGrid({
                         {/* Title & Description */}
                         <div className="space-y-1">
                           <div className="text-[10px] font-mono uppercase tracking-[0.14em] text-[#738479]">
-                            {product.version} / {view.viewTag}
+                            ECOKLIEN / {view.viewTag}
                           </div>
                           <div className="flex items-center justify-between text-[15.5px] sm:text-[16.5px] font-semibold text-[#0E291E] tracking-tight group-hover:text-[#00A859] transition-colors">
                             <span>{view.title}</span>

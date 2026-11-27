@@ -2,7 +2,7 @@ import type { GalleryTranslations } from "../../gallery";
 
 /**
  * Spanish gallery translations: text fields only, keyed by `id` (see src/i18n/README.md).
- * Images, links, versions and category values come from src/data/gallery.ts.
+ * Images, links and category values come from src/data/gallery.ts.
  * Event names that are proper nouns (Medlab Middle East, certificate show names) stay as written.
  */
 
@@ -11,7 +11,7 @@ export const productGallery: GalleryTranslations["productGallery"] = [
     id: "v1",
     title: "Sistemas de tratamiento de residuos líquidos biomédicos",
     subtitle: "Sistema en el punto de origen",
-    filterLabel: "Tratamiento biomédico (V1)",
+    filterLabel: "Tratamiento biomédico",
     description:
       "Para fuentes de residuos líquidos biomédicos más pequeñas o descentralizadas. Reactor electroquímico compacto in situ que acerca el tratamiento al lugar donde se generan los residuos.",
     designedFor: "Laboratorios • Áreas de procedimientos • Pequeños centros de salud",
@@ -55,7 +55,7 @@ export const productGallery: GalleryTranslations["productGallery"] = [
     id: "v2",
     title: "Sistemas de tratamiento de efluentes hospitalarios",
     subtitle: "Tratamiento descentralizado en la instalación",
-    filterLabel: "Efluentes hospitalarios (V2)",
+    filterLabel: "Efluentes hospitalarios",
     description:
       "Para volúmenes de aguas residuales mayores y más continuos. Arquitectura electroquímica modular diseñada para integrarse directamente en las tuberías de aguas residuales de los centros de salud.",
     designedFor: "Hospitales • Centros de diagnóstico • Complejos sanitarios",
@@ -101,7 +101,7 @@ export const productGallery: GalleryTranslations["productGallery"] = [
     id: "v3",
     title: "Sistema de desinfección de residuos líquidos biomédicos",
     subtitle: "Sistema en el punto de origen",
-    filterLabel: "Sistema de desinfección (V3)",
+    filterLabel: "Sistema de desinfección",
     description:
       "Desinfección electroquímica como etapa de tratamiento específica o como parte de un proceso más amplio de tratamiento de aguas residuales, que neutraliza los patógenos sin manipular productos químicos peligrosos.",
     designedFor: "Hospitales • Laboratorios • Centros de salud",
