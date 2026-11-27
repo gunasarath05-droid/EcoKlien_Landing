@@ -12,18 +12,16 @@ import {
   type OwnershipTypeValue,
 } from "@/data/contact";
 import { inputClass, labelClass, submitButtonClass } from "@/components/contact/formStyles";
-import { useMessages } from "@/i18n/LocaleProvider";
+import { useLocale, useMessages } from "@/i18n/LocaleProvider";
 import { contactMessages } from "@/i18n/messages/contact";
-import FormSuccess from "./FormSuccess";
+import PhoneField, { emptyPhone, isPhoneInvalid, type PhoneValue } from "@/components/contact/PhoneField";
+import FormSuccess from "@/components/contact/FormSuccess";
 
 type TextFieldKey =
   | "distributorName"
   | "territory"
   | "streetAddress"
   | "cityStateZip"
-  | "phone"
-  | "cell"
-  | "fax"
   | "website"
   | "email"
   | "yearInBusiness"
@@ -41,10 +39,13 @@ interface TextField {
 }
 
 /** Fields whose content is always Latin (numbers, URLs, IDs) stay left-to-right in Arabic. */
-const LTR_TYPES = new Set(["tel", "email", "url", "number"]);
+const LTR_TYPES = new Set(["email", "url", "number"]);
 const LTR_KEYS = new Set<TextFieldKey>(["cin", "gst", "pan", "msme"]);
 
-interface DealerFormData extends Record<TextFieldKey, string> {
+type PhoneKey = "phone" | "cell" | "fax";
+const PHONE_KEYS: PhoneKey[] = ["phone", "cell", "fax"];
+
+interface DealerFormData extends Record<TextFieldKey, string>, Record<PhoneKey, PhoneValue> {
   country: string;
   products: DealerProductValue;
   ownershipType: OwnershipTypeValue | "";
@@ -56,9 +57,9 @@ const emptyForm: DealerFormData = {
   streetAddress: "",
   cityStateZip: "",
   country: "",
-  phone: "",
-  cell: "",
-  fax: "",
+  phone: emptyPhone,
+  cell: emptyPhone,
+  fax: emptyPhone,
   website: "",
   email: "",
   yearInBusiness: "",
@@ -79,12 +80,20 @@ export default function ContactDealerSection() {
   const [formData, setFormData] = useState<DealerFormData>(emptyForm);
   const [humanCheck, setHumanCheck] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [validateSignal, setValidateSignal] = useState(0);
+  const { locale } = useLocale();
 
   const update = <K extends keyof DealerFormData>(key: K, value: DealerFormData[K]) =>
     setFormData((prev) => ({ ...prev, [key]: value }));
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const firstInvalid = PHONE_KEYS.find((key) => isPhoneInvalid(formData[key]));
+    if (firstInvalid) {
+      setValidateSignal((n) => n + 1);
+      document.getElementById(`dealer-${firstInvalid}`)?.focus();
+      return;
+    }
     setSubmitted(true);
   };
 
@@ -111,6 +120,22 @@ export default function ContactDealerSection() {
       </div>
     );
   };
+
+  const renderPhone = (key: PhoneKey, required?: boolean) => (
+    <PhoneField
+      key={key}
+      id={`dealer-${key}`}
+      label={dealer.fields[key]}
+      required={required}
+      value={formData[key]}
+      onChange={(value) => update(key, value)}
+      placeholder={dealer.fields[key]}
+      countryLabel={t.countryCode}
+      invalidMessage={t.phoneInvalid}
+      validateSignal={validateSignal}
+      locale={locale}
+    />
+  );
 
   return (
     <section id={dealerFormId} className="pb-16 md:pb-24 scroll-mt-24">
@@ -182,9 +207,9 @@ export default function ContactDealerSection() {
 
               {/* Phone / Cell / Fax */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-                {renderField({ key: "phone", required: true, type: "tel", autoComplete: "tel" })}
-                {renderField({ key: "cell", type: "tel" })}
-                {renderField({ key: "fax", type: "tel" })}
+                {renderPhone("phone", true)}
+                {renderPhone("cell")}
+                {renderPhone("fax")}
               </div>
 
               {/* Website / Email */}

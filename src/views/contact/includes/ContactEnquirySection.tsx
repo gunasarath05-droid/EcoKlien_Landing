@@ -1,33 +1,21 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
-import { LuArrowUpRight } from "react-icons/lu";
 import { images } from "@/data/images";
 import { contactEmails, contactPhones } from "@/data/contact";
-import { inputClass, labelClass, submitButtonClass } from "@/components/contact/formStyles";
 import { useMessages } from "@/i18n/LocaleProvider";
 import { contactMessages } from "@/i18n/messages/contact";
-import FormSuccess from "./FormSuccess";
-
-const emptyForm = { name: "", email: "", phone: "" };
+import EnquiryForm from "@/components/contact/EnquiryForm";
 
 export default function ContactEnquirySection() {
   const t = useMessages(contactMessages);
   const { card, enquiry } = t;
-  const [formData, setFormData] = useState(emptyForm);
-  const [submitted, setSubmitted] = useState(false);
-
   const phones = [
     { label: card.singaporeLabel, ...contactPhones.singapore },
     { label: card.indiaLabel, ...contactPhones.india },
   ];
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
 
   return (
     <section className="pb-16 md:pb-20">
@@ -124,76 +112,7 @@ export default function ContactEnquirySection() {
             </h2>
             <p className="text-[14px] text-[#55645C] mb-8">{enquiry.description}</p>
 
-            {submitted ? (
-              <FormSuccess
-                title={enquiry.successTitle}
-                message={enquiry.successMessage}
-                resetLabel={enquiry.successReset}
-                onReset={() => {
-                  setSubmitted(false);
-                  setFormData(emptyForm);
-                }}
-              />
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-5">
-                <div>
-                  <label htmlFor="enquiry-name" className={labelClass}>
-                    {enquiry.name}*
-                  </label>
-                  <input
-                    id="enquiry-name"
-                    type="text"
-                    required
-                    autoComplete="name"
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    placeholder={enquiry.namePlaceholder}
-                    className={inputClass}
-                  />
-                </div>
-
-                <div>
-                  <label htmlFor="enquiry-email" className={labelClass}>
-                    {enquiry.email}*
-                  </label>
-                  <input
-                    id="enquiry-email"
-                    type="email"
-                    required
-                    autoComplete="email"
-                    dir="ltr"
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    placeholder={enquiry.emailPlaceholder}
-                    className={`${inputClass} rtl:text-right`}
-                  />
-                </div>
-
-                <div>
-                  <label htmlFor="enquiry-phone" className={labelClass}>
-                    {enquiry.phone}
-                  </label>
-                  <input
-                    id="enquiry-phone"
-                    type="tel"
-                    autoComplete="tel"
-                    dir="ltr"
-                    value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder={enquiry.phonePlaceholder}
-                    className={`${inputClass} rtl:text-right`}
-                  />
-                </div>
-
-                <div className="flex items-center justify-between pt-2">
-                  <span className="text-[12px] text-[#78887F] font-normal">{t.requiredFields}</span>
-                  <button type="submit" className={submitButtonClass}>
-                    <span>{t.submit}</span>
-                    <LuArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
-                  </button>
-                </div>
-              </form>
-            )}
+            <EnquiryForm idPrefix="enquiry" />
           </motion.div>
         </div>
       </div>

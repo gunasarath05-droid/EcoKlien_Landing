@@ -5,9 +5,11 @@ interface FormSuccessProps {
   message: string;
   resetLabel: string;
   onReset: () => void;
+  /** Optional main action, e.g. a brochure download button. */
+  action?: React.ReactNode;
 }
 
-export default function FormSuccess({ title, message, resetLabel, onReset }: FormSuccessProps) {
+export default function FormSuccess({ title, message, resetLabel, onReset, action }: FormSuccessProps) {
   return (
     <div
       role="status"
@@ -18,6 +20,7 @@ export default function FormSuccess({ title, message, resetLabel, onReset }: For
       </div>
       <h4 className="text-lg font-semibold text-[#18251E]">{title}</h4>
       <p className="text-sm text-[#5D6B62]">{message}</p>
+      {action && <div className="pt-2">{action}</div>}
       <button
         type="button"
         onClick={onReset}

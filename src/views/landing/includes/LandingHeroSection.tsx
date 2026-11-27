@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { FlaskConical, Minimize2 } from "lucide-react";
@@ -9,9 +9,12 @@ import { FaArrowRight } from "react-icons/fa";
 import { motion } from "motion/react";
 import { useMessages } from "@/i18n/LocaleProvider";
 import { landingMessages } from "@/i18n/messages/landing";
+import BuyNowDialog from "./BuyNowDialog";
 
 export default function LandingHeroSection() {
   const { hero } = useMessages(landingMessages);
+  const [buyOpen, setBuyOpen] = useState(false);
+  const [buyFormKey, setBuyFormKey] = useState(0);
   const highlights = [
     {
       title: hero.highlights.noChemicals,
@@ -106,14 +109,19 @@ export default function LandingHeroSection() {
             transition={{ duration: 0.6, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-wrap items-center gap-6 sm:gap-7"
           >
-            {/* Buy now button with diagonal arrow */}
-            <Link
-              href="/products"
-              className="inline-flex items-center justify-center gap-5 sm:gap-6 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full bg-[#0a9a3a] hover:bg-[#088231] text-white font-medium text-[14px] transition-all duration-300 shadow-lg hover:shadow-xl group"
+            {/* Buy now button with diagonal arrow: opens the purchase enquiry pop-up */}
+            <button
+              type="button"
+              aria-haspopup="dialog"
+              onClick={() => {
+                setBuyFormKey((k) => k + 1);
+                setBuyOpen(true);
+              }}
+              className="inline-flex items-center justify-center gap-5 sm:gap-6 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full bg-[#0a9a3a] hover:bg-[#088231] text-white font-medium text-[14px] transition-all duration-300 shadow-lg hover:shadow-xl group cursor-pointer"
             >
               <span>{hero.buyNow}</span>
               <FaArrowRight className="w-3.5 h-3.5 -rotate-[45deg] group-hover:rotate-0 rtl:-scale-x-100 rtl:rotate-[45deg] rtl:group-hover:rotate-0 transition-all duration-300 ease-in-out" />
-            </Link>
+            </button>
 
             {/* Get a quote link with underline */}
             <Link
@@ -149,6 +157,8 @@ export default function LandingHeroSection() {
           ))}
         </div>
       </div>
+
+      <BuyNowDialog open={buyOpen} onClose={() => setBuyOpen(false)} formKey={buyFormKey} />
     </section>
   );
 }

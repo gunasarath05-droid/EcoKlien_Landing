@@ -21,16 +21,21 @@ export const landingMessages = defineMessages(
         "ECOKlien uses advanced electrochemical technology to treat and disinfect potentially contaminated liquid waste on site — without added treatment chemicals, in a compact, modular system designed for healthcare facilities and laboratories.",
       buyNow: "Buy now",
       getQuote: "Get a quote",
+      buyDialog: {
+        title: "Buy the ECOKlien system",
+        description: "Share your details and our sales team will get back to you with pricing, delivery and installation details.",
+        close: "Close",
+      },
       highlights: {
         noChemicals: "No added chemicals",
         lowSludge: "Low sludge production",
         microbeFree: "Microbes Free",
-        noOdor: "No Odor",
+        noOdor: "No Odour",
       },
     },
     treatmentFlow: {
       bandAlt: "Biomedical dark fluid background",
-      eyebrow: "WHAT IT TREATS:",
+      eyebrow: "WHAT ECOKLIEN TREATS:",
       titleLines: ["From blood to", "body fluids."],
       splashAlt: "Bio-waste fluid splash",
       fluidsBgAlt: "Fluids background",
@@ -61,7 +66,7 @@ export const landingMessages = defineMessages(
             "ECOKlien ensures safe treatment process without the need to handle any hazardous substances.",
         },
         noOdor: {
-          title: "No odor. No noise",
+          title: "No odour. No noise",
           description:
             "Further electrochemical treatment acts on remaining organic contaminants and microorganisms.",
         },
@@ -134,6 +139,11 @@ export const landingMessages = defineMessages(
         "ECOKlien utiliza tecnología electroquímica avanzada para tratar y desinfectar in situ los residuos líquidos potencialmente contaminados, sin productos químicos de tratamiento añadidos, en un sistema compacto y modular diseñado para centros de salud y laboratorios.",
       buyNow: "Comprar ahora",
       getQuote: "Solicitar una cotización",
+      buyDialog: {
+        title: "Compre el sistema ECOKlien",
+        description: "Comparta sus datos y nuestro equipo de ventas le responderá con información sobre precios, entrega e instalación.",
+        close: "Cerrar",
+      },
       highlights: {
         noChemicals: "Sin productos químicos añadidos",
         lowSludge: "Baja producción de lodos",
@@ -143,7 +153,7 @@ export const landingMessages = defineMessages(
     },
     treatmentFlow: {
       bandAlt: "Fondo de fluido biomédico oscuro",
-      eyebrow: "QUÉ TRATA:",
+      eyebrow: "QUÉ TRATA ECOKLIEN:",
       titleLines: ["De la sangre a", "los fluidos corporales."],
       splashAlt: "Salpicadura de fluido de residuos biológicos",
       fluidsBgAlt: "Fondo de fluidos",
@@ -246,6 +256,11 @@ export const landingMessages = defineMessages(
         "يستخدم ECOKlien تقنية كهروكيميائية متقدمة لمعالجة النفايات السائلة التي يُحتمل أن تكون ملوثة وتطهيرها في الموقع — دون إضافة مواد كيميائية للمعالجة، ضمن نظام مدمج ومعياري مصمم لمنشآت الرعاية الصحية والمختبرات.",
       buyNow: "اشترِ الآن",
       getQuote: "اطلب عرض سعر",
+      buyDialog: {
+        title: "اشترِ نظام ECOKlien",
+        description: "شارك بياناتك وسيتواصل معك فريق المبيعات بتفاصيل الأسعار والتسليم والتركيب.",
+        close: "إغلاق",
+      },
       highlights: {
         noChemicals: "دون مواد كيميائية مضافة",
         lowSludge: "إنتاج منخفض للحمأة",
@@ -255,7 +270,7 @@ export const landingMessages = defineMessages(
     },
     treatmentFlow: {
       bandAlt: "خلفية سائل طبي حيوي داكن",
-      eyebrow: "ما الذي يعالجه:",
+      eyebrow: "ما الذي يعالجه ECOKlien:",
       titleLines: ["من الدم", "إلى سوائل الجسم."],
       splashAlt: "رذاذ سائل من النفايات الحيوية",
       fluidsBgAlt: "خلفية سوائل",
