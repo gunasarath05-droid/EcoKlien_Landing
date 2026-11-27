@@ -25,7 +25,11 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
         <ProductHeroSection hero={product.hero} />
         <WasteNotFromOnePlaceSection />
         <ProductTechnologySection technologySection={product.technologySection} />
-         <ProductConfigurationsSection configurationsSection={product.configurationsSection} />
+        <ProductConfigurationsSection
+          configurationsSection={product.configurationsSection}
+          productName={product.hero.title}
+          productSlug={product.slug}
+        />
         <ProductTreatmentFlowSection
           closerSection={product.closerSection}
           fluidsSection={product.fluidsSection}

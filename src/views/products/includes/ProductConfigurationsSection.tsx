@@ -1,16 +1,22 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ProductDetail, defaultProduct } from "@/data/products";
 import { LuDownload } from "react-icons/lu";
 import { motion } from "motion/react";
 import { useMessages } from "@/i18n/LocaleProvider";
 import { productMessages } from "@/i18n/messages/products";
+import FormDialog from "@/components/common/FormDialog";
+import EnquiryForm from "@/components/contact/EnquiryForm";
 
 interface ProductConfigurationsSectionProps {
   configurationsSection?: ProductDetail["configurationsSection"];
+  /** Product name used in the brochure pop-up, e.g. "Biomedical Liquid Waste Treatment System". */
+  productName?: string;
+  /** Product slug, passed to the thank-you page so it can start that product's brochure download. */
+  productSlug?: string;
 }
 
 const fadeUp = {
@@ -22,10 +28,18 @@ const ease = [0.16, 1, 0.3, 1] as const;
 
 export default function ProductConfigurationsSection({
   configurationsSection = defaultProduct.configurationsSection,
+  productName = defaultProduct.hero.title,
+  productSlug = defaultProduct.slug,
 }: ProductConfigurationsSectionProps) {
   const t = useMessages(productMessages).configurations;
+  const b = t.brochure;
+  const withProduct = (text: string) => text.replace("{product}", productName);
+  const router = useRouter();
+  const [brochureOpen, setBrochureOpen] = useState(false);
+  const [brochureFormKey, setBrochureFormKey] = useState(0);
   const { models, parameters } = configurationsSection;
   const hasTypes = models.some((row) => row.type);
+  const hasFlowRates = models.some((row) => row.flowRate);
 
   return (
     <section id="configurations" className="py-16 md:py-24 bg-white border-t border-[#e3e7e5]">
@@ -71,6 +85,7 @@ export default function ProductConfigurationsSection({
                   <tr className="bg-[#0F3B2E] text-white text-[11px] font-mono uppercase tracking-[0.04em]">
                     <th className="py-4 ps-5 pe-3 font-normal text-start">{t.modelName}</th>
                     <th className="py-4 px-3 font-normal text-start">{t.capacity}</th>
+                    {hasFlowRates && <th className="py-4 ps-3 pe-5 font-normal text-start">{t.flowRate}</th>}
                     {hasTypes && <th className="py-4 ps-3 pe-5 font-normal text-start">{t.modelType}</th>}
                   </tr>
                 </thead>
@@ -89,6 +104,11 @@ export default function ProductConfigurationsSection({
                         <td className="py-3.5 sm:py-4 px-3 text-[#0e2a1e] tabular-nums">
                           <span dir="ltr">{row.capacity}</span>
                         </td>
+                        {hasFlowRates && (
+                          <td className="py-3.5 sm:py-4 ps-3 pe-5 text-[#0e2a1e] tabular-nums">
+                            <span dir="ltr">{row.flowRate}</span>
+                          </td>
+                        )}
                         {hasTypes && (
                           <td className="py-3.5 sm:py-4 ps-3 pe-5 text-[#0F3B2E] uppercase tracking-[0.02em]">
                             {row.type ? t.types[row.type] : ""}
@@ -115,7 +135,9 @@ export default function ProductConfigurationsSection({
                     <thead>
                       <tr className="bg-[#0E5A45] text-white text-[11px] font-mono uppercase tracking-[0.04em]">
                         <th className="py-4 ps-5 pe-3 font-normal text-start">{t.parameters}</th>
-                        <th className="py-4 px-3 font-normal text-start">{t.liquidWaste}</th>
+                        <th className="py-4 px-3 font-normal text-start">
+                          {configurationsSection.parametersInput === "rawEffluent" ? t.rawEffluent : t.liquidWaste}
+                        </th>
                         <th className="py-4 ps-3 pe-5 font-normal text-start">{t.treatedWater}</th>
                       </tr>
                     </thead>
@@ -128,8 +150,12 @@ export default function ProductConfigurationsSection({
                           <td className="py-3.5 sm:py-4 ps-5 pe-3 text-[#5d6762] whitespace-nowrap">
                             <span dir="ltr">{row.parameter}</span>
                           </td>
-                          <td className="py-3.5 sm:py-4 px-3 text-[#0e2a1e] tabular-nums">{row.liquidWaste}</td>
-                          <td className="py-3.5 sm:py-4 ps-3 pe-5 text-[#0e2a1e] tabular-nums">{row.treatedWater}</td>
+                          <td className="py-3.5 sm:py-4 px-3 text-[#0e2a1e] tabular-nums">
+                            <span dir="ltr">{row.liquidWaste}</span>
+                          </td>
+                          <td className="py-3.5 sm:py-4 ps-3 pe-5 text-[#0e2a1e] tabular-nums">
+                            <span dir="ltr">{row.treatedWater}</span>
+                          </td>
                         </tr>
                       ))}
                     </tbody>
@@ -154,17 +180,43 @@ export default function ProductConfigurationsSection({
               <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent pointer-events-none" />
 
               <div className="absolute bottom-4 end-4 sm:bottom-5 sm:end-5 z-10">
-                <Link
-                  href={configurationsSection.ctaCard.buttonLink}
-                  className="inline-flex items-center gap-4 sm:gap-6 ps-5 pe-4 sm:ps-6 sm:pe-5 py-3 sm:py-3.5 rounded-full bg-[#0F3B2E] hover:bg-[#0a5a3a] text-white text-[13px] sm:text-[14px] font-medium transition-all duration-300 shadow-lg hover:scale-[1.02] group/cta"
+                {/* Opens the brochure form; the brochure is offered once the visitor's details are in. */}
+                <button
+                  type="button"
+                  aria-haspopup="dialog"
+                  onClick={() => {
+                    setBrochureFormKey((k) => k + 1);
+                    setBrochureOpen(true);
+                  }}
+                  className="inline-flex items-center gap-4 sm:gap-6 ps-5 pe-4 sm:ps-6 sm:pe-5 py-3 sm:py-3.5 rounded-full bg-[#0F3B2E] hover:bg-[#0a5a3a] text-white text-[13px] sm:text-[14px] font-medium transition-all duration-300 shadow-lg hover:scale-[1.02] group/cta cursor-pointer"
                 >
                   <span>{configurationsSection.ctaCard.buttonText}</span>
                   <LuDownload className="w-4 h-4 transition-transform group-hover/cta:translate-y-0.5" />
-                </Link>
+                </button>
               </div>
             </motion.div>
           </div>
         </div>
+
+        <FormDialog
+          open={brochureOpen}
+          onClose={() => setBrochureOpen(false)}
+          title={b.title}
+          description={withProduct(b.description)}
+          closeLabel={b.close}
+        >
+          <EnquiryForm
+            key={brochureFormKey}
+            idPrefix="brochure"
+            phoneRequired
+            withMessage
+            // The thank-you page starts the brochure download (or says it will be emailed).
+            onSubmitted={() => {
+              setBrochureOpen(false);
+              router.push(`/thank-you?brochure=${encodeURIComponent(productSlug)}`);
+            }}
+          />
+        </FormDialog>
 
         {/* Footer Note */}
         <p className="text-[13px] text-[#5d6762] leading-[1.6]">{configurationsSection.footerNote}</p>

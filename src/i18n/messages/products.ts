@@ -32,8 +32,15 @@ export const productMessages = defineMessages(
       types: { economy: "Economy", mini: "Mini", commercial: "Commercial" },
       parameters: "Parameters",
       liquidWaste: "Liquid waste",
+      rawEffluent: "Wastewater (raw effluent)",
+      flowRate: "Flow rate (L/hour)",
       treatedWater: "Treated water",
       ctaImageAlt: "ECOKlien system in a laboratory setting",
+      brochure: {
+        title: "Download the brochure",
+        description: "Fill in your details to download the {product} brochure, or ask us a question.",
+        close: "Close",
+      },
     },
   },
   {
@@ -62,8 +69,15 @@ export const productMessages = defineMessages(
       types: { economy: "Económico", mini: "Mini", commercial: "Comercial" },
       parameters: "Parámetros",
       liquidWaste: "Residuo líquido",
+      rawEffluent: "Aguas residuales (efluente bruto)",
+      flowRate: "Caudal (L/hora)",
       treatedWater: "Agua tratada",
       ctaImageAlt: "Sistema ECOKlien en un laboratorio",
+      brochure: {
+        title: "Descargar el folleto",
+        description: "Complete sus datos para descargar el folleto de {product} o hacernos una pregunta.",
+        close: "Cerrar",
+      },
     },
   },
   {
@@ -92,8 +106,15 @@ export const productMessages = defineMessages(
       types: { economy: "اقتصادي", mini: "ميني", commercial: "تجاري" },
       parameters: "المعايير",
       liquidWaste: "النفايات السائلة",
+      rawEffluent: "مياه الصرف (الخام)",
+      flowRate: "معدل التدفق (لتر/ساعة)",
       treatedWater: "المياه المعالجة",
       ctaImageAlt: "نظام ECOKlien في مختبر",
+      brochure: {
+        title: "تنزيل الكتيّب",
+        description: "املأ بياناتك لتنزيل كتيّب {product}، أو اطرح علينا سؤالًا.",
+        close: "إغلاق",
+      },
     },
   }
 );

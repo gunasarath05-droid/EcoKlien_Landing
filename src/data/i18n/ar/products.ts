@@ -92,7 +92,7 @@ export const products: ProductTranslation[] = [
       footerNote: "مسار معالجة مدمج مصمَّم وفق الواقع الفعلي لمرافق الرعاية الصحية.",
     },
     fluidsSection: {
-      eyebrow: "ما الذي يعالجه",
+      eyebrow: "ما الذي يعالجه ECOKlien",
       heading: "من الدم إلى سوائل الجسم.",
       footerText: "يمكن تهيئة المعالجة وفقًا لخصائص مياه الصرف الواردة ومتطلبات التطبيق.",
       streams: [
@@ -247,7 +247,7 @@ export const products: ProductTranslation[] = [
       eyebrow: "السعات",
       heading: "سعات قابلة للتوسع تلبي احتياجات المنشأة.",
       subtitle: "مصمَّمة وفق حجم مياه الصرف المتولدة يوميًا.",
-      ctaCard: { buttonText: "حدّد موعدًا لتدقيق المنشأة" },
+      ctaCard: { buttonText: "تنزيل الكتيّب" },
       footerNote: "*تتوفر عند الطلب حزم متكاملة جاهزة للتسليم تشمل الأعمال المدنية والكهربائية والأتمتة.",
     },
   },
@@ -363,7 +363,7 @@ export const products: ProductTranslation[] = [
       eyebrow: "السعات",
       heading: "وحدات تطهير مدمجة جاهزة للتوصيل والتشغيل.",
       subtitle: "تتوفر طرازات للتركيب على الجدار وأسفل منضدة العمل.",
-      ctaCard: { buttonText: "اطلب عرضًا توضيحيًا للتطهير" },
+      ctaCard: { buttonText: "تنزيل الكتيّب" },
       footerNote: "*متوفر في حاويات من الفولاذ المقاوم للصدأ بدرجة طبية ومقاومة للرذاذ وفق معيار IP65.",
     },
   },

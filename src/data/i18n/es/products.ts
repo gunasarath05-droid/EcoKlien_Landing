@@ -93,7 +93,7 @@ export const products: ProductTranslation[] = [
       footerNote: "Una vía de tratamiento compacta diseñada en torno a las realidades de los centros de salud.",
     },
     fluidsSection: {
-      eyebrow: "QUÉ TRATA",
+      eyebrow: "QUÉ TRATA ECOKLIEN",
       heading: "De la sangre a los fluidos corporales.",
       footerText:
         "El tratamiento puede configurarse según las características de las aguas residuales entrantes y los requisitos de la aplicación.",
@@ -251,7 +251,7 @@ export const products: ProductTranslation[] = [
       eyebrow: "CAPACIDADES",
       heading: "Capacidades escalables para las demandas de cada instalación.",
       subtitle: "Adaptado al volumen diario de generación de efluentes.",
-      ctaCard: { buttonText: "Programar auditoría de la instalación" },
+      ctaCard: { buttonText: "Descargar folleto" },
       footerNote: "*Paquetes llave en mano completos de obra civil, electricidad y automatización disponibles bajo pedido.",
     },
   },
@@ -373,7 +373,7 @@ export const products: ProductTranslation[] = [
       eyebrow: "CAPACIDADES",
       heading: "Unidades de desinfección compactas plug-and-play.",
       subtitle: "Modelos disponibles para montaje en pared y bajo encimera.",
-      ctaCard: { buttonText: "Solicitar demostración de desinfección" },
+      ctaCard: { buttonText: "Descargar folleto" },
       footerNote: "*Disponible en carcasas de acero inoxidable de grado médico a prueba de salpicaduras IP65.",
     },
   },

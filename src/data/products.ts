@@ -35,6 +35,8 @@ export interface ModelRow {
   /** Treatment capacity in litres per day (LPD), formatted for display. */
   capacity: string;
   type?: ModelType;
+  /** Flow rate in litres per hour, formatted for display (shown when any model has one). */
+  flowRate?: string;
 }
 
 /** Treatment performance: a parameter's value in the incoming liquid waste vs. the treated water. */
@@ -119,10 +121,16 @@ export interface ProductDetail {
     models: ModelRow[];
     /** Optional performance table (COD, TSS, BOD…); hidden when absent. */
     parameters?: ParameterRow[];
+    /** Heading of the parameters table's input column (default "Liquid waste"). */
+    parametersInput?: "liquidWaste" | "rawEffluent";
     ctaCard: {
       image: string;
       buttonText: string;
-      buttonLink: string;
+      /**
+       * The brochure PDF (e.g. "/assests/brochures/<file>.pdf"), offered after the visitor fills in
+       * the brochure form. Leave it out until the file exists: the form then says the team will email it.
+       */
+      brochureUrl?: string;
     };
     footerNote: string;
   };
@@ -245,7 +253,7 @@ export const products: ProductDetail[] = [
         "A compact treatment pathway designed around the realities of healthcare facilities.",
     },
     fluidsSection: {
-      eyebrow: "WHAT IT TREATS",
+      eyebrow: "WHAT ECOKLIEN TREATS",
       heading: "From blood to body fluids.",
       footerText:
         "Treatment can be configured according to the characteristics of the incoming wastewater and the requirements of the application.",
@@ -336,26 +344,27 @@ export const products: ProductDetail[] = [
       heading: "Choose the system around your application.",
       subtitle:
         "Healthcare facilities differ in their wastewater volume, characteristics and treatment requirements. ECOKlien is available in multiple configurations designed for different applications.",
+      // Models and parameters as listed in the BML brochure.
       models: [
-        { model: "ECOKlien BML MINI", capacity: "50", type: "economy" },
-        { model: "ECOKlien BML MINI 1", capacity: "100", type: "economy" },
-        { model: "ECOKlien BML MINI 2", capacity: "200", type: "economy" },
-        { model: "ECOKlien BML 6", capacity: "600", type: "mini" },
-        { model: "ECOKlien BML 12", capacity: "1,200", type: "mini" },
-        { model: "ECOKlien BML 48", capacity: "4,800", type: "commercial" },
-        { model: "ECOKlien BML 72", capacity: "7,200", type: "commercial" },
-        { model: "ECOKlien BML 120", capacity: "12,000", type: "commercial" },
-        { model: "ECOKlien BML 240", capacity: "24,000", type: "commercial" },
+        { model: "ECOKlien BML", capacity: "50", type: "economy" },
+        { model: "ECOKlien BML-1", capacity: "100", type: "economy" },
+        { model: "ECOKlien BML-2", capacity: "200", type: "economy" },
+        { model: "ECOKlien BML-6", capacity: "600", type: "mini" },
+        { model: "ECOKlien BML-12", capacity: "1,200", type: "mini" },
+        { model: "ECOKlien BML-48", capacity: "4,800", type: "commercial" },
+        { model: "ECOKlien BML-72", capacity: "7,200", type: "commercial" },
+        { model: "ECOKlien BML-120", capacity: "12,000", type: "commercial" },
+        { model: "ECOKlien BML-240", capacity: "24,000", type: "commercial" },
       ],
       parameters: [
-        { parameter: "COD (mg/l)", liquidWaste: "600", treatedWater: "250" },
-        { parameter: "TSS (mg/l)", liquidWaste: "300", treatedWater: "50" },
-        { parameter: "BOD (mg/l)", liquidWaste: "250", treatedWater: "30" },
+        { parameter: "COD (mg/L)", liquidWaste: "600", treatedWater: "250" },
+        { parameter: "BOD (mg/L)", liquidWaste: "250", treatedWater: "30" },
+        { parameter: "TSS (mg/L)", liquidWaste: "300", treatedWater: "50" },
       ],
       ctaCard: {
         image: images.landingHero,
         buttonText: "Download Brochure",
-        buttonLink: "/contact",
+        brochureUrl: "/assests/brochures/ecoklien-biomedical-liquid-waste-treatment-system-brochure.pdf",
       },
       footerNote:
         "Request the brochure and discuss installation, utilities, waste composition and operating requirements with the technical team.",
@@ -506,18 +515,26 @@ export const products: ProductDetail[] = [
       eyebrow: "CAPACITIES",
       heading: "Scalable capacities for facility demands.",
       subtitle: "Tailored to daily effluent generation volume.",
+      // Models and parameters as listed in the Hospital Effluent brochure.
       models: [
-        { model: "ECOKlien H-5K", capacity: "5,000" },
-        { model: "ECOKlien H-10K", capacity: "10,000" },
-        { model: "ECOKlien H-25K", capacity: "25,000" },
-        { model: "ECOKlien H-50K", capacity: "50,000" },
-        { model: "ECOKlien H-75K", capacity: "75,000" },
-        { model: "ECOKlien H-100K", capacity: "100,000" },
+        { model: "ECOKlien HW-05 KLD", capacity: "5,000", flowRate: "210" },
+        { model: "ECOKlien HW-10 KLD", capacity: "10,000", flowRate: "420" },
+        { model: "ECOKlien HW-25 KLD", capacity: "25,000", flowRate: "1,050" },
+        { model: "ECOKlien HW-50 KLD", capacity: "50,000", flowRate: "2,100" },
+        { model: "ECOKlien HW-100 KLD", capacity: "100,000", flowRate: "4,200" },
+      ],
+      parametersInput: "rawEffluent",
+      parameters: [
+        { parameter: "pH", liquidWaste: "6.0–8.0", treatedWater: "6.5–9.0" },
+        { parameter: "COD (mg/L)", liquidWaste: "2,000", treatedWater: "250" },
+        { parameter: "BOD (mg/L)", liquidWaste: "800", treatedWater: "30" },
+        { parameter: "Oil & grease (mg/L)", liquidWaste: "100", treatedWater: "10" },
+        { parameter: "TSS (mg/L)", liquidWaste: "700", treatedWater: "100" },
       ],
       ctaCard: {
         image: images.landingHero,
         buttonText: "Download Brochure",
-        buttonLink: "/contact",
+        brochureUrl: "/assests/brochures/ecoklien-hospital-effluent-treatment-system-brochure.pdf",
       },
       footerNote:
         "*Full turnkey civil, electrical, and automation packages provided upon request.",
@@ -671,7 +688,6 @@ export const products: ProductDetail[] = [
       ctaCard: {
         image: images.landingHero,
         buttonText: "Download Brochure",
-        buttonLink: "/contact",
       },
       footerNote:
         "*Available in IP65 splash-proof medical grade stainless steel enclosures.",
