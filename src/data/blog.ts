@@ -31,6 +31,8 @@ export interface BlogPost {
   slug: string;
   title: string;
   readTime: string;
+  /** Publication date (YYYY-MM-DD), as on the original ecoklien.com post. */
+  publishedAt: string;
   category: string;
   /** Filter value used by the blog grid (not shown directly; labels are translated in messages). */
   filterCategory: "Technology" | "Applications" | "Facility planning";
@@ -57,6 +59,7 @@ export const blogPosts: BlogPost[] = [
   // Posts from the ecoklien.com blog (/the-biomedical-blog/), newest first.
   {
     slug: "a-paradox-of-plenty-water-scarcity-in-nepal",
+    publishedAt: "2024-08-15",
     title: "A Paradox of Plenty – Water Scarcity in Nepal",
     isFeatured: true,
     readTime: "4 MIN READ",
@@ -123,6 +126,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "antimicrobial-resistance-biomedical-liquid-waste",
+    publishedAt: "2024-04-10",
     title: "Battle Antimicrobial Resistance – Biomedical Liquid Waste",
     readTime: "6 MIN READ",
     category: "PUBLIC HEALTH",
@@ -190,6 +194,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "rethinking-stereotypes-ecoklien-redefining-biomedical-liquid-waste",
+    publishedAt: "2024-01-23",
     title: "Rethinking Stereotypes: ECOKlien Redefining Biomedical Liquid Waste",
     readTime: "3 MIN READ",
     category: "RECLAIMED WATER",
@@ -233,6 +238,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "spread-communicable-diseases-biomedical-liquid-waste",
+    publishedAt: "2024-01-22",
     title: "The Spread of Communicable Diseases through Biomedical Liquid",
     readTime: "4 MIN READ",
     category: "PUBLIC HEALTH",
@@ -320,6 +326,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "covid-jn1-spread-in-hospital-wastewater-a-concern",
+    publishedAt: "2024-01-19",
     title: "COVID JN1 Spread – A Concern of Hospital Wastewater",
     readTime: "2 MIN READ",
     category: "PUBLIC HEALTH",
@@ -357,6 +364,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "legalities-in-hospital-liquid-waste-management",
+    publishedAt: "2023-11-21",
     title: "Legalities in Hospital Liquid Waste Management",
     readTime: "2 MIN READ",
     category: "COMPLIANCE",
@@ -387,6 +395,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "biomedical-waste-and-communities-living-on-the-edge",
+    publishedAt: "2023-11-08",
     title: "Biomedical Waste and Communities Living on the Edge",
     readTime: "3 MIN READ",
     category: "COMMUNITIES",
@@ -444,6 +453,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "a-global-threat-to-water-bodies-hospital-liquid-waste",
+    publishedAt: "2023-11-08",
     title: "Hospital Liquid Waste-A Global Threat to Water Bodies",
     readTime: "4 MIN READ",
     category: "ENVIRONMENT",
@@ -524,6 +534,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "biomedical-liquid-waste-and-hospital-effluent-effects-on-the-environment",
+    publishedAt: "2023-08-28",
     title: "Hospital Effluent Wastewater Effects On The Environment",
     readTime: "2 MIN READ",
     category: "ENVIRONMENT",
@@ -559,6 +570,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "challenges-of-biomedical-liquid-waste-treatment",
+    publishedAt: "2023-08-17",
     title: "Biomedical Liquid Waste Treatment Challenges: ECOKlien’s Solution",
     readTime: "4 MIN READ",
     category: "BIOMEDICAL LIQUID WASTE",
@@ -613,6 +625,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "redefining-hospital-and-biomedical-liquid-waste",
+    publishedAt: "2023-07-27",
     title: "Redefining Wastewater Treatment – Hospital & Biomedical Liquid Waste",
     readTime: "2 MIN READ",
     category: "RECLAIMED WATER",

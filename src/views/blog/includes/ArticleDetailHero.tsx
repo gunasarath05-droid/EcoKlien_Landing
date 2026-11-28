@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { BlogPost, blogPosts } from "@/data/blog";
 import { motion } from "motion/react";
-import { useMessages } from "@/i18n/LocaleProvider";
+import { useLocale, useMessages } from "@/i18n/LocaleProvider";
+import { localeMeta } from "@/i18n/config";
 import { blogMessages } from "@/i18n/messages/blog";
 
 interface ArticleDetailHeroProps {
@@ -16,6 +17,12 @@ export default function ArticleDetailHero({
   post = blogPosts[0],
 }: ArticleDetailHeroProps) {
   const t = useMessages(blogMessages);
+  const { locale } = useLocale();
+  // e.g. "15 AUG 2024" / "15 AGO 2024"; fixed UTC so server and browser render the same day.
+  const formatPublished = (iso: string) =>
+    new Intl.DateTimeFormat(locale === "en" ? "en-GB" : localeMeta[locale].htmlLang, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })
+      .format(new Date(`${iso}T00:00:00Z`))
+      .replace(/\./g, "");
   if (!post) return null;
 
   return (
@@ -67,7 +74,7 @@ export default function ArticleDetailHero({
           >
             <div className="text-[11.5px] font-mono uppercase tracking-wider text-[#738479] space-y-1 bg-[#F7F9F7] border border-[#E5EBE6] px-5 py-3.5 rounded-2xl inline-block lg:text-end">
               <div>{t.article.authorLabel} <span className="text-[#18251E] font-medium">{t.article.author}</span></div>
-              <div>{t.article.publishedLabel} <span className="text-[#18251E] font-medium">{t.article.publishedDate}</span></div>
+              <div>{t.article.publishedLabel} <span className="text-[#18251E] font-medium"><time dateTime={post.publishedAt}>{formatPublished(post.publishedAt)}</time></span></div>
               <div className="text-[#00A859] font-medium">{post.readTime}</div>
             </div>
           </motion.div>
