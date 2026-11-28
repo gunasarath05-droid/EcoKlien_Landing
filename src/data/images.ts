@@ -26,6 +26,8 @@ export const images = {
   fluidbg: "/assests/images/home/Fluids.png",
   fluidbg2: "/assests/images/home/Fluids2.png",
 
+  systemfamily: "/assests/images/product-gallery/system-family.webp",
+
   //landing page images (flat keys & object alias)
   bioMedicalBg: "/assests/images/landing/Biomedical bg.png",
   landingHero: "/assests/images/Hero1.jpg",
