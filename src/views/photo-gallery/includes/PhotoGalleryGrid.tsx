@@ -69,14 +69,6 @@ export default function PhotoGalleryGrid({ events = galleryEvents }: PhotoGaller
     );
   }, [events, searchQuery]);
 
-  const totals = useMemo(
-    () => ({
-      photos: events.reduce((n, ev) => n + ev.photos.length, 0),
-      certificates: events.reduce((n, ev) => n + (ev.certificates?.length ?? 0), 0),
-      videos: events.reduce((n, ev) => n + (ev.video ? 1 : 0), 0),
-    }),
-    [events]
-  );
 
   const selectEvent = (id: string) => {
     setSelectedEventId(id);
@@ -373,18 +365,9 @@ export default function PhotoGalleryGrid({ events = galleryEvents }: PhotoGaller
           </div>
         )}
 
-        {/* Bottom note & totals across all events */}
-        <div className="mt-16 sm:mt-20 pt-8 border-t border-[#EAEFEA] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <p className="text-[12px] text-[#738479] leading-relaxed max-w-2xl font-normal">{t.footerNote}</p>
-          <div className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#738479] whitespace-nowrap">
-            {[
-              formatCount(t.photosCount, totals.photos),
-              totals.certificates > 0 && formatCount(t.certificatesCount, totals.certificates),
-              totals.videos > 0 && formatCount(t.relatedVideoCount, totals.videos),
-            ]
-              .filter(Boolean)
-              .join(" · ")}
-          </div>
+        {/* Bottom note */}
+        <div className="mt-16 sm:mt-20 pt-8 border-t border-[#EAEFEA]">
+          <p className="text-[12px] text-[#738479] leading-relaxed font-normal">{t.footerNote}</p>
         </div>
       </div>
 
