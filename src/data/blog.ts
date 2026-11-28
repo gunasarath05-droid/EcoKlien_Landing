@@ -392,7 +392,7 @@ export const blogPosts: BlogPost[] = [
     category: "COMMUNITIES",
     filterCategory: "Applications",
     excerpt: "Minorities bear the consequences invisible to the privileged",
-    image: "/assests/images/blog/biomedical-waste-and-communities-living-on-the-edge.jpg",
+    image: "/assests/images/blog/biomedical-waste-and-communities-living-on-the-edge-cover.jpg",
     content: {
       leadParagraph: "Wastewater management is critical for public health and [environmental](/blog/biomedical-liquid-waste-and-hospital-effluent-effects-on-the-environment) protection. However, many communities worldwide bear the brunt of untreated wastewater. Affected communities are often those that are already marginalized and disadvantaged. [They are more likely to live in areas with poor sanitation and wastewater management infrastructure.](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X%2823%2900006-2/fulltext#:~:text=Historically%20marginalised%20people%20and%20communities,Panel%204%2C%20Panel%205%29.)",
       sections: [
@@ -449,7 +449,7 @@ export const blogPosts: BlogPost[] = [
     category: "ENVIRONMENT",
     filterCategory: "Applications",
     excerpt: "The growing threat to waterbodies around the world",
-    image: "/assests/images/blog/a-global-threat-to-water-bodies-hospital-liquid-waste.jpg",
+    image: "/assests/images/blog/a-global-threat-to-water-bodies-hospital-liquid-waste-cover.jpg",
     content: {
       leadParagraph: "Untreated hospital liquid waste and biomedical wastewater is a significant threat to water bodies around the world. According to the World Health Organization (WHO), more than 2 billion people lack access to safely managed sanitation services. This is a particular problem in developing countries, where hospital and biomedical waste management is often inadequate.",
       sections: [
@@ -529,7 +529,7 @@ export const blogPosts: BlogPost[] = [
     category: "ENVIRONMENT",
     filterCategory: "Applications",
     excerpt: "ECOKlien’s solution to untreated hospital effluent and its effects",
-    image: "/assests/images/blog/biomedical-liquid-waste-and-hospital-effluent-effects-on-the-environment.jpg",
+    image: "/assests/images/blog/biomedical-liquid-waste-and-hospital-effluent-effects-on-the-environment-cover.jpg",
     content: {
       leadParagraph: "Biomedical liquid waste and hospital effluent, if not treated properly, can have significant and far-reaching effects on the environment",
       sections: [
@@ -564,7 +564,7 @@ export const blogPosts: BlogPost[] = [
     category: "BIOMEDICAL LIQUID WASTE",
     filterCategory: "Technology",
     excerpt: "Bridge the gap between challenges and solution with ease.",
-    image: "/assests/images/blog/challenges-of-biomedical-liquid-waste-treatment.jpeg",
+    image: "/assests/images/blog/challenges-of-biomedical-liquid-waste-treatment-cover.jpg",
     content: {
       leadParagraph: "Biomedical liquid waste, comprising blood, body fluids, and secretions, is a major concern in the healthcare sector due to its potential to harbor harmful viruses, bacteria, and parasites. Improper management of such waste poses significant risks to human health and the environment, leading to the spread of infectious diseases. Additionally, disposal of biomedical liquid waste without proper treatment is a sure way to spread diseases and infections around the world, very fast. Having said that, biomedical liquid waste treatment is not simple. The composition of the waste poses quite a few challenges and complications for the treatment process.",
       sections: [
@@ -618,7 +618,7 @@ export const blogPosts: BlogPost[] = [
     category: "RECLAIMED WATER",
     filterCategory: "Technology",
     excerpt: "No odour, color, & for multiple non-potable uses.",
-    image: "/assests/images/blog/redefining-hospital-and-biomedical-liquid-waste.jpg",
+    image: "/assests/images/blog/redefining-hospital-and-biomedical-liquid-waste-cover.jpg",
     content: {
       leadParagraph: "In the healthcare and pharmaceutical industries, wastewater treatment is of utmost importance. Hospital and Biomedical Liquid Waste contain highly toxic compounds that demand precise and effective treatment to ensure safe and environmentally friendly disposal. This need for advanced wastewater treatment led to the development of a solution utilizing hybrid electrochemical technology. ECOKlien sets a new standard by rethinking wastewater treatment, producing reclaimed water that is free of odour and color, ideal for multiple non-potable uses.",
       sections: [
