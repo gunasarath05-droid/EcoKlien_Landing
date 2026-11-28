@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
+import { registerLenis } from "./scrollLock";
 
 export default function SmoothScroll({
   children,
@@ -19,16 +20,19 @@ export default function SmoothScroll({
       wheelMultiplier: 1,
       touchMultiplier: 1.5,
     });
+    // Lets pop-ups pause smooth scrolling while they are open (see scrollLock.ts).
+    registerLenis(lenis);
 
+    let rafId = 0;
     function raf(time: number) {
       lenis.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
-
-    const rafId = requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
     return () => {
       cancelAnimationFrame(rafId);
+      registerLenis(null);
       lenis.destroy();
     };
   }, []);

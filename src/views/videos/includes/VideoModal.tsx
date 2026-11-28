@@ -5,6 +5,7 @@ import { LuX, LuArrowUpRight } from "react-icons/lu";
 import { motion, AnimatePresence } from "motion/react";
 import { useMessages } from "@/i18n/LocaleProvider";
 import { videosMessages } from "@/i18n/messages/videos";
+import { useScrollLock } from "@/components/scrollLock";
 
 interface VideoModalProps {
   isOpen: boolean;
@@ -21,20 +22,16 @@ export default function VideoModal({
 }: VideoModalProps) {
   const { modal } = useMessages(videosMessages);
 
+  // The page behind must not scroll while the video is open.
+  useScrollLock(isOpen);
+
   useEffect(() => {
+    if (!isOpen) return;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-      window.addEventListener("keydown", handleKeyDown);
-    } else {
-      document.body.style.overflow = "";
-    }
-    return () => {
-      document.body.style.overflow = "";
-      window.removeEventListener("keydown", handleKeyDown);
-    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isOpen, onClose]);
 
   return (

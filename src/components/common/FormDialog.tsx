@@ -2,6 +2,7 @@
 
 import React, { useEffect, useId, useRef } from "react";
 import { LuX } from "react-icons/lu";
+import { useScrollLock } from "@/components/scrollLock";
 
 interface FormDialogProps {
   open: boolean;
@@ -27,12 +28,10 @@ export default function FormDialog({ open, onClose, title, description, closeLab
     if (!dialog) return;
     if (open && !dialog.open) dialog.showModal();
     if (!open && dialog.open) dialog.close();
-    // The page behind should not scroll while the pop-up is open.
-    document.documentElement.style.overflow = open ? "hidden" : "";
-    return () => {
-      document.documentElement.style.overflow = "";
-    };
   }, [open]);
+
+  // The page behind should not scroll while the pop-up is open.
+  useScrollLock(open);
 
   return (
     <dialog
