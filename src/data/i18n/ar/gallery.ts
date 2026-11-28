@@ -123,6 +123,13 @@ export const productGallery: GalleryTranslations["productGallery"] = [
 
 export const galleryEvents: GalleryTranslations["galleryEvents"] = [
   {
+    id: "medical-expo-new-delhi-2026",
+    title: "Medical Expo 2026 — نيودلهي",
+    filterLabel: "نيودلهي 2026",
+    location: "براغاتي ميدان، نيودلهي، الهند",
+    eyebrow: "الفعاليات والمعارض · MEDICAL EXPO نيودلهي · أكتوبر 2026",
+  },
+  {
     id: "medicall-chennai-2026",
     title: "Medicall Chennai 2026",
     filterLabel: "تشيناي 2026",
@@ -181,6 +188,21 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
+  { id: "medical-expo-new-delhi-2026-01", title: "جناح ECOKlien", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-02", title: "زوّار في الجناح", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-03", title: "عرض توضيحي للمنتج", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-04", title: "نقاش مع الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-05", title: "نقاش مع الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-06", title: "نقاش مع الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-07", title: "نقاش مع الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-08", title: "زوّار في الجناح", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-09", title: "جناح ECOKlien", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-10", title: "زوّار في الجناح", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-11", title: "زوّار في الجناح", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-12", title: "نقاش مع الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-13", title: "اجتماع مع أحد الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-14", title: "نقاش مع الزوّار", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
+  { id: "medical-expo-new-delhi-2026-15", title: "جناح ECOKlien", eyebrow: "MEDICAL EXPO / نيودلهي 2026" },
   { id: "medicall-chennai-2026-01", title: "زوّار في الجناح", eyebrow: "MEDICALL / تشيناي 2026" },
   { id: "medicall-chennai-2026-02", title: "عرض توضيحي للمنتج", eyebrow: "MEDICALL / تشيناي 2026" },
   { id: "medicall-chennai-2026-03", title: "جناح ECOKlien", eyebrow: "MEDICALL / تشيناي 2026" },

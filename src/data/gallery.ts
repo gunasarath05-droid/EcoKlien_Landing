@@ -209,6 +209,32 @@ export const productGalleryItems: ProductGalleryItem[] = [
 // Files live in /assests/images/events/<event-slug>/.
 export const galleryEvents: EventItem[] = [
   {
+    id: "medical-expo-new-delhi-2026",
+    slug: "medical-expo-new-delhi-2026",
+    title: "Medical Expo 2026 — New Delhi",
+    filterLabel: "New Delhi 2026",
+    location: "Pragati Maidan, New Delhi, India",
+    year: "2026",
+    eyebrow: "EVENTS & EXHIBITIONS · MEDICAL EXPO NEW DELHI · OCTOBER 2026",
+    photos: [
+      { id: "medical-expo-new-delhi-2026-01", title: "The ECOKlien booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-01.jpg" },
+      { id: "medical-expo-new-delhi-2026-02", title: "Visitors at the booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-02.jpg" },
+      { id: "medical-expo-new-delhi-2026-03", title: "Product demonstration", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-03.jpg" },
+      { id: "medical-expo-new-delhi-2026-04", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-04.jpg" },
+      { id: "medical-expo-new-delhi-2026-05", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-05.jpg" },
+      { id: "medical-expo-new-delhi-2026-06", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-06.jpg" },
+      { id: "medical-expo-new-delhi-2026-07", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-07.jpg" },
+      { id: "medical-expo-new-delhi-2026-08", title: "Visitors at the booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-08.jpg" },
+      { id: "medical-expo-new-delhi-2026-09", title: "The ECOKlien booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-09.jpg" },
+      { id: "medical-expo-new-delhi-2026-10", title: "Visitors at the booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-10.jpg" },
+      { id: "medical-expo-new-delhi-2026-11", title: "Visitors at the booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-11.jpg" },
+      { id: "medical-expo-new-delhi-2026-12", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-12.jpg" },
+      { id: "medical-expo-new-delhi-2026-13", title: "Meeting with a visitor", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-13.jpg" },
+      { id: "medical-expo-new-delhi-2026-14", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-14.jpg" },
+      { id: "medical-expo-new-delhi-2026-15", title: "The ECOKlien booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-15.jpg" },
+    ],
+  },
+  {
     id: "medicall-chennai-2026",
     slug: "medicall-chennai-2026",
     title: "Medicall Chennai 2026",
@@ -236,7 +262,7 @@ export const galleryEvents: EventItem[] = [
   },
   {
     id: "medicall-hyderabad-2025",
-    slug: "medicall-hyderabad-2025", 
+    slug: "medicall-hyderabad-2025",
     title: "Medicall Exhibition 2025 — Hyderabad",
     filterLabel: "Hyderabad 2025",
     location: "HITEX Exhibition Centre, Hyderabad",

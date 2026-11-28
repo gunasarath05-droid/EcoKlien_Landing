@@ -133,6 +133,13 @@ export const productGallery: GalleryTranslations["productGallery"] = [
 
 export const galleryEvents: GalleryTranslations["galleryEvents"] = [
   {
+    id: "medical-expo-new-delhi-2026",
+    title: "Medical Expo 2026 — Nueva Delhi",
+    filterLabel: "Nueva Delhi 2026",
+    location: "Pragati Maidan, Nueva Delhi, India",
+    eyebrow: "EVENTOS Y EXPOSICIONES · MEDICAL EXPO NUEVA DELHI · OCTUBRE DE 2026",
+  },
+  {
     id: "medicall-chennai-2026",
     title: "Medicall Chennai 2026",
     filterLabel: "Chennai 2026",
@@ -191,6 +198,21 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
+  { id: "medical-expo-new-delhi-2026-01", title: "El stand de ECOKlien", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-02", title: "Visitantes en el stand", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-03", title: "Demostración del producto", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-04", title: "Conversación con visitantes", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-05", title: "Conversación con visitantes", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-06", title: "Conversación con visitantes", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-07", title: "Conversación con visitantes", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-08", title: "Visitantes en el stand", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-09", title: "El stand de ECOKlien", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-10", title: "Visitantes en el stand", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-11", title: "Visitantes en el stand", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-12", title: "Conversación con visitantes", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-13", title: "Reunión con un visitante", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-14", title: "Conversación con visitantes", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
+  { id: "medical-expo-new-delhi-2026-15", title: "El stand de ECOKlien", eyebrow: "MEDICAL EXPO / NUEVA DELHI 2026" },
   { id: "medicall-chennai-2026-01", title: "Visitantes en el stand", eyebrow: "MEDICALL / CHENNAI 2026" },
   { id: "medicall-chennai-2026-02", title: "Demostración del producto", eyebrow: "MEDICALL / CHENNAI 2026" },
   { id: "medicall-chennai-2026-03", title: "El stand de ECOKlien", eyebrow: "MEDICALL / CHENNAI 2026" },
