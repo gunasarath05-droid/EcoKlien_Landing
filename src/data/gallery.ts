@@ -205,7 +205,8 @@ export const productGalleryItems: ProductGalleryItem[] = [
 ];
 
 // Photo Gallery events, newest first: up to 15 photos each, chosen from the event folders the team
-// supplied (duplicates removed). Files live in /assests/images/events/<event-slug>/.
+// supplied (duplicates removed), plus each event's participation certificate.
+// Files live in /assests/images/events/<event-slug>/.
 export const galleryEvents: EventItem[] = [
   {
     id: "medicall-chennai-2026",
@@ -235,7 +236,7 @@ export const galleryEvents: EventItem[] = [
   },
   {
     id: "medicall-hyderabad-2025",
-    slug: "medicall-hyderabad-2025",
+    slug: "medicall-hyderabad-2025", 
     title: "Medicall Exhibition 2025 — Hyderabad",
     filterLabel: "Hyderabad 2025",
     location: "HITEX Exhibition Centre, Hyderabad",
@@ -259,6 +260,9 @@ export const galleryEvents: EventItem[] = [
       { id: "nepal-medical-show-2025-01", title: "The ECOKlien team", eyebrow: "NEPAL MEDICAL SHOW / 2025", image: "/assests/images/events/nepal-medical-show-2025/nepal-medical-show-2025-01.jpg" },
       { id: "nepal-medical-show-2025-02", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2025", image: "/assests/images/events/nepal-medical-show-2025/nepal-medical-show-2025-02.jpg" },
     ],
+    certificates: [
+      { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "PARTICIPATION CERTIFICATE / 2025", image: "/assests/images/events/nepal-medical-show-2025/nepal-medical-show-2025-certificate.jpg" },
+    ],
   },
   {
     id: "nepal-medical-show-2024",
@@ -280,7 +284,9 @@ export const galleryEvents: EventItem[] = [
       { id: "nepal-medical-show-2024-09", title: "System on display", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-09.jpg" },
       { id: "nepal-medical-show-2024-10", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-10.jpg" },
       { id: "nepal-medical-show-2024-11", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-11.jpg" },
-      { id: "nepal-medical-show-2024-12", title: "Participation certificate", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-12.jpg" },
+    ],
+    certificates: [
+      { id: "nepal-medical-show-2024-certificate", title: "EEPC India — Nepal Medical Show 2024", eyebrow: "PARTICIPATION CERTIFICATE / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-certificate.jpg" },
     ],
   },
   {
@@ -331,6 +337,21 @@ export const galleryEvents: EventItem[] = [
       { id: "ishwmcon-2023-03", title: "The ECOKlien booth", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-03.jpg" },
       { id: "ishwmcon-2023-04", title: "Product demonstration", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-04.jpg" },
       { id: "ishwmcon-2023-05", title: "System on display", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-05.jpg" },
+    ],
+  },
+  {
+    id: "east-africa-pharma-lab-expo-2023",
+    slug: "east-africa-pharma-lab-expo-2023",
+    title: "East Africa Pharma & Lab Expo 2023",
+    filterLabel: "Kenya 2023",
+    location: "Kenyatta International Convention Centre, Nairobi, Kenya",
+    year: "2023",
+    eyebrow: "EVENTS & EXHIBITIONS · EAST AFRICA PHARMA & LAB EXPO · OCTOBER 2023",
+    photos: [
+
+    ],
+    certificates: [
+      { id: "east-africa-pharma-lab-expo-2023-certificate", title: "Certificate of Participation", eyebrow: "PARTICIPATION CERTIFICATE / 2023", image: "/assests/images/events/east-africa-pharma-lab-expo-2023/east-africa-pharma-lab-expo-2023-certificate.jpg" },
     ],
   },
 ];

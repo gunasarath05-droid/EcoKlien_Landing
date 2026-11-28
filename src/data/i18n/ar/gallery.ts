@@ -171,6 +171,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "الهند",
     eyebrow: "الفعاليات والمعارض · ISHWMCON 2023",
   },
+  {
+    id: "east-africa-pharma-lab-expo-2023",
+    title: "East Africa Pharma & Lab Expo 2023",
+    filterLabel: "كينيا 2023",
+    location: "مركز كينياتا الدولي للمؤتمرات، نيروبي، كينيا",
+    eyebrow: "الفعاليات والمعارض · EAST AFRICA PHARMA & LAB EXPO · أكتوبر 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -205,7 +212,6 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "nepal-medical-show-2024-09", title: "النظام المعروض", eyebrow: "NEPAL MEDICAL SHOW / 2024" },
   { id: "nepal-medical-show-2024-10", title: "عرض توضيحي للمنتج", eyebrow: "NEPAL MEDICAL SHOW / 2024" },
   { id: "nepal-medical-show-2024-11", title: "عرض توضيحي للمنتج", eyebrow: "NEPAL MEDICAL SHOW / 2024" },
-  { id: "nepal-medical-show-2024-12", title: "شهادة المشاركة", eyebrow: "NEPAL MEDICAL SHOW / 2024" },
   { id: "bangkok-medical-expo-2023-01", title: "اجتماع مع أحد الزوّار", eyebrow: "BANGKOK MEDICAL EXPO / 2023" },
   { id: "bangkok-medical-expo-2023-02", title: "زوّار في الجناح", eyebrow: "BANGKOK MEDICAL EXPO / 2023" },
   { id: "bangkok-medical-expo-2023-03", title: "زوّار في الجناح", eyebrow: "BANGKOK MEDICAL EXPO / 2023" },
@@ -225,7 +231,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "النظام المعروض", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos or certificates at the moment.
+// No event videos at the moment.
 export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
 
-export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [];
+export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
+  { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "شهادة مشاركة / 2025" },
+  { id: "nepal-medical-show-2024-certificate", title: "EEPC India — Nepal Medical Show 2024", eyebrow: "شهادة مشاركة / 2024" },
+  { id: "east-africa-pharma-lab-expo-2023-certificate", title: "شهادة المشاركة", eyebrow: "شهادة مشاركة / 2023" },
+];

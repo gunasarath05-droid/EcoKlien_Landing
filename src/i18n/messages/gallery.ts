@@ -25,6 +25,10 @@ export const photoGalleryMessages = defineMessages(
     },
     grid: {
       allEvents: "All events",
+      viewEvent: "View event",
+      backToAll: "Back to all events",
+      eventPhotos: "EVENT PHOTOS",
+      eventsCount: "{count} EVENTS",
       searchPlaceholder: "Search events, photos...",
       clearSearch: "Clear search",
       photosCount: "{count} PHOTOGRAPHS",
@@ -63,6 +67,10 @@ export const photoGalleryMessages = defineMessages(
     },
     grid: {
       allEvents: "Todos los eventos",
+      viewEvent: "Ver evento",
+      backToAll: "Volver a todos los eventos",
+      eventPhotos: "FOTOS DEL EVENTO",
+      eventsCount: "{count} EVENTOS",
       searchPlaceholder: "Buscar eventos, fotos...",
       clearSearch: "Borrar búsqueda",
       photosCount: "{count} FOTOGRAFÍAS",
@@ -101,6 +109,10 @@ export const photoGalleryMessages = defineMessages(
     },
     grid: {
       allEvents: "جميع الفعاليات",
+      viewEvent: "عرض الفعالية",
+      backToAll: "العودة إلى جميع الفعاليات",
+      eventPhotos: "صور الفعالية",
+      eventsCount: "{count} فعاليات",
       searchPlaceholder: "ابحث في الفعاليات والصور...",
       clearSearch: "مسح البحث",
       photosCount: "الصور: {count}",
@@ -308,16 +320,22 @@ export const galleryLightboxMessages = defineMessages(
     fallbackTitle: "Gallery Preview",
     fallbackAlt: "Gallery preview",
     close: "Close image",
+    previous: "Previous photo",
+    next: "Next photo",
   },
   {
     fallbackTitle: "Vista previa de la galería",
     fallbackAlt: "Vista previa de la galería",
     close: "Cerrar imagen",
+    previous: "Foto anterior",
+    next: "Foto siguiente",
   },
   {
     fallbackTitle: "معاينة المعرض",
     fallbackAlt: "معاينة المعرض",
     close: "إغلاق الصورة",
+    previous: "الصورة السابقة",
+    next: "الصورة التالية",
   }
 );
 
