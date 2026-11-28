@@ -2,7 +2,6 @@
 
 import React from "react";
 import Image from "next/image";
-import { images } from "@/data/images";
 import { LuShrink, LuBlocks, LuPlug } from "react-icons/lu";
 import { motion } from "motion/react";
 import { useMessages } from "@/i18n/LocaleProvider";
@@ -10,10 +9,9 @@ import { productGalleryMessages } from "@/i18n/messages/gallery";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
-// Left: the system family shot; right: the point-of-source sink shot.
-// Interim images until the final photos for this section are supplied.
-const FAMILY_IMAGE = images.heroAdvancedTreatmentCabinet;
-const SINK_IMAGE = images.bloodToWater;
+// Left: the three ECOKlien systems together; right: liquid waste poured at a point-of-source sink.
+const FAMILY_IMAGE = "/assests/images/product-gallery/system-family.webp";
+const SINK_IMAGE = "/assests/images/product-gallery/point-of-source-sink.webp";
 
 export default function ProductGalleryTechSection() {
   const { tech } = useMessages(productGalleryMessages);
