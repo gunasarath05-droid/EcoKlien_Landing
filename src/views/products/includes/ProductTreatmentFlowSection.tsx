@@ -213,7 +213,7 @@ export default function ProductTreatmentFlowSection({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="relative z-10 max-w-xl mx-auto px-4 pt-10 sm:pt-12 pb-16 sm:pb-24 text-center"
+        className="relative z-10 max-w-xl mx-auto px-4 pt-2 pb-4 sm:pb-18 text-center"
       >
         <p className="text-[13px] sm:text-[13.5px] text-[#1b2a22] leading-relaxed font-normal">{fluidsSection.footerText}</p>
         <div aria-hidden="true" className="mx-auto mt-5 h-5 w-4/5 rounded-[50%] bg-black/10 blur-xl" />
