@@ -1,4 +1,3 @@
-import { images } from "./images";
 import type { Locale } from "@/i18n/config";
 import { localizeList, type TranslatedLocale } from "@/i18n/localize";
 import * as galleryEs from "./i18n/es/gallery";
@@ -22,6 +21,7 @@ export interface ProductGalleryItem {
   subtitle: string;
   description: string;
   designedFor: string;
+  /** Card photo on the All products overview (square studio shot). */
   image: string;
   link: string;
   category: "Point of source" | "Hospital effluent" | "Disinfection";
@@ -77,7 +77,7 @@ export const productGalleryItems: ProductGalleryItem[] = [
     description:
       "For smaller or decentralised biomedical liquid waste sources. Compact, on-site electrochemical reactor bringing treatment closer to where the waste is generated.",
     designedFor: "Laboratories • Procedure areas • Small healthcare facilities",
-    image: "/assests/images/Product Gallery/DSC05762-Comp-236x300.webp",
+    image: "/assests/images/product-gallery/cards/bml.webp",
     link: "/products/biomedical-liquid-waste-treatment-system",
     category: "Point of source",
     views: [
@@ -85,35 +85,35 @@ export const productGalleryItems: ProductGalleryItem[] = [
         id: "v1-1",
         title: "The New Biomedical Treatment System",
         viewTag: "Front View",
-        image: "/assests/images/Product Gallery/DSC05762-Comp-236x300.webp",
+        image: "/assests/images/product-gallery/bml-front.webp",
         description: "Front showcase perspective of the compact on-site electrochemical reactor system.",
       },
       {
         id: "v1-2",
-        title: "The New BML System — Control Screen",
-        viewTag: "Touchscreen Panel",
-        image: "/assests/images/Product Gallery/DSC05792-Comp-261x300.webp",
-        description: "Interactive PLC touchscreen panel for real-time monitoring and cycle automation.",
+        title: "The New BML System",
+        viewTag: "Angled View",
+        image: "/assests/images/product-gallery/bml-angled.webp",
+        description: "Angled view of the new BML system, showing its touchscreen control panel and inlet ports.",
       },
       {
         id: "v1-3",
         title: "Biomedical Wastewater Treatment System",
         viewTag: "Angled Perspective",
-        image: "/assests/images/Product Gallery/bml2-Copy-300x169.webp",
+        image: "/assests/images/product-gallery/bml-laboratory-model.webp",
         description: "Space-conscious enclosure designed to fit procedure rooms and laboratory collection areas.",
       },
       {
         id: "v1-4",
         title: "Biomedical Wastewater Treatment System",
         viewTag: "Cabinet Layout",
-        image: "/assests/images/Product Gallery/Biomedical-Liquid-Waste-300x278.webp",
+        image: "/assests/images/product-gallery/bml-compact-sink-unit.webp",
         description: "External plumbing connections, inlet/outlet ports and emergency isolation interface.",
       },
       {
         id: "v1-5",
         title: "Biomedical Wastewater Treatment System",
         viewTag: "Side Enclosure View",
-        image: "/assests/images/Product Gallery/IMG_0005_edited-300x200.webp",
+        image: "/assests/images/product-gallery/bml-stainless-model.webp",
         description: "Side ventilation louvers and ergonomic access points for hassle-free maintenance.",
       },
     ],
@@ -126,7 +126,7 @@ export const productGalleryItems: ProductGalleryItem[] = [
     description:
       "For larger and more continuous wastewater volumes. Modular electrochemical architecture designed to integrate directly into healthcare facility wastewater plumbing.",
     designedFor: "Hospitals • Diagnostic centres • Healthcare campuses",
-    image: "/assests/images/Product Gallery/3-1-300x200.webp",
+    image: "/assests/images/product-gallery/cards/hospital-effluent.webp",
     link: "/products/hospital-effluent-treatment-systems",
     category: "Hospital effluent",
     views: [
@@ -134,35 +134,35 @@ export const productGalleryItems: ProductGalleryItem[] = [
         id: "v2-1",
         title: "Hospital Effluent Treatment System (front)",
         viewTag: "Front View",
-        image: "/assests/images/Product Gallery/3-1-300x200.webp",
+        image: "/assests/images/product-gallery/hospital-effluent-front.webp",
         description: "Primary frontal view showing dual-stage electrochemical reaction chamber modules.",
       },
       {
         id: "v2-2",
         title: "Hospital Effluent Treatment System (right side)",
         viewTag: "Right Side View",
-        image: "/assests/images/Product Gallery/Image-9-300x200.webp",
+        image: "/assests/images/product-gallery/hospital-effluent-right.webp",
         description: "Right profile featuring hydraulic manifold piping and Secondary Reactor electrode housing.",
       },
       {
         id: "v2-3",
         title: "Hospital Effluent Treatment System (left side)",
         viewTag: "Left Side View",
-        image: "/assests/images/Product Gallery/Image-5-300x200.webp",
+        image: "/assests/images/product-gallery/hospital-effluent-left.webp",
         description: "Left profile view showing chemical feed avoidance chamber and power delivery modules.",
       },
       {
         id: "v2-4",
-        title: "Hospital Effluent Treatment System",
-        viewTag: "Back View",
-        image: "/assests/images/Product Gallery/IMG_0016_edited-300x200.webp",
-        description: "Rear assembly showing effluent inlet pump connections, sensor ports and drainage lines.",
+        title: "Hospital Effluent Treatment System — Control Panel",
+        viewTag: "HMI Touchscreen",
+        image: "/assests/images/product-gallery/hospital-effluent-hmi.webp",
+        description: "HMI touchscreen for monitoring and controlling the treatment process.",
       },
       {
         id: "v2-5",
         title: "Hospital Effluent Treatment System",
         viewTag: "Isometric Overview",
-        image: "/assests/images/Product Gallery/Hospital-wastewater-300x282.webp",
+        image: "/assests/images/product-gallery/hospital-effluent-cabinet.webp",
         description: "Complete industrial modular skidded assembly engineered for continuous healthcare loads.",
       },
     ],
@@ -175,7 +175,7 @@ export const productGalleryItems: ProductGalleryItem[] = [
     description:
       "Electrochemical disinfection as a dedicated treatment step or as part of a broader wastewater treatment process, neutralizing pathogens without hazardous chemical handling.",
     designedFor: "Hospitals • Laboratories • Healthcare facilities",
-    image: images.product.product2 || "/assests/images/home/Biomedical Liquid Waste Disinfection System.png",
+    image: "/assests/images/product-gallery/cards/disinfection.webp",
     link: "/products/biomedical-liquid-waste-disinfection-system",
     category: "Disinfection",
     views: [
@@ -183,22 +183,15 @@ export const productGalleryItems: ProductGalleryItem[] = [
         id: "v3-1",
         title: "Dedicated Electrochemical Disinfection Unit",
         viewTag: "System Overview",
-        image: images.product.product2 || "/assests/images/home/Biomedical Liquid Waste Disinfection System.png",
+        image: "/assests/images/product-gallery/disinfection-overview.webp",
         description: "Dedicated electrochemical disinfection unit eliminating bacterial pathogens without hazardous storage.",
       },
       {
         id: "v3-2",
-        title: "Electrochemical Reaction Module",
-        viewTag: "Disinfection Core",
-        image: images.treatment || "/assests/images/home/Treatment.png",
-        description: "Internal in-situ active oxidant generator and flow-through electrochemical disinfection cell.",
-      },
-      {
-        id: "v3-3",
-        title: "Point-of-Source Disinfection Assembly",
-        viewTag: "Station Installation",
-        image: images.productBML || "/assests/images/products/BML.png",
-        description: "Ergonomic stainless-steel cabinet configuration ready for localized surgical or lab effluent treatment.",
+        title: "Dedicated Disinfection Unit",
+        viewTag: "Front View",
+        image: "/assests/images/product-gallery/disinfection-front.webp",
+        description: "Front view of the disinfection unit with its touchscreen panel, inlet ports and integrated sink.",
       },
     ],
   },

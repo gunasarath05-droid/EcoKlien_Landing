@@ -3,117 +3,143 @@
 import React from "react";
 import Image from "next/image";
 import { images } from "@/data/images";
-import { LuMaximize2, LuBoxes, LuPlug } from "react-icons/lu";
+import { LuShrink, LuBlocks, LuPlug } from "react-icons/lu";
 import { motion } from "motion/react";
 import { useMessages } from "@/i18n/LocaleProvider";
 import { productGalleryMessages } from "@/i18n/messages/gallery";
 
+const ease = [0.16, 1, 0.3, 1] as const;
+
+// Left: the system family shot; right: the point-of-source sink shot.
+// Interim images until the final photos for this section are supplied.
+const FAMILY_IMAGE = images.heroAdvancedTreatmentCabinet;
+const SINK_IMAGE = images.bloodToWater;
+
 export default function ProductGalleryTechSection() {
   const { tech } = useMessages(productGalleryMessages);
   const features = [
-    { icon: LuMaximize2, ...tech.features.compact },
-    { icon: LuBoxes, ...tech.features.modular },
+    { icon: LuShrink, ...tech.features.compact },
+    { icon: LuBlocks, ...tech.features.modular },
     { icon: LuPlug, ...tech.features.plugAndPlay },
   ];
 
   return (
-    <section className="py-16 sm:py-24 bg-[#F8FAF8] border-y border-[#EAEFEA]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div className="space-y-4 mb-12 sm:mb-16">
-          <div className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 bg-[#00A859] shrink-0" />
-            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#00A859] font-medium">
-              {tech.eyebrow}
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-end">
-            <div className="lg:col-span-7">
-              <h2 className="text-[32px] sm:text-[42px] font-semibold text-[#0E291E] tracking-tight leading-[1.08]">
-                {tech.titleLine1}<br />
+    <section>
+      {/* ===================================================== */}
+      {/* Tinted band: heading + system family / sink photos     */}
+      {/* ===================================================== */}
+      <div className="bg-[#F0F2EE]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 lg:py-24">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end mb-10 lg:mb-12">
+            <motion.div
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, ease }}
+              className="lg:col-span-7"
+            >
+              <div className="flex items-center gap-2.5 mb-4">
+                <span className="w-1.5 h-1.5 bg-[#13a538] shrink-0" />
+                <span className="text-[11px] font-mono uppercase tracking-[0.04em] text-[#5d6762]">{tech.eyebrow}</span>
+              </div>
+              <h2 className="text-[28px] sm:text-[34px] lg:text-[38px] font-normal text-[#0e2a1e] tracking-[-0.01em] leading-[1.1]">
+                {tech.titleLine1}
+                <br />
                 {tech.titleLine2}
               </h2>
-            </div>
-            <div className="lg:col-span-5 lg:pb-1">
-              <p className="text-[14px] sm:text-[15px] text-[#55645C] leading-relaxed font-normal">
-                {tech.description}
-              </p>
-            </div>
+            </motion.div>
+            <motion.p
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, delay: 0.15, ease }}
+              className="lg:col-span-5 lg:pb-2 text-[14px] sm:text-[15px] text-[#5d6762] leading-[1.6] font-normal max-w-[420px]"
+            >
+              {tech.description}
+            </motion.p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            {/* System family */}
+            <motion.figure
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.7, ease }}
+              className="lg:col-span-7"
+            >
+              <div className="relative w-full h-[280px] sm:h-[380px] lg:h-[460px] rounded-[20px] overflow-hidden bg-[#E4E9E3]">
+                <Image
+                  src={FAMILY_IMAGE}
+                  alt={tech.familyAlt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 720px"
+                  className="object-cover object-center"
+                />
+                <div className="absolute bottom-4 start-4 sm:bottom-5 sm:start-5 bg-white/95 rounded-[10px] px-3.5 py-2 sm:px-4 sm:py-2.5 shadow-sm">
+                  <span className="text-[10px] sm:text-[11px] font-mono tracking-[0.03em] text-[#1b2a22] font-medium">
+                    {tech.familyBadge}
+                  </span>
+                </div>
+              </div>
+              <figcaption className="mt-4 text-[10.5px] font-mono uppercase tracking-[0.06em] text-[#5d6762]">
+                {tech.familyCaption}
+              </figcaption>
+            </motion.figure>
+
+            {/* Point-of-source collection */}
+            <motion.figure
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.7, delay: 0.1, ease }}
+              className="lg:col-span-5"
+            >
+              <div className="relative w-full h-[280px] sm:h-[380px] lg:h-[460px] rounded-[20px] overflow-hidden bg-[#E4E9E3]">
+                <Image
+                  src={SINK_IMAGE}
+                  alt={tech.sinkAlt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 500px"
+                  className="object-cover object-center"
+                />
+              </div>
+              <figcaption className="mt-4 text-[10.5px] font-mono uppercase tracking-[0.06em] text-[#5d6762]">
+                {tech.sinkCaption}
+              </figcaption>
+            </motion.figure>
           </div>
         </div>
+      </div>
 
-        {/* Two Side-by-Side Images */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 mb-14 sm:mb-16">
-          {/* Left: System Family */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55 }}
-            className="space-y-3"
-          >
-            <div className="relative aspect-[16/11] w-full rounded-[20px] overflow-hidden bg-[#10241B] border border-[#E5EBE6] shadow-xs">
-              <Image
-                src={images.product.product1 || "/assests/images/home/Hospital Effluent Treatment Systems.png"}
-                alt={tech.familyAlt}
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover object-center"
-              />
-              <div className="absolute bottom-3 start-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-mono uppercase tracking-wider text-[#18251E] font-medium shadow-sm">
-                {tech.familyBadge}
-              </div>
-            </div>
-            <div className="text-[10.5px] font-mono uppercase tracking-[0.16em] text-[#738479]">
-              {tech.familyCaption}
-            </div>
-          </motion.div>
-
-          {/* Right: Point of Source Collection */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55, delay: 0.1 }}
-            className="space-y-3"
-          >
-            <div className="relative aspect-[16/11] w-full rounded-[20px] overflow-hidden bg-[#F0F3F1] border border-[#E5EBE6] shadow-xs">
-              <Image
-                src={images.bloodToWater || "/assests/images/blood to water.png"}
-                alt={tech.sinkAlt}
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="text-[10.5px] font-mono uppercase tracking-[0.16em] text-[#738479]">
-              {tech.sinkCaption}
-            </div>
-          </motion.div>
-        </div>
-
-        {/* 3 Columns Features Row */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 pt-4">
-          {features.map((feat, idx) => {
-            const Icon = feat.icon;
-            return (
-              <div key={idx} className="space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-white border border-[#E5EBE6] flex items-center justify-center text-[#00A859] shadow-xs">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <h3 className="text-[17px] font-semibold text-[#0E291E] tracking-tight">
-                  {feat.title}
-                </h3>
-                <p className="text-[13.5px] text-[#55645C] leading-relaxed">
-                  {feat.description}
-                </p>
-              </div>
-            );
-          })}
+      {/* ===================================================== */}
+      {/* White band: three features with a rule above each      */}
+      {/* ===================================================== */}
+      <div className="bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-16 lg:py-20">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 lg:gap-10">
+            {features.map((feat, idx) => {
+              const Icon = feat.icon;
+              return (
+                <motion.div
+                  key={idx}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-50px" }}
+                  transition={{ delay: idx * 0.08, duration: 0.55, ease }}
+                  className="border-t border-[#DCE3DD] pt-6"
+                >
+                  <Icon className="w-5 h-5 mb-5 text-[#0e2a1e]" strokeWidth={1.6} />
+                  <h3 className="text-[18px] sm:text-[20px] font-normal text-[#0e2a1e] mb-3 leading-[1.2]">{feat.title}</h3>
+                  <p className="text-[14px] sm:text-[15px] text-[#5d6762] leading-[1.6] font-normal max-w-[340px]">
+                    {feat.description}
+                  </p>
+                </motion.div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>
   );
 }
-

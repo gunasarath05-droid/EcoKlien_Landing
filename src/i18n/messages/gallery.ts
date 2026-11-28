@@ -152,6 +152,10 @@ export const productGalleryMessages = defineMessages(
     },
     grid: {
       allProducts: "All products",
+      designedFor: "DESIGNED FOR",
+      viewPhotos: "View photos",
+      productPhotos: "PRODUCT PHOTOS",
+      cardsNote: "Product imagery illustrates the system range. The appropriate configuration is discussed around wastewater source, composition, volume and facility requirements.",
       searchPlaceholder: "Search views, angles...",
       clearSearch: "Clear search",
       systemViewsCount: "{count} SYSTEM VIEWS",
@@ -164,13 +168,13 @@ export const productGalleryMessages = defineMessages(
         "Product imagery showcases authentic architectural views, internal reactors, front panels, and plumbing connections of ECOKlien's modular wastewater treatment systems.",
     },
     tech: {
-      eyebrow: "ENGINEERING FOR YOUR FACILITY",
+      eyebrow: "ENGINEERED FOR YOUR FACILITY",
       titleLine1: "Serious technology.",
       titleLine2: "Practical proportions.",
       description: "A compact, modular and plug-and-play approach to treatment within the facility.",
       familyAlt: "ECOKlien System Family",
       familyBadge: "ECOKlien / SYSTEM FAMILY",
-      familyCaption: "HYBRID ELECTROCHEMICAL TREATMENT APPROACH",
+      familyCaption: "A SHARED ELECTROCHEMICAL TREATMENT APPROACH",
       sinkAlt: "Point of Source Collection Sink",
       sinkCaption: "POINT-OF-SOURCE / LIQUID WASTE COLLECTION",
       features: {
@@ -210,6 +214,10 @@ export const productGalleryMessages = defineMessages(
     },
     grid: {
       allProducts: "Todos los productos",
+      designedFor: "DISEÑADO PARA",
+      viewPhotos: "Ver fotos",
+      productPhotos: "FOTOS DEL PRODUCTO",
+      cardsNote: "Las imágenes de los productos ilustran la gama de sistemas. La configuración adecuada se define en función del origen, la composición y el volumen de las aguas residuales y de los requisitos de la instalación.",
       searchPlaceholder: "Buscar vistas, ángulos...",
       clearSearch: "Borrar búsqueda",
       systemViewsCount: "{count} VISTAS DEL SISTEMA",
@@ -222,14 +230,14 @@ export const productGalleryMessages = defineMessages(
         "Las imágenes de los productos muestran vistas arquitectónicas reales, reactores internos, paneles frontales y conexiones de tuberías de los sistemas modulares de tratamiento de aguas residuales de ECOKlien.",
     },
     tech: {
-      eyebrow: "INGENIERÍA PARA SU INSTALACIÓN",
+      eyebrow: "DISEÑADO PARA SU INSTALACIÓN",
       titleLine1: "Tecnología seria.",
       titleLine2: "Proporciones prácticas.",
       description:
         "Un enfoque compacto, modular y plug-and-play (listo para usar) para el tratamiento dentro de la instalación.",
       familyAlt: "Familia de sistemas ECOKlien",
       familyBadge: "ECOKlien / FAMILIA DE SISTEMAS",
-      familyCaption: "ENFOQUE DE TRATAMIENTO ELECTROQUÍMICO HÍBRIDO",
+      familyCaption: "UN ENFOQUE DE TRATAMIENTO ELECTROQUÍMICO COMÚN",
       sinkAlt: "Lavabo de recolección en el punto de origen",
       sinkCaption: "PUNTO DE ORIGEN / RECOLECCIÓN DE RESIDUOS LÍQUIDOS",
       features: {
@@ -269,6 +277,10 @@ export const productGalleryMessages = defineMessages(
     },
     grid: {
       allProducts: "جميع المنتجات",
+      designedFor: "مصمَّم لـ",
+      viewPhotos: "عرض الصور",
+      productPhotos: "صور المنتج",
+      cardsNote: "توضّح صور المنتجات مجموعة الأنظمة. ويُناقَش التكوين المناسب وفقًا لمصدر مياه الصرف وتركيبها وحجمها ومتطلبات المنشأة.",
       searchPlaceholder: "ابحث في المناظر والزوايا...",
       clearSearch: "مسح البحث",
       systemViewsCount: "مناظر النظام: {count}",
@@ -287,7 +299,7 @@ export const productGalleryMessages = defineMessages(
       description: "نهج مدمج ومعياري وجاهز للتشغيل الفوري (plug-and-play) للمعالجة داخل المنشأة.",
       familyAlt: "عائلة أنظمة ECOKlien",
       familyBadge: "ECOKlien / عائلة الأنظمة",
-      familyCaption: "نهج المعالجة الكهروكيميائية الهجينة",
+      familyCaption: "نهج مشترك للمعالجة الكهروكيميائية",
       sinkAlt: "حوض التجميع عند نقطة المصدر",
       sinkCaption: "نقطة المصدر / تجميع النفايات السائلة",
       features: {

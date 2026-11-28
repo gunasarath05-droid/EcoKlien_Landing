@@ -24,9 +24,9 @@ export const productGallery: GalleryTranslations["productGallery"] = [
       },
       {
         id: "v1-2",
-        title: "El nuevo sistema BML — Pantalla de control",
-        viewTag: "Panel táctil",
-        description: "Panel táctil PLC interactivo para la supervisión en tiempo real y la automatización de ciclos.",
+        title: "El nuevo sistema BML",
+        viewTag: "Vista en ángulo",
+        description: "Vista en ángulo del nuevo sistema BML, con su panel de control táctil y sus puertos de entrada.",
       },
       {
         id: "v1-3",
@@ -83,10 +83,9 @@ export const productGallery: GalleryTranslations["productGallery"] = [
       },
       {
         id: "v2-4",
-        title: "Sistema de tratamiento de efluentes hospitalarios",
-        viewTag: "Vista posterior",
-        description:
-          "Conjunto posterior que muestra las conexiones de la bomba de entrada de efluentes, los puertos de sensores y las líneas de drenaje.",
+        title: "Sistema de tratamiento de efluentes hospitalarios — Panel de control",
+        viewTag: "Pantalla táctil HMI",
+        description: "Pantalla táctil HMI para supervisar y controlar el proceso de tratamiento.",
       },
       {
         id: "v2-5",
@@ -115,17 +114,9 @@ export const productGallery: GalleryTranslations["productGallery"] = [
       },
       {
         id: "v3-2",
-        title: "Módulo de reacción electroquímica",
-        viewTag: "Núcleo de desinfección",
-        description:
-          "Generador interno de oxidantes activos in situ y celda de desinfección electroquímica de flujo continuo.",
-      },
-      {
-        id: "v3-3",
-        title: "Conjunto de desinfección en el punto de origen",
-        viewTag: "Instalación en estación",
-        description:
-          "Configuración de gabinete ergonómico de acero inoxidable, lista para el tratamiento localizado de efluentes quirúrgicos o de laboratorio.",
+        title: "Unidad de desinfección específica",
+        viewTag: "Vista frontal",
+        description: "Vista frontal de la unidad de desinfección con su panel táctil, puertos de entrada y lavabo integrado.",
       },
     ],
   },
