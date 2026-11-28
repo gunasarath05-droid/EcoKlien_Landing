@@ -3,7 +3,7 @@
 import React, { useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import { EventItem, galleryEvents } from "@/data/gallery";
-import { LuArrowLeft, LuArrowUpRight, LuPlay, LuSearch, LuX } from "react-icons/lu";
+import { LuArrowUpRight, LuPlay, LuSearch, LuX } from "react-icons/lu";
 import { motion } from "motion/react";
 import PhotoLightboxModal, { type LightboxItem } from "./PhotoLightboxModal";
 import { useMessages } from "@/i18n/LocaleProvider";
@@ -154,11 +154,12 @@ export default function PhotoGalleryGrid({ events = galleryEvents }: PhotoGaller
                 </button>
               )}
             </div>
-            <div className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#738479] text-end shrink-0 whitespace-nowrap">
-              {selectedEvent
-                ? formatCount(t.photosCount, selectedEvent.photos.length)
-                : formatCount(t.eventsCount, visibleEvents.length)}
-            </div>
+            {/* Number of events in the overview; an open event shows its counts in its section headings. */}
+            {!selectedEvent && (
+              <div className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#738479] text-end shrink-0 whitespace-nowrap">
+                {formatCount(t.eventsCount, visibleEvents.length)}
+              </div>
+            )}
           </div>
         </div>
 
@@ -167,32 +168,19 @@ export default function PhotoGalleryGrid({ events = galleryEvents }: PhotoGaller
           /* ONE EVENT: photos, then certificates row, then video     */
           /* ======================================================= */
           <div className="pt-10 sm:pt-12 space-y-12 sm:space-y-14">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-5">
-              <div className="space-y-3">
-                <button
-                  type="button"
-                  onClick={() => selectEvent("all")}
-                  className="inline-flex items-center gap-1.5 text-[12.5px] font-medium text-[#55645C] hover:text-[#00A859] transition-colors cursor-pointer"
-                >
-                  <LuArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-                  <span>{t.backToAll}</span>
-                </button>
-                <div className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 bg-[#00A859] shrink-0" />
-                  <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#5D6B62] font-medium">
-                    {selectedEvent.eyebrow}
-                  </span>
-                </div>
-                <h2 className="text-[26px] sm:text-[32px] font-medium text-[#0E291E] tracking-tight leading-tight">
-                  {selectedEvent.title}
-                </h2>
-                <p className="text-[14px] text-[#55645C]">
-                  {selectedEvent.location} · {selectedEvent.year}
-                </p>
+            <div className="space-y-3">
+              <div className="flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-[#00A859] shrink-0" />
+                <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#5D6B62] font-medium">
+                  {selectedEvent.eyebrow}
+                </span>
               </div>
-              <div className="text-[10.5px] font-mono uppercase tracking-wider text-[#738479] sm:text-end">
-                {eventCounts(selectedEvent)}
-              </div>
+              <h2 className="text-[26px] sm:text-[32px] font-medium text-[#0E291E] tracking-tight leading-tight">
+                {selectedEvent.title}
+              </h2>
+              <p className="text-[14px] text-[#55645C]">
+                {selectedEvent.location} · {selectedEvent.year}
+              </p>
             </div>
 
             {selectedEvent.photos.length > 0 && (

@@ -26,7 +26,6 @@ export const photoGalleryMessages = defineMessages(
     grid: {
       allEvents: "All events",
       viewEvent: "View event",
-      backToAll: "Back to all events",
       eventPhotos: "EVENT PHOTOS",
       eventsCount: "{count} EVENTS",
       searchPlaceholder: "Search events, photos...",
@@ -68,7 +67,6 @@ export const photoGalleryMessages = defineMessages(
     grid: {
       allEvents: "Todos los eventos",
       viewEvent: "Ver evento",
-      backToAll: "Volver a todos los eventos",
       eventPhotos: "FOTOS DEL EVENTO",
       eventsCount: "{count} EVENTOS",
       searchPlaceholder: "Buscar eventos, fotos...",
@@ -110,7 +108,6 @@ export const photoGalleryMessages = defineMessages(
     grid: {
       allEvents: "جميع الفعاليات",
       viewEvent: "عرض الفعالية",
-      backToAll: "العودة إلى جميع الفعاليات",
       eventPhotos: "صور الفعالية",
       eventsCount: "{count} فعاليات",
       searchPlaceholder: "ابحث في الفعاليات والصور...",
