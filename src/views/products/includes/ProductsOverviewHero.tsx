@@ -15,21 +15,21 @@ export default function ProductsOverviewHero() {
 
   return (
     <section className="relative overflow-hidden bg-white">
-      {/* Blood-to-water splash running across the section. On wide screens (xl+) the whole image shows at
-          its own proportions (2816x1536, full width) and the hero is as tall as the image; on smaller
-          screens it is cropped to cover, so the splash does not run behind the title. */}
-      <div className="absolute inset-0 xl:inset-auto xl:top-0 xl:left-0 xl:right-0 xl:aspect-[2816/1536] pointer-events-none">
+      {/* Blood-to-water splash covering the whole hero. The hero is as tall as the image would be at full
+          width (54.55vw, the image's 2816x1536 ratio) but never taller than 820px: up to ~1500px wide the
+          whole image shows, on wider screens it is trimmed slightly at the top and bottom. */}
+      <div className="absolute inset-0 pointer-events-none">
         <Image
           src={images.bloodToWater}
           alt={t.splashAlt}
           fill
           sizes="100vw"
           priority
-          className="object-cover object-[30%_center] md:object-center xl:object-top"
+          className="object-cover object-[30%_center] md:object-center"
         />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-20 lg:pt-28 pb-16 xl:pb-10 flex flex-col items-center text-center min-h-[560px] lg:min-h-[640px] xl:min-h-[calc(54.55vw-24px)]">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-20 lg:pt-28 pb-16 xl:pb-10 flex flex-col items-center text-center min-h-[560px] lg:min-h-[640px] xl:min-h-[min(calc(54.55vw-24px),796px)]">
         <motion.h1
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
