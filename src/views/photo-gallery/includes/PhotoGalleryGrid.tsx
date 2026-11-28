@@ -173,9 +173,11 @@ export default function PhotoGalleryGrid({
             {/* Counts Badge */}
             <div className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#738479] text-end shrink-0">
               <div>{formatCount(t.photosCount, totalPhotos)}</div>
-              <div className="text-[10px] text-[#8F9E94]">
-                {formatCount(t.certificatesCount, totalCerts)} · {formatCount(t.videoCount, totalVids)}
-              </div>
+              {(totalCerts > 0 || totalVids > 0) && (
+                <div className="text-[10px] text-[#8F9E94]">
+                  {formatCount(t.certificatesCount, totalCerts)} · {formatCount(t.videoCount, totalVids)}
+                </div>
+              )}
             </div>
           </div>
         </div>

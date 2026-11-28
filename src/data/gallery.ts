@@ -204,129 +204,134 @@ export const productGalleryItems: ProductGalleryItem[] = [
   },
 ];
 
-// Medlab Middle East 2023 - Dubai Expo Photos
-export const dubaiExpoPhotos: PhotoGalleryItem[] = [
-  {
-    id: "dubai-photo-1",
-    title: "Exhibition booth",
-    eyebrow: "EVENTS / EXHIBITIONS",
-    image: "/assests/images/events/exhibition_1.jpeg",
-  },
-  {
-    id: "dubai-photo-2",
-    title: "Product demonstration",
-    eyebrow: "EVENTS / EXHIBITIONS",
-    image: "/assests/images/events/exhibition_2.jpeg",
-  },
-  {
-    id: "dubai-photo-3",
-    title: "Engaging the industry",
-    eyebrow: "EVENTS / EXHIBITIONS",
-    image: "/assests/images/events/exhibition_3.jpeg",
-  },
-];
-
-// Medical Expo Hyderabad Photos (Downloaded directly from ecoklien.com)
-export const hyderabadExpoPhotos: PhotoGalleryItem[] = [
-  {
-    id: "hyd-photo-1",
-    title: "Exhibition Stall Showcase",
-    eyebrow: "MEDICAL EXPO / HYDERABAD",
-    image: "/assests/images/events/hyderabad_expo_1.jpg",
-  },
-  {
-    id: "hyd-photo-2",
-    title: "Healthcare Delegates Discussion",
-    eyebrow: "MEDICAL EXPO / HYDERABAD",
-    image: "/assests/images/events/hyderabad_expo_2.jpg",
-  },
-  {
-    id: "hyd-photo-3",
-    title: "Biomedical Platform Presentation",
-    eyebrow: "MEDICAL EXPO / HYDERABAD",
-    image: "/assests/images/events/hyderabad_expo_3.jpg",
-  },
-];
-
-// International Participation Certificates
-export const eventCertificates: CertificateItem[] = [
-  {
-    id: "cert-1",
-    title: "East Africa Pharma & Lab Expo 2023",
-    eyebrow: "PARTICIPATION / KENYA 2023",
-    image: "/assests/images/events/certificate_1.jpg",
-  },
-  {
-    id: "cert-2",
-    title: "Nepal Medical & Healthcare Show 2024",
-    eyebrow: "PARTICIPATION / NEPAL 2024",
-    image: "/assests/images/events/certificate_2.jpg",
-  },
-  {
-    id: "cert-3",
-    title: "Nepal Medical & Healthcare Show 2025",
-    eyebrow: "PARTICIPATION / NEPAL 2025",
-    image: "/assests/images/events/certificate_3.jpg",
-  },
-];
-
-// Events list - Photo Gallery strictly contains events only!
+// Photo Gallery events, newest first: up to 15 photos each, chosen from the event folders the team
+// supplied (duplicates removed). Files live in /assests/images/events/<event-slug>/.
 export const galleryEvents: EventItem[] = [
   {
-    id: "medlab-dubai-2023",
-    slug: "medlab-middle-east-2023",
-    title: "Medlab Middle East 2023 — Dubai Expo",
-    filterLabel: "Dubai Expo 2023",
-    location: "Dubai World Trade Centre, UAE",
-    year: "2023",
-    eyebrow: "EVENTS & EXHIBITIONS · MEDLAB DUBAI 2023",
-    photos: dubaiExpoPhotos,
-    video: {
-      id: "dubai-video-1",
-      title: "Medlab Middle East 2023 — Dubai Expo",
-      eyebrow: "MEDLAB MIDDLE EAST 2023",
-      description: "Related event video: ECOKlien at Medlab Middle East 2023",
-      thumbnail: "/assests/images/events/dubai_expo_video.png",
-      youtubeId: "ce_dhnb_mPE",
-      videoUrl: "https://youtube.com/shorts/ce_dhnb_mPE?si=af9KhRiMquZp7TxW",
-    },
+    id: "medicall-chennai-2026",
+    slug: "medicall-chennai-2026",
+    title: "Medicall Chennai 2026",
+    filterLabel: "Chennai 2026",
+    location: "Chennai, India",
+    year: "2026",
+    eyebrow: "EVENTS & EXHIBITIONS · MEDICALL CHENNAI 2026",
+    photos: [
+      { id: "medicall-chennai-2026-01", title: "Visitors at the booth", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-01.jpg" },
+      { id: "medicall-chennai-2026-02", title: "Product demonstration", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-02.jpg" },
+      { id: "medicall-chennai-2026-03", title: "The ECOKlien booth", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-03.jpg" },
+      { id: "medicall-chennai-2026-04", title: "Discussion with visitors", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-04.jpg" },
+      { id: "medicall-chennai-2026-05", title: "Product demonstration", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-05.jpg" },
+      { id: "medicall-chennai-2026-06", title: "Visitors at the booth", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-06.jpg" },
+      { id: "medicall-chennai-2026-07", title: "Discussion with visitors", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-07.jpg" },
+      { id: "medicall-chennai-2026-08", title: "Visitors at the booth", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-08.jpg" },
+      { id: "medicall-chennai-2026-09", title: "The ECOKlien booth", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-09.jpg" },
+      { id: "medicall-chennai-2026-10", title: "Discussion with visitors", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-10.jpg" },
+      { id: "medicall-chennai-2026-11", title: "System on display", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-11.jpg" },
+      { id: "medicall-chennai-2026-12", title: "Discussion with visitors", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-12.jpg" },
+      { id: "medicall-chennai-2026-13", title: "Discussion with visitors", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-13.jpg" },
+      { id: "medicall-chennai-2026-14", title: "The ECOKlien team", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-14.jpg" },
+      { id: "medicall-chennai-2026-15", title: "The ECOKlien team", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-15.jpg" },
+    ],
   },
   {
-    id: "medical-expo-hyderabad-2025",
-    slug: "medical-expo-hyderabad",
-    title: "Medical Expo Hyderabad",
-    filterLabel: "Hyderabad Expo",
+    id: "medicall-hyderabad-2025",
+    slug: "medicall-hyderabad-2025",
+    title: "Medicall Exhibition 2025 — Hyderabad",
+    filterLabel: "Hyderabad 2025",
     location: "HITEX Exhibition Centre, Hyderabad",
     year: "2025",
-    eyebrow: "EVENTS & EXHIBITIONS · MEDICAL EXPO HYDERABAD",
-    photos: hyderabadExpoPhotos,
-    // Video and certificates are optional (not present for this event)
+    eyebrow: "EVENTS & EXHIBITIONS · MEDICALL HYDERABAD 2025",
+    photos: [
+      { id: "medicall-hyderabad-2025-01", title: "Discussion with visitors", eyebrow: "MEDICALL / HYDERABAD 2025", image: "/assests/images/events/medicall-hyderabad-2025/medicall-hyderabad-2025-01.jpg" },
+      { id: "medicall-hyderabad-2025-02", title: "Product demonstration", eyebrow: "MEDICALL / HYDERABAD 2025", image: "/assests/images/events/medicall-hyderabad-2025/medicall-hyderabad-2025-02.jpg" },
+      { id: "medicall-hyderabad-2025-03", title: "Meeting with a visitor", eyebrow: "MEDICALL / HYDERABAD 2025", image: "/assests/images/events/medicall-hyderabad-2025/medicall-hyderabad-2025-03.jpg" },
+    ],
   },
   {
-    id: "international-expos-nepal-kenya",
-    slug: "nepal-kenya-shows",
-    title: "East Africa & Nepal Healthcare Shows",
-    filterLabel: "Kenya & Nepal Shows",
-    location: "Nairobi, Kenya & Kathmandu, Nepal",
-    year: "2023 - 2025",
-    eyebrow: "PARTICIPATION CERTIFICATES · INTERNATIONAL SHOWS",
-    photos: [],
-    certificates: eventCertificates,
+    id: "nepal-medical-show-2025",
+    slug: "nepal-medical-show-2025",
+    title: "Nepal Medical Show 2025",
+    filterLabel: "Nepal 2025",
+    location: "Kathmandu, Nepal",
+    year: "2025",
+    eyebrow: "EVENTS & EXHIBITIONS · NEPAL MEDICAL SHOW 2025",
+    photos: [
+      { id: "nepal-medical-show-2025-01", title: "The ECOKlien team", eyebrow: "NEPAL MEDICAL SHOW / 2025", image: "/assests/images/events/nepal-medical-show-2025/nepal-medical-show-2025-01.jpg" },
+      { id: "nepal-medical-show-2025-02", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2025", image: "/assests/images/events/nepal-medical-show-2025/nepal-medical-show-2025-02.jpg" },
+    ],
   },
-];
-
-// Backwards-compatible exports for existing imports
-export const photoGalleryItems = dubaiExpoPhotos;
-export const eventExhibitionPhotos = dubaiExpoPhotos;
-export const eventVideos = [
   {
-    id: "dubai-video-1",
-    title: "Medlab Middle East 2023 — Dubai Expo",
-    eyebrow: "MEDLAB MIDDLE EAST 2023",
-    description: "Related event video: ECOKlien at Medlab Middle East 2023",
-    thumbnail: "/assests/images/events/dubai_expo_video.png",
-    youtubeId: "ce_dhnb_mPE",
-    videoUrl: "https://youtube.com/shorts/ce_dhnb_mPE?si=af9KhRiMquZp7TxW",
+    id: "nepal-medical-show-2024",
+    slug: "nepal-medical-show-2024",
+    title: "Nepal Medical Show 2024",
+    filterLabel: "Nepal 2024",
+    location: "Bhrikuti Mandap, Kathmandu, Nepal",
+    year: "2024",
+    eyebrow: "EVENTS & EXHIBITIONS · NEPAL MEDICAL SHOW 2024",
+    photos: [
+      { id: "nepal-medical-show-2024-01", title: "Exhibition venue", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-01.jpg" },
+      { id: "nepal-medical-show-2024-02", title: "Visitors at the booth", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-02.jpg" },
+      { id: "nepal-medical-show-2024-03", title: "Visitors at the booth", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-03.jpg" },
+      { id: "nepal-medical-show-2024-04", title: "The ECOKlien booth", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-04.jpg" },
+      { id: "nepal-medical-show-2024-05", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-05.jpg" },
+      { id: "nepal-medical-show-2024-06", title: "Discussion with visitors", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-06.jpg" },
+      { id: "nepal-medical-show-2024-07", title: "The ECOKlien booth", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-07.jpg" },
+      { id: "nepal-medical-show-2024-08", title: "Visitors at the booth", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-08.jpg" },
+      { id: "nepal-medical-show-2024-09", title: "System on display", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-09.jpg" },
+      { id: "nepal-medical-show-2024-10", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-10.jpg" },
+      { id: "nepal-medical-show-2024-11", title: "Product demonstration", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-11.jpg" },
+      { id: "nepal-medical-show-2024-12", title: "Participation certificate", eyebrow: "NEPAL MEDICAL SHOW / 2024", image: "/assests/images/events/nepal-medical-show-2024/nepal-medical-show-2024-12.jpg" },
+    ],
+  },
+  {
+    id: "bangkok-medical-expo-2023",
+    slug: "bangkok-medical-expo-2023",
+    title: "Bangkok Medical Expo 2023",
+    filterLabel: "Bangkok 2023",
+    location: "Bangkok, Thailand",
+    year: "2023",
+    eyebrow: "EVENTS & EXHIBITIONS · BANGKOK MEDICAL EXPO · SEPTEMBER 2023",
+    photos: [
+      { id: "bangkok-medical-expo-2023-01", title: "Meeting with a visitor", eyebrow: "BANGKOK MEDICAL EXPO / 2023", image: "/assests/images/events/bangkok-medical-expo-2023/bangkok-medical-expo-2023-01.jpg" },
+      { id: "bangkok-medical-expo-2023-02", title: "Visitors at the booth", eyebrow: "BANGKOK MEDICAL EXPO / 2023", image: "/assests/images/events/bangkok-medical-expo-2023/bangkok-medical-expo-2023-02.jpg" },
+      { id: "bangkok-medical-expo-2023-03", title: "Visitors at the booth", eyebrow: "BANGKOK MEDICAL EXPO / 2023", image: "/assests/images/events/bangkok-medical-expo-2023/bangkok-medical-expo-2023-03.jpg" },
+      { id: "bangkok-medical-expo-2023-04", title: "Discussion with visitors", eyebrow: "BANGKOK MEDICAL EXPO / 2023", image: "/assests/images/events/bangkok-medical-expo-2023/bangkok-medical-expo-2023-04.jpg" },
+      { id: "bangkok-medical-expo-2023-05", title: "Visitors at the booth", eyebrow: "BANGKOK MEDICAL EXPO / 2023", image: "/assests/images/events/bangkok-medical-expo-2023/bangkok-medical-expo-2023-05.jpg" },
+    ],
+  },
+  {
+    id: "vietnam-medi-pharm-2023",
+    slug: "vietnam-medi-pharm-2023",
+    title: "Vietnam Medi-Pharm Expo 2023",
+    filterLabel: "Vietnam 2023",
+    location: "Vietnam",
+    year: "2023",
+    eyebrow: "EVENTS & EXHIBITIONS · VIETNAM MEDI-PHARM EXPO 2023",
+    photos: [
+      { id: "vietnam-medi-pharm-2023-01", title: "India Pavilion", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-01.jpg" },
+      { id: "vietnam-medi-pharm-2023-02", title: "Meeting with a visitor", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-02.jpg" },
+      { id: "vietnam-medi-pharm-2023-03", title: "The ECOKlien booth", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-03.jpg" },
+      { id: "vietnam-medi-pharm-2023-04", title: "The ECOKlien booth", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-04.jpg" },
+      { id: "vietnam-medi-pharm-2023-05", title: "Product demonstration", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-05.jpg" },
+      { id: "vietnam-medi-pharm-2023-06", title: "India Pavilion", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-06.jpg" },
+      { id: "vietnam-medi-pharm-2023-07", title: "Discussion with visitors", eyebrow: "VIETNAM MEDI-PHARM / 2023", image: "/assests/images/events/vietnam-medi-pharm-2023/vietnam-medi-pharm-2023-07.jpg" },
+    ],
+  },
+  {
+    id: "ishwmcon-2023",
+    slug: "ishwmcon-2023",
+    title: "ISHWMCON 2023",
+    filterLabel: "ISHWMCON 2023",
+    location: "India",
+    year: "2023",
+    eyebrow: "EVENTS & EXHIBITIONS · ISHWMCON 2023",
+    photos: [
+      { id: "ishwmcon-2023-01", title: "Exhibition venue", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-01.jpg" },
+      { id: "ishwmcon-2023-02", title: "The ECOKlien team", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-02.jpg" },
+      { id: "ishwmcon-2023-03", title: "The ECOKlien booth", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-03.jpg" },
+      { id: "ishwmcon-2023-04", title: "Product demonstration", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-04.jpg" },
+      { id: "ishwmcon-2023-05", title: "System on display", eyebrow: "ISHWMCON / 2023", image: "/assests/images/events/ishwmcon-2023/ishwmcon-2023-05.jpg" },
+    ],
   },
 ];
 
