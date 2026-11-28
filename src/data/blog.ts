@@ -63,7 +63,7 @@ export const blogPosts: BlogPost[] = [
     category: "WATER SCARCITY",
     filterCategory: "Applications",
     excerpt: "Nepal paints a picture of abundant water wealth. But, is that the whole truth?",
-    image: "/assests/images/blog/a-paradox-of-plenty-water-scarcity-in-nepal.jpg",
+    image: "/assests/images/blog/a-paradox-of-plenty-water-scarcity-in-nepal-cover.jpg",
     content: {
       leadParagraph: "Nepal, nestled in the heart of the Himalayas, is a land of hydrological wonders. It is often nicknamed the “water tower of Asia.” Towering glaciers, some of the highest in the world, feeding numerous perennial rivers like the Koshi, Gandaki, and Karnali. Lush valleys cradle glistening lakes, and the monsoon season brings heavy rainfall, further enriching the country’s water resources. Despite covering only 0.1% of the global landmass, Nepal possesses about 2.72% of the world’s freshwater resources, sustaining its rich biodiversity, supporting agricultural activities, and providing hydropower for energy production. It paints a picture of abundant water wealth. But, is that the whole truth?",
       sections: [
@@ -128,7 +128,7 @@ export const blogPosts: BlogPost[] = [
     category: "PUBLIC HEALTH",
     filterCategory: "Applications",
     excerpt: "Biomedical liquid waste management has become more crucial than ever.",
-    image: "/assests/images/blog/antimicrobial-resistance-biomedical-liquid-waste.jpg",
+    image: "/assests/images/blog/antimicrobial-resistance-biomedical-liquid-waste-cover.jpg",
     content: {
       leadParagraph: "In the face of an urgent global health threat of antimicrobial resistance (AMR), effective biomedical liquid waste management has become more crucial than ever.",
       sections: [
@@ -195,7 +195,7 @@ export const blogPosts: BlogPost[] = [
     category: "RECLAIMED WATER",
     filterCategory: "Technology",
     excerpt: "Misconceptions of reclaimed water and how ECOKlien overcomes them",
-    image: "/assests/images/blog/rethinking-stereotypes-ecoklien-redefining-biomedical-liquid-waste.jpg",
+    image: "/assests/images/blog/rethinking-stereotypes-ecoklien-redefining-biomedical-liquid-waste-cover.jpg",
     content: {
       leadParagraph: "Water is a vital resource essential for survival. Yet, despite its significance, misconceptions persist about reclaimed water.",
       sections: [
@@ -238,7 +238,7 @@ export const blogPosts: BlogPost[] = [
     category: "PUBLIC HEALTH",
     filterCategory: "Applications",
     excerpt: "Are hospitals curing or spreading diseases?",
-    image: "/assests/images/blog/spread-communicable-diseases-biomedical-liquid-waste.jpg",
+    image: "/assests/images/blog/spread-communicable-diseases-biomedical-liquid-waste-cover.jpg",
     content: {
       leadParagraph: "Biomedical liquid waste originating from healthcare facilities, laboratories, and research centers often contains infectious materials that, when discharged without proper treatment, can contribute to the spread of communicable diseases through public sewers. These diseases can affect individuals coming into contact with contaminated water sources downstream.",
       sections: [
@@ -325,7 +325,7 @@ export const blogPosts: BlogPost[] = [
     category: "PUBLIC HEALTH",
     filterCategory: "Applications",
     excerpt: "The constantly evolving COVID virus is easy to spread through liquid waste. ECOKlien provides a solution.",
-    image: "/assests/images/blog/covid-jn1-spread-in-hospital-wastewater-a-concern.jpg",
+    image: "/assests/images/blog/covid-jn1-spread-in-hospital-wastewater-a-concern-cover.jpg",
     content: {
       leadParagraph: "The COVID virus is one that is constantly changing and evolving since the pandemic in 2019. However, a new variant is on the rise – JN1. In September 2023, JN1 appeared as a descendent of Omicron, and since the end of 2023, deaths, hospitalizations, and cases have jumped significantly. JN1 has been noticed to be more contagious than any other COVID strains so far. (Could it be Hospital Wastewater?)",
       sections: [
@@ -362,7 +362,7 @@ export const blogPosts: BlogPost[] = [
     category: "COMPLIANCE",
     filterCategory: "Facility planning",
     excerpt: "While it may not seem like it, the cost of violating the standards for hospital liquid waste management is severe.",
-    image: "/assests/images/blog/legalities-in-hospital-liquid-waste-management.jpg",
+    image: "/assests/images/blog/legalities-in-hospital-liquid-waste-management-cover.jpg",
     content: {
       leadParagraph: "In the movement for environmental safety and public health, the legal framework plays a pivotal role. Today, we see countries framing strict laws governing biomedical and hospital liquid waste management and treatment, with a hefty price for non compliance. These regulations are not just bureaucratic red tape. They protect the public health, environment and advocate for a sustainable future.",
       sections: [

@@ -33,7 +33,7 @@ export default function BlogFeaturedSection({
           <div className="lg:col-span-7">
             <Link
               href={`/blog/${post.slug}`}
-              className="block relative aspect-[16/10] sm:aspect-[16/10] w-full rounded-[20px] sm:rounded-[24px] overflow-hidden group shadow-sm"
+              className="block relative aspect-[16/9] w-full rounded-[20px] sm:rounded-[24px] overflow-hidden group shadow-sm"
             >
               <Image
                 src={post.image}

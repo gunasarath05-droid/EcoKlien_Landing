@@ -80,7 +80,7 @@ export default function ArticleDetailHero({
           transition={{ duration: 0.65, delay: 0.15 }}
           className="space-y-3"
         >
-          <div className="relative aspect-[21/9] sm:aspect-[2.3/1] w-full rounded-[20px] sm:rounded-[30px] overflow-hidden bg-[#F0F3F1] border border-[#E5EBE6] shadow-sm">
+          <div className="relative aspect-[16/9] w-full rounded-[20px] sm:rounded-[30px] overflow-hidden bg-[#F0F3F1] border border-[#E5EBE6] shadow-sm">
             <Image
               src={post.image}
               alt={post.title}

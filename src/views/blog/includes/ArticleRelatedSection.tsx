@@ -45,7 +45,7 @@ export default function ArticleRelatedSection({
                 {/* Image */}
                 <Link
                   href={`/blog/${post.slug}`}
-                  className="block relative aspect-[16/10] w-full rounded-[18px] overflow-hidden bg-[#F0F3F1] border border-[#E5EBE6]"
+                  className="block relative aspect-[16/9] w-full rounded-[18px] overflow-hidden bg-[#F0F3F1] border border-[#E5EBE6]"
                 >
                   <Image
                     src={post.image}
