@@ -24,7 +24,7 @@ export default function AboutHero() {
             </div>
 
             {/* Main Heading */}
-            <h1 className="text-[32px] sm:text-[44px] lg:text-[50px] font-semibold text-[#0E291E] tracking-tight leading-[1.1]">
+            <h1 className="text-[32px] sm:text-[44px] lg:text-[50px] font-normal text-[#0E291E] tracking-tight leading-[1.1]">
               {hero.title}
             </h1>
 
