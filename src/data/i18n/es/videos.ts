@@ -17,6 +17,20 @@ export const gridVideos: VideoText[] = [
       "Una mirada completa a los avanzados sistemas electroquímicos híbridos de ECOKlien, que llevan el tratamiento en el punto de origen directamente a los centros sanitarios.",
   },
   {
+    id: "video-13",
+    title: "Medicall Chennai 2026: ECOKlien en la 47.ª edición",
+    tag: "EVENTOS / MEDICALL CHENNAI 2026",
+    description:
+      "Lo más destacado del stand de ECOKlien en la 47.ª exposición Medicall de Chennai: tratamiento de residuos líquidos biomédicos para hospitales y laboratorios, en directo.",
+  },
+  {
+    id: "video-14",
+    title: "ECOKlien en Medical Expo 2026, Nueva Delhi",
+    tag: "EVENTOS / NUEVA DELHI 2026",
+    description:
+      "Un recorrido por el stand de ECOKlien en Pragati Maidan, Nueva Delhi, con el tratamiento in situ de residuos líquidos biomédicos.",
+  },
+  {
     id: "video-2",
     title: "Residuos líquidos biomédicos y comunidades que viven al límite",
     tag: "IMPACTO EN LA COMUNIDAD",

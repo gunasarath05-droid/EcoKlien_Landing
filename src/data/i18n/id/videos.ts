@@ -17,6 +17,20 @@ export const gridVideos: VideoText[] = [
       "Tinjauan menyeluruh tentang sistem elektrokimia hibrida canggih dari ECOKlien, yang menghadirkan pengolahan di titik sumber langsung ke fasilitas layanan kesehatan.",
   },
   {
+    id: "video-13",
+    title: "Medicall Chennai 2026 — ECOKlien di edisi ke-47",
+    tag: "ACARA / MEDICALL CHENNAI 2026",
+    description:
+      "Sorotan dari stan ECOKlien di pameran Medicall ke-47 di Chennai: demonstrasi langsung pengolahan limbah cair biomedis untuk rumah sakit dan laboratorium.",
+  },
+  {
+    id: "video-14",
+    title: "ECOKlien di Medical Expo 2026, New Delhi",
+    tag: "ACARA / NEW DELHI 2026",
+    description:
+      "Menjelajahi stan ECOKlien di Pragati Maidan, New Delhi, yang menampilkan pengolahan limbah cair biomedis di lokasi.",
+  },
+  {
     id: "video-2",
     title: "Limbah Cair Biomedis & Masyarakat yang Hidup di Ambang Risiko",
     tag: "DAMPAK BAGI MASYARAKAT",

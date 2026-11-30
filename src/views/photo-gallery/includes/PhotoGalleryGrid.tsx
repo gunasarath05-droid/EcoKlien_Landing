@@ -20,6 +20,9 @@ const pillClass = (active: boolean) =>
       : "bg-[#F1F4F2] text-[#4F6055] hover:bg-[#E5ECE7] hover:text-[#18251E]"
   }`;
 
+/** YouTube Shorts links (vertical videos). */
+const isShort = (video: { videoUrl?: string }) => /\/shorts\//.test(video.videoUrl ?? "");
+
 /** Small section heading used inside an event ("EVENT PHOTOS", "PARTICIPATION CERTIFICATES"). */
 function SectionHeading({ label, count }: { label: string; count: string }) {
   return (
@@ -250,8 +253,13 @@ export default function PhotoGalleryGrid({ events = galleryEvents }: PhotoGaller
             {selectedEvent.video && (
               <div className="space-y-6">
                 <SectionHeading label={t.videos} count={formatCount(t.relatedVideoCount, 1)} />
-                <div className="max-w-2xl space-y-4">
-                  <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden bg-black border border-[#E5EBE6] shadow-sm group">
+                {/* YouTube Shorts are vertical: a 9:16 player instead of a 16:9 one with black bars */}
+                <div className={`space-y-4 ${isShort(selectedEvent.video) ? "max-w-[320px]" : "max-w-2xl"}`}>
+                  <div
+                    className={`relative w-full rounded-[20px] overflow-hidden bg-black border border-[#E5EBE6] shadow-sm group ${
+                      isShort(selectedEvent.video) ? "aspect-[9/16]" : "aspect-[16/9]"
+                    }`}
+                  >
                     {playingVideoId === selectedEvent.video.id ? (
                       <iframe
                         src={`https://www.youtube-nocookie.com/embed/${selectedEvent.video.youtubeId}?autoplay=1&rel=0`}
@@ -302,8 +310,8 @@ export default function PhotoGalleryGrid({ events = galleryEvents }: PhotoGaller
           /* ======================================================= */
           <div className="pt-10 sm:pt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {visibleEvents.map((ev, idx) => {
-              const cover = ev.photos[0]?.image ?? ev.certificates?.[0]?.image;
-              const coverIsCertificate = !ev.photos[0];
+              const cover = ev.photos[0]?.image ?? ev.certificates?.[0]?.image ?? ev.video?.thumbnail;
+              const coverIsCertificate = !ev.photos[0] && !!ev.certificates?.[0];
               return (
                 <motion.button
                   key={ev.id}

@@ -186,6 +186,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "Kenyatta International Convention Centre, नैरोबी, केन्या",
     eyebrow: "कार्यक्रम और प्रदर्शनियाँ · EAST AFRICA PHARMA & LAB EXPO · अक्टूबर 2023",
   },
+  {
+    id: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — दुबई",
+    filterLabel: "दुबई 2023",
+    location: "दुबई वर्ल्ड ट्रेड सेंटर, संयुक्त अरब अमीरात",
+    eyebrow: "कार्यक्रम और प्रदर्शनियाँ · MEDLAB MIDDLE EAST 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -254,8 +261,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "प्रदर्शित सिस्टम", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos at the moment.
-export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
+export const galleryVideos: GalleryTranslations["galleryVideos"] = [
+  { id: "medicall-chennai-2026-video", title: "Medicall चेन्नई 2026 — 47वें संस्करण में ECOKlien", eyebrow: "कार्यक्रम / MEDICALL चेन्नई 2026", description: "चेन्नई में 47वीं Medicall प्रदर्शनी में ECOKlien स्टॉल की झलकियाँ: अस्पतालों और प्रयोगशालाओं के लिए बायोमेडिकल तरल अपशिष्ट उपचार का लाइव प्रदर्शन।" },
+  { id: "medical-expo-new-delhi-2026-video", title: "Medical Expo 2026, नई दिल्ली में ECOKlien", eyebrow: "कार्यक्रम / नई दिल्ली 2026", description: "प्रगति मैदान, नई दिल्ली में ECOKlien स्टॉल की एक झलक, जहाँ बायोमेडिकल तरल अपशिष्ट का ऑन-साइट उपचार दिखाया गया।" },
+  { id: "medlab-dubai-2023-video", title: "Medlab Middle East 2023, दुबई में ECOKlien", eyebrow: "MEDLAB MIDDLE EAST 2023", description: "दुबई वर्ल्ड ट्रेड सेंटर में ECOKlien द्वारा इलेक्ट्रोकेमिकल कीटाणुशोधन और स्रोत पर उपचार का प्रदर्शन।" },
+];
 
 export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
   { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "भागीदारी प्रमाणपत्र / 2025" },

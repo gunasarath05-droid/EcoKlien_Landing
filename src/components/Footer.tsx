@@ -79,7 +79,7 @@ export default function Footer() {
                 <FaSquareFacebook className="w-6 h-6" />
               </a>
               <a
-                href="https://www.youtube.com/playlist?list=PLtU5RHes_z6Jyu8ZvEszvXwVp5niEC-Hq"
+                href="https://www.youtube.com/@emergingadvancedtechnology79"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="YouTube"

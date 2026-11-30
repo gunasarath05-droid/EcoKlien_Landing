@@ -178,6 +178,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "مركز كينياتا الدولي للمؤتمرات، نيروبي، كينيا",
     eyebrow: "الفعاليات والمعارض · EAST AFRICA PHARMA & LAB EXPO · أكتوبر 2023",
   },
+  {
+    id: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — دبي",
+    filterLabel: "دبي 2023",
+    location: "مركز دبي التجاري العالمي، الإمارات",
+    eyebrow: "الفعاليات والمعارض · MEDLAB MIDDLE EAST 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -246,8 +253,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "النظام المعروض", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos at the moment.
-export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
+export const galleryVideos: GalleryTranslations["galleryVideos"] = [
+  { id: "medicall-chennai-2026-video", title: "Medicall تشيناي 2026 — ECOKlien في الدورة السابعة والأربعين", eyebrow: "الفعاليات / MEDICALL تشيناي 2026", description: "أبرز اللقطات من جناح ECOKlien في معرض Medicall السابع والأربعين في تشيناي: معالجة النفايات الطبية الحيوية السائلة للمستشفيات والمختبرات في عرض حي." },
+  { id: "medical-expo-new-delhi-2026-video", title: "ECOKlien في Medical Expo 2026، نيودلهي", eyebrow: "الفعاليات / نيودلهي 2026", description: "جولة في جناح ECOKlien في براغاتي ميدان، نيودلهي، تعرض معالجة النفايات الطبية الحيوية السائلة في الموقع." },
+  { id: "medlab-dubai-2023-video", title: "ECOKlien في Medlab Middle East 2023، دبي", eyebrow: "MEDLAB MIDDLE EAST 2023", description: "ECOKlien تعرض التطهير الكهروكيميائي والمعالجة عند نقطة المصدر في مركز دبي التجاري العالمي." },
+];
 
 export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
   { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "شهادة مشاركة / 2025" },

@@ -230,6 +230,15 @@ export const galleryEvents: EventItem[] = [
       { id: "medical-expo-new-delhi-2026-14", title: "Discussion with visitors", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-14.jpg" },
       { id: "medical-expo-new-delhi-2026-15", title: "The ECOKlien booth", eyebrow: "MEDICAL EXPO / NEW DELHI 2026", image: "/assests/images/events/medical-expo-new-delhi-2026/medical-expo-new-delhi-2026-15.jpg" },
     ],
+    video: {
+      id: "medical-expo-new-delhi-2026-video",
+      title: "ECOKlien at Medical Expo 2026, New Delhi",
+      eyebrow: "EVENTS / NEW DELHI 2026",
+      description: "A walk through the ECOKlien stand at Pragati Maidan, New Delhi, showcasing on-site treatment of biomedical liquid waste.",
+      thumbnail: "/assests/images/videos/video_14.jpg",
+      youtubeId: "JOwGu4h3hB4",
+      videoUrl: "https://youtube.com/shorts/JOwGu4h3hB4",
+    },
   },
   {
     id: "medicall-chennai-2026",
@@ -256,6 +265,15 @@ export const galleryEvents: EventItem[] = [
       { id: "medicall-chennai-2026-14", title: "The ECOKlien team", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-14.jpg" },
       { id: "medicall-chennai-2026-15", title: "The ECOKlien team", eyebrow: "MEDICALL / CHENNAI 2026", image: "/assests/images/events/medicall-chennai-2026/medicall-chennai-2026-15.jpg" },
     ],
+    video: {
+      id: "medicall-chennai-2026-video",
+      title: "Medicall Chennai 2026 — ECOKlien at the 47th edition",
+      eyebrow: "EVENTS / MEDICALL CHENNAI 2026",
+      description: "Highlights from the ECOKlien booth at the 47th Medicall exhibition in Chennai: biomedical liquid waste treatment for hospitals and laboratories, shown live.",
+      thumbnail: "/assests/images/videos/video_13.jpg",
+      youtubeId: "32bPRQc1oPQ",
+      videoUrl: "https://youtube.com/shorts/32bPRQc1oPQ",
+    },
   },
   {
     id: "medicall-hyderabad-2025",
@@ -376,6 +394,25 @@ export const galleryEvents: EventItem[] = [
     certificates: [
       { id: "east-africa-pharma-lab-expo-2023-certificate", title: "Certificate of Participation", eyebrow: "PARTICIPATION CERTIFICATE / 2023", image: "/assests/images/events/east-africa-pharma-lab-expo-2023/east-africa-pharma-lab-expo-2023-certificate.jpg" },
     ],
+  },
+  {
+    id: "medlab-dubai-2023",
+    slug: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — Dubai",
+    filterLabel: "Dubai 2023",
+    location: "Dubai World Trade Centre, UAE",
+    year: "2023",
+    eyebrow: "EVENTS & EXHIBITIONS · MEDLAB MIDDLE EAST 2023",
+    photos: [],
+    video: {
+      id: "medlab-dubai-2023-video",
+      title: "ECOKlien at Medlab Middle East 2023, Dubai",
+      eyebrow: "MEDLAB MIDDLE EAST 2023",
+      description: "ECOKlien demonstrating electrochemical disinfection and point-of-source treatment at the Dubai World Trade Centre.",
+      thumbnail: "/assests/images/videos/video_8.jpg",
+      youtubeId: "ce_dhnb_mPE",
+      videoUrl: "https://youtube.com/shorts/ce_dhnb_mPE",
+    },
   },
 ];
 

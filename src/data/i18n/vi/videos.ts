@@ -17,6 +17,20 @@ export const gridVideos: VideoText[] = [
       "Cái nhìn toàn diện về các hệ thống điện hóa lai tiên tiến của ECOKlien, đưa giải pháp xử lý tại nguồn đến trực tiếp các cơ sở y tế.",
   },
   {
+    id: "video-13",
+    title: "Medicall Chennai 2026 — ECOKlien tại kỳ thứ 47",
+    tag: "SỰ KIỆN / MEDICALL CHENNAI 2026",
+    description:
+      "Những điểm nổi bật từ gian hàng ECOKlien tại triển lãm Medicall lần thứ 47 ở Chennai: trình diễn trực tiếp giải pháp xử lý chất thải lỏng y tế cho bệnh viện và phòng xét nghiệm.",
+  },
+  {
+    id: "video-14",
+    title: "ECOKlien tại Medical Expo 2026, New Delhi",
+    tag: "SỰ KIỆN / NEW DELHI 2026",
+    description:
+      "Tham quan gian hàng ECOKlien tại Pragati Maidan, New Delhi, giới thiệu giải pháp xử lý chất thải lỏng y tế tại chỗ.",
+  },
+  {
     id: "video-2",
     title: "Chất thải lỏng y tế và những cộng đồng sống bên lằn ranh",
     tag: "TÁC ĐỘNG CỘNG ĐỒNG",

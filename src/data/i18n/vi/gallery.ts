@@ -178,6 +178,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "Kenyatta International Convention Centre, Nairobi, Kenya",
     eyebrow: "SỰ KIỆN & TRIỂN LÃM · EAST AFRICA PHARMA & LAB EXPO · THÁNG 10/2023",
   },
+  {
+    id: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — Dubai",
+    filterLabel: "Dubai 2023",
+    location: "Dubai World Trade Centre, UAE",
+    eyebrow: "SỰ KIỆN & TRIỂN LÃM · MEDLAB MIDDLE EAST 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -246,8 +253,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "Hệ thống được trưng bày", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos at the moment.
-export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
+export const galleryVideos: GalleryTranslations["galleryVideos"] = [
+  { id: "medicall-chennai-2026-video", title: "Medicall Chennai 2026 — ECOKlien tại kỳ thứ 47", eyebrow: "SỰ KIỆN / MEDICALL CHENNAI 2026", description: "Những điểm nổi bật từ gian hàng ECOKlien tại triển lãm Medicall lần thứ 47 ở Chennai: trình diễn trực tiếp giải pháp xử lý chất thải lỏng y tế cho bệnh viện và phòng xét nghiệm." },
+  { id: "medical-expo-new-delhi-2026-video", title: "ECOKlien tại Medical Expo 2026, New Delhi", eyebrow: "SỰ KIỆN / NEW DELHI 2026", description: "Tham quan gian hàng ECOKlien tại Pragati Maidan, New Delhi, giới thiệu giải pháp xử lý chất thải lỏng y tế tại chỗ." },
+  { id: "medlab-dubai-2023-video", title: "ECOKlien tại Medlab Middle East 2023, Dubai", eyebrow: "MEDLAB MIDDLE EAST 2023", description: "ECOKlien trình diễn khử trùng điện hóa và xử lý tại nguồn tại Dubai World Trade Centre." },
+];
 
 export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
   { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "GIẤY CHỨNG NHẬN THAM GIA / 2025" },

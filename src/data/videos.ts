@@ -52,6 +52,28 @@ export const gridVideos: VideoItem[] = [
     videoUrl: "https://www.youtube.com/watch?v=dEqYjJIZciQ&list=PLtU5RHes_z6Jyu8ZvEszvXwVp5niEC-Hq&index=1",
   },
   {
+    id: "video-13",
+    title: "Medicall Chennai 2026 — ECOKlien at the 47th edition",
+    tag: "EVENTS / MEDICALL CHENNAI 2026",
+    category: "Systems",
+    description:
+      "Highlights from the ECOKlien booth at the 47th Medicall exhibition in Chennai: biomedical liquid waste treatment for hospitals and laboratories, shown live.",
+    thumbnail: "/assests/images/videos/video_13.jpg",
+    youtubeId: "32bPRQc1oPQ",
+    videoUrl: "https://youtube.com/shorts/32bPRQc1oPQ",
+  },
+  {
+    id: "video-14",
+    title: "ECOKlien at Medical Expo 2026, New Delhi",
+    tag: "EVENTS / NEW DELHI 2026",
+    category: "Systems",
+    description:
+      "A walk through the ECOKlien stand at Pragati Maidan, New Delhi, showcasing on-site treatment of biomedical liquid waste.",
+    thumbnail: "/assests/images/videos/video_14.jpg",
+    youtubeId: "JOwGu4h3hB4",
+    videoUrl: "https://youtube.com/shorts/JOwGu4h3hB4",
+  },
+  {
     id: "video-2",
     title: "Biomedical Liquid Waste & Communities Living on the Edge",
     tag: "COMMUNITY IMPACT",

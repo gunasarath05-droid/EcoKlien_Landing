@@ -186,6 +186,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "Kenyatta International Convention Centre, Nairobi, Kenya",
     eyebrow: "ACARA & PAMERAN · EAST AFRICA PHARMA & LAB EXPO · OKTOBER 2023",
   },
+  {
+    id: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — Dubai",
+    filterLabel: "Dubai 2023",
+    location: "Dubai World Trade Centre, UEA",
+    eyebrow: "ACARA & PAMERAN · MEDLAB MIDDLE EAST 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -254,8 +261,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "Sistem yang dipamerkan", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos at the moment.
-export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
+export const galleryVideos: GalleryTranslations["galleryVideos"] = [
+  { id: "medicall-chennai-2026-video", title: "Medicall Chennai 2026 — ECOKlien di edisi ke-47", eyebrow: "ACARA / MEDICALL CHENNAI 2026", description: "Sorotan dari stan ECOKlien di pameran Medicall ke-47 di Chennai: demonstrasi langsung pengolahan limbah cair biomedis untuk rumah sakit dan laboratorium." },
+  { id: "medical-expo-new-delhi-2026-video", title: "ECOKlien di Medical Expo 2026, New Delhi", eyebrow: "ACARA / NEW DELHI 2026", description: "Menjelajahi stan ECOKlien di Pragati Maidan, New Delhi, yang menampilkan pengolahan limbah cair biomedis di lokasi." },
+  { id: "medlab-dubai-2023-video", title: "ECOKlien di Medlab Middle East 2023, Dubai", eyebrow: "MEDLAB MIDDLE EAST 2023", description: "ECOKlien memperagakan disinfeksi elektrokimia dan pengolahan di titik sumber di Dubai World Trade Centre." },
+];
 
 export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
   { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "SERTIFIKAT PARTISIPASI / 2025" },

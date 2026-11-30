@@ -186,6 +186,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "Kenyatta International Convention Centre ไนโรบี ประเทศเคนยา",
     eyebrow: "กิจกรรมและนิทรรศการ · EAST AFRICA PHARMA & LAB EXPO · ตุลาคม 2023",
   },
+  {
+    id: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — ดูไบ",
+    filterLabel: "ดูไบ 2023",
+    location: "Dubai World Trade Centre สหรัฐอาหรับเอมิเรตส์",
+    eyebrow: "งานแสดงสินค้าและนิทรรศการ · MEDLAB MIDDLE EAST 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -254,8 +261,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "ระบบที่จัดแสดง", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos at the moment.
-export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
+export const galleryVideos: GalleryTranslations["galleryVideos"] = [
+  { id: "medicall-chennai-2026-video", title: "Medicall เจนไน 2026 — ECOKlien ในงานครั้งที่ 47", eyebrow: "งานแสดงสินค้า / MEDICALL เจนไน 2026", description: "ไฮไลต์จากบูธ ECOKlien ในงาน Medicall ครั้งที่ 47 ที่เจนไน: สาธิตการบำบัดของเสียเหลวชีวการแพทย์สำหรับโรงพยาบาลและห้องปฏิบัติการแบบสด" },
+  { id: "medical-expo-new-delhi-2026-video", title: "ECOKlien ในงาน Medical Expo 2026 นิวเดลี", eyebrow: "งานแสดงสินค้า / นิวเดลี 2026", description: "พาชมบูธ ECOKlien ที่ Pragati Maidan นิวเดลี พร้อมการบำบัดของเสียเหลวชีวการแพทย์ภายในสถานที่" },
+  { id: "medlab-dubai-2023-video", title: "ECOKlien ในงาน Medlab Middle East 2023 ดูไบ", eyebrow: "MEDLAB MIDDLE EAST 2023", description: "ECOKlien สาธิตการฆ่าเชื้อด้วยไฟฟ้าเคมีและการบำบัด ณ แหล่งกำเนิดที่ Dubai World Trade Centre" },
+];
 
 export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
   { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "ใบรับรองการเข้าร่วม / 2025" },

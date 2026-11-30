@@ -186,6 +186,13 @@ export const galleryEvents: GalleryTranslations["galleryEvents"] = [
     location: "Kenyatta International Convention Centre, Nairobi, Kenia",
     eyebrow: "EVENTOS Y EXPOSICIONES · EAST AFRICA PHARMA & LAB EXPO · OCTUBRE DE 2023",
   },
+  {
+    id: "medlab-dubai-2023",
+    title: "Medlab Middle East 2023 — Dubái",
+    filterLabel: "Dubái 2023",
+    location: "Dubai World Trade Centre, EAU",
+    eyebrow: "EVENTOS Y EXPOSICIONES · MEDLAB MIDDLE EAST 2023",
+  },
 ];
 
 export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
@@ -254,8 +261,11 @@ export const galleryPhotos: GalleryTranslations["galleryPhotos"] = [
   { id: "ishwmcon-2023-05", title: "Sistema en exhibición", eyebrow: "ISHWMCON / 2023" },
 ];
 
-// No event videos at the moment.
-export const galleryVideos: GalleryTranslations["galleryVideos"] = [];
+export const galleryVideos: GalleryTranslations["galleryVideos"] = [
+  { id: "medicall-chennai-2026-video", title: "Medicall Chennai 2026: ECOKlien en la 47.ª edición", eyebrow: "EVENTOS / MEDICALL CHENNAI 2026", description: "Lo más destacado del stand de ECOKlien en la 47.ª exposición Medicall de Chennai: tratamiento de residuos líquidos biomédicos para hospitales y laboratorios, en directo." },
+  { id: "medical-expo-new-delhi-2026-video", title: "ECOKlien en Medical Expo 2026, Nueva Delhi", eyebrow: "EVENTOS / NUEVA DELHI 2026", description: "Un recorrido por el stand de ECOKlien en Pragati Maidan, Nueva Delhi, con el tratamiento in situ de residuos líquidos biomédicos." },
+  { id: "medlab-dubai-2023-video", title: "ECOKlien en Medlab Middle East 2023, Dubái", eyebrow: "MEDLAB MIDDLE EAST 2023", description: "ECOKlien en una demostración de desinfección electroquímica y tratamiento en el punto de origen en el Dubai World Trade Centre." },
+];
 
 export const galleryCertificates: GalleryTranslations["galleryCertificates"] = [
   { id: "nepal-medical-show-2025-certificate", title: "EEPC India — Nepal Medical Show 2025", eyebrow: "CERTIFICADO DE PARTICIPACIÓN / 2025" },
