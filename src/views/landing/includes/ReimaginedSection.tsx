@@ -107,7 +107,7 @@ export default function ReimaginedSection() {
           {/* Left: Button aligned over liquid splash */}
           <div className="lg:col-span-5 pb-4 sm:pb-8">
             <Link
-              href="#configurations"
+              href="/products/biomedical-liquid-waste-treatment-system#configurations"
               className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 rounded-full bg-[#871F22] hover:bg-[#9E2428] text-white font-medium text-xs sm:text-[13px] shadow-2xl transition-all duration-300 group"
             >
               <span>{t.viewConfigurations}</span>

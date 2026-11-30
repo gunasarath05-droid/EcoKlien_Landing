@@ -343,8 +343,8 @@ export default function BiomedicalTreatmentFlowSection() {
               className="lg:col-span-5 pb-6 lg:pb-8"
             >
               <Link
-                href="#configurations"
-                className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full bg-white hover:bg-gray-100 text-black font-medium text-[14px] shadow-2xl transition-all duration-300 group"
+                href="/products/biomedical-liquid-waste-treatment-system#configurations"
+                className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full bg-white/45 hover:bg-white/65 backdrop-blur-lg border border-white/70 text-[#0E291E] font-medium text-[14px] shadow-[inset_0_1px_0_rgba(255,255,255,0.6),0_10px_30px_-12px_rgba(14,41,30,0.35)] transition-all duration-300 group"
               >
                 <span>{t.viewConfigurations}</span>
                 <LuArrowUpRight
