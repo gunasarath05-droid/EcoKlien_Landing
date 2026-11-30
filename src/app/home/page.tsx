@@ -8,6 +8,9 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: meta.title,
     description: meta.description,
+    // Hidden page: the landing page at "/" is the home page now. Kept (not deleted) for reference;
+    // nothing links here and search engines are asked not to index it.
+    robots: { index: false, follow: false },
   };
 }
 
