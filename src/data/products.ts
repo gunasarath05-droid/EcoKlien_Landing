@@ -3,6 +3,10 @@ import type { Locale } from "@/i18n/config";
 import type { TranslatedLocale } from "@/i18n/localize";
 import { products as productsEs } from "./i18n/es/products";
 import { products as productsAr } from "./i18n/ar/products";
+import { products as productsTh } from "./i18n/th/products";
+import { products as productsHi } from "./i18n/hi/products";
+import { products as productsVi } from "./i18n/vi/products";
+import { products as productsId } from "./i18n/id/products";
 
 export interface TreatmentStage {
   id: string;
@@ -735,10 +739,13 @@ export interface ProductTranslation {
   };
 }
 
-// Languages without a content file yet (th, hi, vi, id) show the English product text.
 const productTranslations: Partial<Record<TranslatedLocale, readonly ProductTranslation[]>> = {
   es: productsEs,
   ar: productsAr,
+  th: productsTh,
+  hi: productsHi,
+  vi: productsVi,
+  id: productsId,
 };
 
 /** Merge translated list items over the English ones by position (English order and fields win for anything missing). */

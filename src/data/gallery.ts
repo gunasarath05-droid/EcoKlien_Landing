@@ -2,6 +2,10 @@ import type { Locale } from "@/i18n/config";
 import { localizeList, type TranslatedLocale } from "@/i18n/localize";
 import * as galleryEs from "./i18n/es/gallery";
 import * as galleryAr from "./i18n/ar/gallery";
+import * as galleryTh from "./i18n/th/gallery";
+import * as galleryHi from "./i18n/hi/gallery";
+import * as galleryVi from "./i18n/vi/gallery";
+import * as galleryId from "./i18n/id/gallery";
 
 // English is the source of truth. Spanish/Arabic text lives in src/data/i18n/{es,ar}/gallery.ts
 // (text fields only, keyed by `id`); use getProductGalleryItems(locale) / getGalleryEvents(locale).
@@ -401,10 +405,13 @@ export interface GalleryTranslations {
   galleryCertificates: TextOf<Pick<CertificateItem, "id" | "title" | "eyebrow">, "id">[];
 }
 
-// Languages without a content file yet (th, hi, vi, id) show the English captions.
 const galleryTranslations: Partial<Record<TranslatedLocale, GalleryTranslations>> = {
   es: galleryEs,
   ar: galleryAr,
+  th: galleryTh,
+  hi: galleryHi,
+  vi: galleryVi,
+  id: galleryId,
 };
 
 /** Product gallery items in the given language (untranslated items fall back to English). */

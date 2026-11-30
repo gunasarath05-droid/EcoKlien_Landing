@@ -2,6 +2,10 @@ import type { Locale } from "@/i18n/config";
 import { localizeList } from "@/i18n/localize";
 import { faqCategories as faqCategoriesEs } from "./i18n/es/faq";
 import { faqCategories as faqCategoriesAr } from "./i18n/ar/faq";
+import { faqCategories as faqCategoriesTh } from "./i18n/th/faq";
+import { faqCategories as faqCategoriesHi } from "./i18n/hi/faq";
+import { faqCategories as faqCategoriesVi } from "./i18n/vi/faq";
+import { faqCategories as faqCategoriesId } from "./i18n/id/faq";
 
 // English FAQ content (source of truth). Translations: src/data/i18n/{es,ar}/faq.ts, keyed by category `id`.
 
@@ -119,5 +123,5 @@ export const faqCategories: FaqCategory[] = [
 
 /** FAQ categories in the given language (untranslated categories stay in English). */
 export function getFaqCategories(locale: Locale): FaqCategory[] {
-  return localizeList(locale, faqCategories, { es: faqCategoriesEs, ar: faqCategoriesAr }, "id");
+  return localizeList(locale, faqCategories, { es: faqCategoriesEs, ar: faqCategoriesAr, th: faqCategoriesTh, hi: faqCategoriesHi, vi: faqCategoriesVi, id: faqCategoriesId }, "id");
 }

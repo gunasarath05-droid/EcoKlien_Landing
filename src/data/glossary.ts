@@ -15,6 +15,10 @@ import type { Locale } from "@/i18n/config";
 import { localizeList } from "@/i18n/localize";
 import { glossaryTerms as glossaryTermsEs } from "./i18n/es/glossary";
 import { glossaryTerms as glossaryTermsAr } from "./i18n/ar/glossary";
+import { glossaryTerms as glossaryTermsTh } from "./i18n/th/glossary";
+import { glossaryTerms as glossaryTermsHi } from "./i18n/hi/glossary";
+import { glossaryTerms as glossaryTermsVi } from "./i18n/vi/glossary";
+import { glossaryTerms as glossaryTermsId } from "./i18n/id/glossary";
 
 export type GlossaryBlock =
   | { type: "p"; text: string }
@@ -1115,18 +1119,37 @@ export const glossaryTerms: GlossaryTerm[] = [
 
 /** All terms in the given language (untranslated terms stay in English), in English list order. */
 function localizedTerms(locale: Locale): GlossaryTerm[] {
-  return localizeList(locale, glossaryTerms, { es: glossaryTermsEs, ar: glossaryTermsAr }, "slug");
+  return localizeList(locale, glossaryTerms, { es: glossaryTermsEs, ar: glossaryTermsAr, th: glossaryTermsTh, hi: glossaryTermsHi, vi: glossaryTermsVi, id: glossaryTermsId }, "slug");
 }
 
-/** Terms sorted A–Z by their title in the given language (the order used on the glossary index). */
 /** Title used for sorting and grouping: Arabic ignores the definite article "ال", as dictionaries do. */
 const sortTitle = (title: string, locale: Locale) =>
   locale === "ar" ? title.replace(/^ال/, "") : title;
 
+/**
+ * Sort key that gives the same order on the server and in every browser. (localeCompare depends on
+ * each runtime's ICU data, and Node and Chrome order some Thai titles differently, which broke
+ * hydration of the glossary pages.) Accents are ignored (Á files with A, ơ with o), case is ignored,
+ * and Thai leading vowels (เ แ โ ใ ไ) are placed after their consonant, as Thai dictionaries do.
+ */
+const sortKey = (title: string, locale: Locale) =>
+  sortTitle(title, locale)
+    .normalize("NFD")
+    // Drop Latin accents only; Thai, Devanagari and Arabic marks are part of the letters.
+    .replace(/\p{M}/gu, (mark) => (/[฀-๿ऀ-ॿ؀-ۿ]/.test(mark) ? mark : ""))
+    .replace(/([เ-ไ])([ก-ฮ])/g, "$2$1")
+    .toLowerCase()
+    // In Thai and Hindi, titles in Latin letters (e.g. "BOD …") come after the native-script ones.
+    .replace(/^(?=[a-z0-9])/, locale === "th" || locale === "hi" ? "￿" : "");
+
+const compareKeys = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
+
+/** Terms sorted A–Z by their title in the given language (the order used on the glossary index). */
 export function getGlossaryTerms(locale: Locale = "en"): GlossaryTerm[] {
-  return localizedTerms(locale).sort((a, b) =>
-    sortTitle(a.title, locale).localeCompare(sortTitle(b.title, locale), locale)
-  );
+  return localizedTerms(locale)
+    .map((term) => ({ term, key: sortKey(term.title, locale) }))
+    .sort((a, b) => compareKeys(a.key, b.key))
+    .map(({ term }) => term);
 }
 
 /** Terms sorted A–Z (English). */
