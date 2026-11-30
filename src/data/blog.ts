@@ -1,8 +1,11 @@
-import { images } from "./images";
 import type { Locale } from "@/i18n/config";
 import { localizeList } from "@/i18n/localize";
 import { blogPostsEs } from "./i18n/es/blog";
 import { blogPostsAr } from "./i18n/ar/blog";
+import { blogPostsTh } from "./i18n/th/blog";
+import { blogPostsHi } from "./i18n/hi/blog";
+import { blogPostsVi } from "./i18n/vi/blog";
+import { blogPostsId } from "./i18n/id/blog";
 
 export interface BlogSection {
   id: string;
@@ -717,6 +720,10 @@ function withEnglishImages(translations: readonly BlogPostTranslation[]): (Parti
 const blogTranslations = {
   es: withEnglishImages(blogPostsEs),
   ar: withEnglishImages(blogPostsAr),
+  th: withEnglishImages(blogPostsTh),
+  hi: withEnglishImages(blogPostsHi),
+  vi: withEnglishImages(blogPostsVi),
+  id: withEnglishImages(blogPostsId),
 };
 
 /** All posts in the given language (English order; untranslated posts stay in English). */
