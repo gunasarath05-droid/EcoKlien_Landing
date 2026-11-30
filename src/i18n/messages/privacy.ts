@@ -52,5 +52,73 @@ export const privacyMessages = defineMessages(
       "إذا كان لديك سؤال حول كيفية التعامل مع معلوماتك، فيرجى التواصل مع فريقنا.",
     ],
     cta: "تواصل معنا",
+  },
+  // th
+  {
+    meta: {
+      title: "นโยบายความเป็นส่วนตัว - EcoKlien",
+      description: "วิธีที่ ECOKlien จัดการข้อมูลที่คุณแบ่งปันกับเรา",
+    },
+    breadcrumbHome: "หน้าแรก",
+    breadcrumbCurrent: "นโยบายความเป็นส่วนตัว",
+    eyebrow: "ข้อกฎหมาย",
+    title: "นโยบายความเป็นส่วนตัว",
+    body: [
+      "นโยบายความเป็นส่วนตัวฉบับสมบูรณ์อยู่ระหว่างจัดทำ และจะเผยแพร่ในหน้านี้",
+      "ในระหว่างนี้ ข้อมูลใด ๆ ที่คุณแบ่งปันกับเราผ่านแบบฟอร์มสอบถามหรือแบบฟอร์มสมัครตัวแทนจำหน่าย จะใช้เพื่อตอบกลับคำขอของคุณเท่านั้น",
+      "หากมีคำถามเกี่ยวกับวิธีการจัดการข้อมูลของคุณ โปรดติดต่อทีมงานของเรา",
+    ],
+    cta: "ติดต่อเรา",
+  },
+  // hi
+  {
+    meta: {
+      title: "गोपनीयता नीति - EcoKlien",
+      description: "ECOKlien आपके द्वारा साझा की गई जानकारी को कैसे संभालता है।",
+    },
+    breadcrumbHome: "होम",
+    breadcrumbCurrent: "गोपनीयता नीति",
+    eyebrow: "कानूनी",
+    title: "गोपनीयता नीति",
+    body: [
+      "हमारी पूर्ण गोपनीयता नीति तैयार की जा रही है और इसे इसी पेज पर प्रकाशित किया जाएगा।",
+      "तब तक, हमारे पूछताछ या डीलर फ़ॉर्म के माध्यम से आपके द्वारा साझा की गई कोई भी जानकारी केवल आपके अनुरोध का उत्तर देने के लिए उपयोग की जाती है।",
+      "यदि आपकी जानकारी के उपयोग के बारे में आपका कोई प्रश्न है, तो कृपया हमारी टीम से संपर्क करें।",
+    ],
+    cta: "संपर्क करें",
+  },
+  // vi
+  {
+    meta: {
+      title: "Chính sách bảo mật - EcoKlien",
+      description: "Cách ECOKlien xử lý thông tin bạn chia sẻ với chúng tôi.",
+    },
+    breadcrumbHome: "TRANG CHỦ",
+    breadcrumbCurrent: "CHÍNH SÁCH BẢO MẬT",
+    eyebrow: "PHÁP LÝ",
+    title: "Chính sách bảo mật",
+    body: [
+      "Chính sách bảo mật đầy đủ của chúng tôi đang được soạn thảo và sẽ được công bố trên trang này.",
+      "Trong thời gian này, mọi thông tin bạn chia sẻ qua biểu mẫu yêu cầu tư vấn hoặc đăng ký đại lý chỉ được sử dụng để phản hồi yêu cầu của bạn.",
+      "Nếu bạn có câu hỏi về cách thông tin của mình được xử lý, vui lòng liên hệ với đội ngũ của chúng tôi.",
+    ],
+    cta: "Liên hệ",
+  },
+  // id
+  {
+    meta: {
+      title: "Kebijakan Privasi - EcoKlien",
+      description: "Cara ECOKlien menangani informasi yang Anda bagikan kepada kami.",
+    },
+    breadcrumbHome: "BERANDA",
+    breadcrumbCurrent: "KEBIJAKAN PRIVASI",
+    eyebrow: "HUKUM",
+    title: "Kebijakan Privasi",
+    body: [
+      "Kebijakan privasi lengkap kami sedang disusun dan akan diterbitkan di halaman ini.",
+      "Sementara itu, setiap informasi yang Anda bagikan kepada kami melalui formulir permintaan informasi atau formulir dealer hanya digunakan untuk menanggapi permintaan Anda.",
+      "Jika Anda memiliki pertanyaan tentang cara informasi Anda ditangani, silakan hubungi tim kami.",
+    ],
+    cta: "Hubungi kami",
   }
 );

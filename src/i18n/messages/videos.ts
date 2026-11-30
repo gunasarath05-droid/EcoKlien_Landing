@@ -133,5 +133,185 @@ export const videosMessages = defineMessages(
     cta: {
       title: "انتقلوا من النظرة العامة إلى تطبيقكم.",
     },
+  },
+  // th
+  {
+    meta: {
+      title: "วิดีโอและคลิปอธิบาย - EcoKlien | ดูแนวทาง เข้าใจระบบ",
+      description:
+        "สำรวจวิดีโออธิบายเทคโนโลยีการบำบัด รูปแบบระบบ และการใช้งานภายในสถานที่ของ ECOKlien",
+    },
+    hero: {
+      breadcrumbHome: "หน้าแรก",
+      breadcrumbMedia: "สื่อ",
+      breadcrumbCurrent: "วิดีโอ",
+      eyebrow: "วิดีโอ",
+      titleLines: ["ดูแนวทาง", "เข้าใจระบบ"],
+      description:
+        "สำรวจวิดีโออธิบายเทคโนโลยีการบำบัด รูปแบบระบบ และการใช้งานภายในสถานที่ของ ECOKlien",
+    },
+    featured: {
+      playAria: "เล่นวิดีโอ",
+      startHere: "เริ่มที่นี่",
+      watchVideo: "ดูวิดีโอ",
+      openOnYouTube: "เปิดใน YouTube",
+    },
+    grid: {
+      filters: {
+        all: "วิดีโอทั้งหมด",
+        Technology: "เทคโนโลยี",
+        Systems: "ระบบ",
+        Applications: "การใช้งาน",
+      },
+      count: (n: string) => `${n} วิดีโอ`,
+      showingAll: (n: string) => `แสดงวิดีโอทั้งหมด ${n} รายการ`,
+      watchVideo: "ดูวิดีโอ",
+      youtube: "YouTube",
+      openOnYouTube: "เปิดใน YouTube",
+    },
+    modal: {
+      defaultTitle: "วิดีโอ ECOKlien",
+      playerTitle: "เครื่องเล่นวิดีโอ YouTube",
+      youtube: "YouTube",
+      close: "ปิดวิดีโอ",
+    },
+    cta: {
+      title: "จากภาพรวม สู่การใช้งานของคุณ",
+    },
+  },
+  // hi
+  {
+    meta: {
+      title: "वीडियो और व्याख्याएँ - EcoKlien | तरीका देखें। सिस्टम समझें।",
+      description:
+        "ECOKlien की उपचार प्रौद्योगिकी, सिस्टम कॉन्फ़िगरेशन और ऑन-साइट अनुप्रयोगों पर दृश्य व्याख्याएँ देखें।",
+    },
+    hero: {
+      breadcrumbHome: "होम",
+      breadcrumbMedia: "मीडिया",
+      breadcrumbCurrent: "वीडियो",
+      eyebrow: "वीडियो",
+      titleLines: ["तरीका देखें।", "सिस्टम समझें।"],
+      description:
+        "ECOKlien की उपचार प्रौद्योगिकी, सिस्टम कॉन्फ़िगरेशन और ऑन-साइट अनुप्रयोगों पर दृश्य व्याख्याएँ देखें।",
+    },
+    featured: {
+      playAria: "वीडियो चलाएँ",
+      startHere: "यहाँ से शुरू करें",
+      watchVideo: "वीडियो देखें",
+      openOnYouTube: "YouTube पर खोलें",
+    },
+    grid: {
+      filters: {
+        all: "सभी वीडियो",
+        Technology: "प्रौद्योगिकी",
+        Systems: "सिस्टम",
+        Applications: "अनुप्रयोग",
+      },
+      count: (n: string) => `${n} वीडियो`,
+      showingAll: (n: string) => `सभी ${n} वीडियो दिखाए जा रहे हैं`,
+      watchVideo: "वीडियो देखें",
+      youtube: "YouTube",
+      openOnYouTube: "YouTube पर खोलें",
+    },
+    modal: {
+      defaultTitle: "ECOKlien वीडियो",
+      playerTitle: "YouTube वीडियो प्लेयर",
+      youtube: "YouTube",
+      close: "वीडियो बंद करें",
+    },
+    cta: {
+      title: "सामान्य जानकारी से अपने अनुप्रयोग तक पहुँचें।",
+    },
+  },
+  // vi
+  {
+    meta: {
+      title: "Video & Giải thích - EcoKlien | Hiểu phương pháp. Hiểu hệ thống.",
+      description:
+        "Khám phá các video giải thích về công nghệ xử lý, cấu hình hệ thống và ứng dụng tại chỗ của ECOKlien.",
+    },
+    hero: {
+      breadcrumbHome: "TRANG CHỦ",
+      breadcrumbMedia: "TRUYỀN THÔNG",
+      breadcrumbCurrent: "VIDEO",
+      eyebrow: "VIDEO",
+      titleLines: ["Xem phương pháp.", "Hiểu hệ thống."],
+      description:
+        "Khám phá các video giải thích về công nghệ xử lý, cấu hình hệ thống và ứng dụng tại chỗ của ECOKlien.",
+    },
+    featured: {
+      playAria: "Phát video",
+      startHere: "BẮT ĐẦU TẠI ĐÂY",
+      watchVideo: "Xem video",
+      openOnYouTube: "Mở trên YouTube",
+    },
+    grid: {
+      filters: {
+        all: "Tất cả video",
+        Technology: "Công nghệ",
+        Systems: "Hệ thống",
+        Applications: "Ứng dụng",
+      },
+      count: (n: string) => `${n} VIDEO`,
+      showingAll: (n: string) => `ĐANG HIỂN THỊ TẤT CẢ ${n} VIDEO`,
+      watchVideo: "Xem video",
+      youtube: "YouTube",
+      openOnYouTube: "Mở trên YouTube",
+    },
+    modal: {
+      defaultTitle: "Video ECOKlien",
+      playerTitle: "Trình phát video YouTube",
+      youtube: "YouTube",
+      close: "Đóng video",
+    },
+    cta: {
+      title: "Từ tổng quan đến ứng dụng cho cơ sở của bạn.",
+    },
+  },
+  // id
+  {
+    meta: {
+      title: "Video & Penjelasan - EcoKlien | Lihat Pendekatannya. Pahami Sistemnya.",
+      description:
+        "Jelajahi video penjelasan tentang teknologi pengolahan, konfigurasi sistem, dan aplikasi di lokasi dari ECOKlien.",
+    },
+    hero: {
+      breadcrumbHome: "BERANDA",
+      breadcrumbMedia: "MEDIA",
+      breadcrumbCurrent: "VIDEO",
+      eyebrow: "VIDEO",
+      titleLines: ["Lihat pendekatannya.", "Pahami sistemnya."],
+      description:
+        "Jelajahi video penjelasan tentang teknologi pengolahan, konfigurasi sistem, dan aplikasi di lokasi dari ECOKlien.",
+    },
+    featured: {
+      playAria: "Putar video",
+      startHere: "MULAI DI SINI",
+      watchVideo: "Tonton video",
+      openOnYouTube: "Buka di YouTube",
+    },
+    grid: {
+      filters: {
+        all: "Semua video",
+        Technology: "Teknologi",
+        Systems: "Sistem",
+        Applications: "Aplikasi",
+      },
+      count: (n: string) => `${n} VIDEO`,
+      showingAll: (n: string) => `MENAMPILKAN SEMUA ${n} VIDEO`,
+      watchVideo: "Tonton video",
+      youtube: "YouTube",
+      openOnYouTube: "Buka di YouTube",
+    },
+    modal: {
+      defaultTitle: "Video ECOKlien",
+      playerTitle: "Pemutar video YouTube",
+      youtube: "YouTube",
+      close: "Tutup video",
+    },
+    cta: {
+      title: "Dari gambaran umum menuju aplikasi Anda.",
+    },
   }
 );

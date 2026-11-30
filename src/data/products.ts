@@ -735,7 +735,8 @@ export interface ProductTranslation {
   };
 }
 
-const productTranslations: Record<TranslatedLocale, readonly ProductTranslation[]> = {
+// Languages without a content file yet (th, hi, vi, id) show the English product text.
+const productTranslations: Partial<Record<TranslatedLocale, readonly ProductTranslation[]>> = {
   es: productsEs,
   ar: productsAr,
 };
@@ -784,8 +785,9 @@ function translateProduct(en: ProductDetail, tr: ProductTranslation): ProductDet
 
 /** All products in the given language (untranslated products/fields fall back to English). */
 export function getProducts(locale: Locale): ProductDetail[] {
-  if (locale === "en") return [...products];
-  const bySlug = new Map(productTranslations[locale].map((t) => [t.slug, t]));
+  const translated = locale === "en" ? undefined : productTranslations[locale];
+  if (!translated) return [...products];
+  const bySlug = new Map(translated.map((t) => [t.slug, t]));
   return products.map((product) => {
     const tr = bySlug.get(product.slug);
     return tr ? translateProduct(product, tr) : product;

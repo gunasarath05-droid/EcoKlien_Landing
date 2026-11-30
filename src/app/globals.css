@@ -10,8 +10,8 @@
   --color-border-subtle: #D7DED5;
   --color-accent-green: #38C978;
   
-  --font-sans: var(--font-inter), var(--font-arabic), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: var(--font-mono), var(--font-arabic), monospace;
+  --font-sans: var(--font-inter), var(--font-arabic), var(--font-thai), var(--font-devanagari), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono), var(--font-arabic), var(--font-thai), var(--font-devanagari), monospace;
 }
 
 :root {
@@ -59,4 +59,11 @@ html[lang="ar"] * {
 
 html[lang="ar"] body {
   line-height: 1.7;
+}
+
+/* Thai and Devanagari (Hindi) marks sit above and below the line, so the tight heading
+   line-heights used for Latin text make lines overlap; give headings more room there. */
+html:lang(th) :is(h1, h2, h3),
+html:lang(hi) :is(h1, h2, h3) {
+  line-height: 1.3 !important;
 }

@@ -15,6 +15,14 @@ export type Messages<T> = Record<Locale, T>;
  *   const t = useMessages(heroMessages);   // client
  *   const t = heroMessages[await getLocale()]; // server
  */
-export function defineMessages<T>(en: T, es: NoInfer<T>, ar: NoInfer<T>): Messages<T> {
-  return { en, es, ar };
+export function defineMessages<T>(
+  en: T,
+  es: NoInfer<T>,
+  ar: NoInfer<T>,
+  th: NoInfer<T>,
+  hi: NoInfer<T>,
+  vi: NoInfer<T>,
+  id: NoInfer<T>
+): Messages<T> {
+  return { en, es, ar, th, hi, vi, id };
 }

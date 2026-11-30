@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: "https://ecoklien.com/",
       siteName: "EcoKlien",
       images: [{ url: "/icon.png", width: 512, height: 512, alt: "EcoKlien" }],
-      locale: { en: "en_US", es: "es_ES", ar: "ar_AR" }[locale],
+      locale: { en: "en_US", th: "th_TH", ar: "ar_AR", hi: "hi_IN", vi: "vi_VN", id: "id_ID", es: "es_ES" }[locale],
       type: "website",
     },
     twitter: {

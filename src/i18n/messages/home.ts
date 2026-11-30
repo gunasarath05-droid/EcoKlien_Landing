@@ -25,6 +25,42 @@ export const wasteStreamMessages = defineMessages(
     urine: "البول",
     bodyFluids: "سوائل الجسم",
     blood: "الدم",
+  },
+  // th
+  {
+    laboratory: "กระบวนการในห้องปฏิบัติการ",
+    dialysis: "ของเสียจากการฟอกไต",
+    sputum: "เสมหะ",
+    urine: "ปัสสาวะ",
+    bodyFluids: "สารคัดหลั่ง",
+    blood: "เลือด",
+  },
+  // hi
+  {
+    laboratory: "प्रयोगशाला प्रक्रियाएँ",
+    dialysis: "डायलिसिस अपशिष्ट",
+    sputum: "बलगम",
+    urine: "मूत्र",
+    bodyFluids: "शारीरिक द्रव",
+    blood: "रक्त",
+  },
+  // vi
+  {
+    laboratory: "Quy trình xét nghiệm",
+    dialysis: "Chất thải lọc máu",
+    sputum: "Đờm",
+    urine: "Nước tiểu",
+    bodyFluids: "Dịch cơ thể",
+    blood: "Máu",
+  },
+  // id
+  {
+    laboratory: "Proses laboratorium",
+    dialysis: "Limbah dialisis",
+    sputum: "Sputum",
+    urine: "Urine",
+    bodyFluids: "Cairan tubuh",
+    blood: "Darah",
   }
 );
 
@@ -491,6 +527,634 @@ export const homeMessages = defineMessages(
         {
           question: "كيف نناقش التكوين المناسب؟",
           answer: "تواصل مع فريقنا. كل منشأة مختلفة، لذا يُناقَش التكوين المناسب وفقًا لمنشأتك وأنشطتها واحتياجاتها من المعالجة.",
+        },
+      ],
+    },
+  },
+  // th
+  {
+    discussFacility: "ปรึกษาเกี่ยวกับสถานที่ของคุณ",
+    purposeBuilt: "ออกแบบมาเพื่อสถานที่ที่การดูแลรักษาและวิทยาศาสตร์เกิดขึ้น",
+    hero: {
+      eyebrow: "การบำบัดของเสียเหลวชีวการแพทย์ขั้นสูง",
+      titleLines: ["บำบัดของเสียเหลวชีวการแพทย์", "ก่อนที่จะออกไป", "นอกสถานที่ของคุณ"],
+      subtitle:
+        "การบำบัดด้วยไฟฟ้าเคมีขั้นสูง งานวิศวกรรมขนาดกะทัดรัดสำหรับติดตั้งภายในสถานพยาบาลและห้องปฏิบัติการ",
+      exploreTechnology: "สำรวจเทคโนโลยี",
+      tags: ["วิศวกรรม", "การดูแลสุขภาพ", "เทคโนโลยีสิ่งแวดล้อม"],
+      badge: "ECOKlien / ระบบติดตั้งภายในสถานที่",
+      imageAlt: "เครื่องบำบัดภายในสถานที่ของ ECOKlien",
+      cardTitle: "บำบัดที่แหล่งกำเนิด",
+      cardText: "กะทัดรัด โมดูลาร์ พร้อมใช้งาน",
+    },
+    ticker: [
+      "การบำบัดด้วยไฟฟ้าเคมีขั้นสูง",
+      "การบำบัดโดยไม่ใช้สารเคมี",
+      "การบำบัดภายในสถานที่",
+      "สำหรับสถานพยาบาลและห้องปฏิบัติการ",
+    ],
+    clinical: {
+      eyebrow: "สิ่งที่เรานำเสนอ",
+      points: [
+        { title: "ใกล้จุดกำเนิดมากขึ้น", description: "นำการบำบัดเข้ามาไว้ในสถานที่ของคุณ" },
+        { title: "พึ่งพาสารเคมีน้อยลง", description: "แนวทางไฟฟ้าเคมีสำหรับของเสียเหลว" },
+        { title: "ใช้งานได้จริงตั้งแต่การออกแบบ", description: "กะทัดรัด โมดูลาร์ และพร้อมใช้งาน" },
+      ],
+      titleLines: ["ของเสียทางคลินิก", "แนวทางการบำบัดที่ชัดเจนกว่า"],
+      paragraphs: [
+        "สถานพยาบาลก่อให้เกิดของเสียเหลวที่ต้องผ่านการบำบัดอย่างระมัดระวัง ก่อนจะเคลื่อนย้ายออกจากจุดกำเนิดได้ แนวทางแบบดั้งเดิมอาจต้องใช้การเติมสารเคมี ขั้นตอนการจัดการหลายขั้น และโครงสร้างพื้นฐานที่ยากจะปรับให้เข้ากับทุกสถานที่",
+        "ECOKlien เลือกแนวทางที่แตกต่าง",
+        "ระบบบำบัดที่ขับเคลื่อนด้วยงานวิศวกรรม นำการบำบัดเข้าใกล้จุดที่เกิดของเสียมากขึ้น — บำบัดและฆ่าเชื้อของเสียเหลวที่อาจปนเปื้อนภายในสถานที่ ผ่านระบบที่กะทัดรัดและเป็นโมดูลาร์",
+        "ซับซ้อนน้อยลง ควบคุมได้มากขึ้น วิธีบำบัดของเสียเหลวทางคลินิกที่ใช้งานได้จริงยิ่งขึ้น",
+      ],
+    },
+    sources: {
+      eyebrow: "สิ่งที่ ECOKlien บำบัด",
+      titleLines: ["แหล่งที่มาต่างกัน", "เป้าหมายเดียวกัน"],
+      description:
+        "การบำบัดและฆ่าเชื้อของเสียเหลวที่อาจปนเปื้อน ซึ่งเกิดจากกิจกรรมทางการแพทย์และห้องปฏิบัติการ",
+      splashAlt: "ของเสียเหลวชีวการแพทย์กระเซ็น",
+    },
+    closerToCare: {
+      backdropAlt: "ภาพพื้นหลังกระบวนการบำบัด",
+      eyebrow: "บำบัดที่แหล่งกำเนิด",
+      titleLines: ["นำการบำบัด", "เข้าใกล้การดูแลรักษา"],
+      description:
+        "ECOKlien ช่วยให้บำบัดภายในสถานที่ได้ใกล้จุดกำเนิดของเสียมากขึ้น ด้วยการออกแบบที่กะทัดรัด จึงเป็นแนวทางที่ใช้งานได้จริงและลดการพึ่งพาโครงสร้างพื้นฐานการบำบัดขนาดใหญ่ที่ซับซ้อน",
+      withinFacility: "ภายในสถานที่ของคุณ",
+      healthcareTitle: "สถานพยาบาล",
+      healthcareText: "การดูแลรักษาและกิจกรรมทางคลินิก",
+      laboratoryTitle: "ห้องปฏิบัติการ",
+      laboratoryText: "การตรวจวิเคราะห์และการวิจัย",
+      onSiteTitle: "การบำบัดภายในสถานที่ของ ECOKlien",
+      onSiteText: "การบำบัดและฆ่าเชื้อ / ใกล้จุดกำเนิด",
+      note: "ตำแหน่งติดตั้งเป็นเพียงแนวคิด รูปแบบที่เหมาะสมจะหารือตามลักษณะเฉพาะของแต่ละสถานที่",
+    },
+    technology: {
+      eyebrow: "ออกแบบเพื่อสถานที่ของคุณ",
+      titleLines: ["เทคโนโลยีจริงจัง", "ขนาดใช้งานได้จริง"],
+      intro:
+        "การออกแบบที่กะทัดรัด เป็นโมดูลาร์ และพร้อมใช้งาน — สร้างขึ้นตามความเป็นจริงของการบำบัดของเสียเหลวภายในสถานที่",
+      imageAlt: "ระบบบำบัดของเสียเหลวชีวการแพทย์ EcoKlien",
+      imageTag: "ECOKlien / ระบบบำบัดของเสียเหลวชีวการแพทย์",
+      specs: {
+        compact: {
+          title: "ขนาดกะทัดรัด",
+          description:
+            "ระบบประหยัดพื้นที่ ที่นำการบำบัดเข้าใกล้จุดกำเนิดของเสียเหลวมากขึ้น",
+        },
+        modular: {
+          title: "รูปแบบโมดูลาร์",
+          description:
+            "ออกแบบเป็นโมดูล โดยกำหนดรูปแบบร่วมกันตามความต้องการด้านการบำบัดของสถานที่ของคุณ",
+        },
+        plugAndPlay: {
+          title: "ระบบพร้อมใช้งาน",
+          description: "ออกแบบมาเพื่อให้การบำบัดของเสียเหลวชีวการแพทย์ภายในสถานที่ทำได้จริงมากขึ้น",
+        },
+        purposeBuilt: {
+          title: "การบำบัดเฉพาะทาง",
+          description: "การบำบัดและฆ่าเชื้อที่ออกแบบมาสำหรับสถานพยาบาลและห้องปฏิบัติการ",
+        },
+      },
+    },
+    applications: {
+      eyebrow: "การใช้งาน",
+      titleLines: ["สำหรับสภาพแวดล้อม", "ที่ไม่อาจหยุดนิ่ง"],
+      intro: "ออกแบบมาสำหรับสถานพยาบาลและห้องปฏิบัติการที่ก่อให้เกิดของเสียเหลวชีวการแพทย์",
+      care: {
+        eyebrow: "สภาพแวดล้อมการดูแลรักษา",
+        title: "สถานพยาบาล",
+        alt: "สถานพยาบาล",
+      },
+      science: {
+        eyebrow: "สภาพแวดล้อมทางวิทยาศาสตร์",
+        title: "ห้องปฏิบัติการ",
+        alt: "ห้องปฏิบัติการ",
+      },
+      facilities: [
+        { title: "โรงพยาบาลและคลินิก", subtitle: "ของเสียเหลวชีวการแพทย์จากการดูแลรักษาทางคลินิก" },
+        { title: "ห้องปฏิบัติการทางการแพทย์", subtitle: "ของเสียเหลวจากกระบวนการในห้องปฏิบัติการ" },
+        { title: "ศูนย์ตรวจวินิจฉัย", subtitle: "สำหรับสถานที่ที่ให้บริการตรวจวินิจฉัย" },
+        { title: "สถานที่ผ่าตัด", subtitle: "ของเสียเหลวจากสภาพแวดล้อมการผ่าตัด" },
+        { title: "ห้องปฏิบัติการวิจัย", subtitle: "สำหรับงานวิจัยชีวการแพทย์และกิจกรรมในห้องปฏิบัติการ" },
+        { title: "คลินิกเวชปฏิบัติฉุกเฉิน", subtitle: "สภาพแวดล้อม ณ จุดให้บริการ" },
+        { title: "ศูนย์การแพทย์เฉพาะทาง", subtitle: "ขั้นตอนงานทางคลินิกเฉพาะทาง" },
+        { title: "ศูนย์ผ่าตัดผู้ป่วยนอก", subtitle: "สำหรับพื้นที่ทำหัตถการผู้ป่วยนอก" },
+        { title: "สถานดูแลผู้สูงอายุ", subtitle: "สำหรับสถานที่ที่ให้การดูแลทางการแพทย์ตลอด 24 ชั่วโมง" },
+      ],
+    },
+    meta: {
+      title: "หน้าแรก | ระบบบำบัดของเสียเหลวชีวการแพทย์ ECOKlien",
+      description: "บำบัดของเสียเหลวชีวการแพทย์ก่อนที่จะออกไปนอกสถานที่ของคุณ ด้วยการบำบัดภายในสถานที่ด้วยไฟฟ้าเคมีขั้นสูง สำหรับสถานพยาบาลและห้องปฏิบัติการ",
+    },
+    homeFacilities: [
+      { title: "โรงพยาบาล", subtitle: "ของเสียเหลวชีวการแพทย์จากการดูแลรักษาทางคลินิก" },
+      { title: "ห้องปฏิบัติการทางการแพทย์", subtitle: "ของเสียเหลวจากกระบวนการในห้องปฏิบัติการ" },
+      { title: "ศูนย์ตรวจวินิจฉัย", subtitle: "สำหรับสถานที่ที่ให้บริการตรวจวินิจฉัย" },
+      { title: "สถานที่ผ่าตัด", subtitle: "ของเสียเหลวจากสภาพแวดล้อมการผ่าตัด" },
+      { title: "ห้องปฏิบัติการวิจัย", subtitle: "สำหรับงานวิจัยชีวการแพทย์และกิจกรรมในห้องปฏิบัติการ" },
+      { title: "สถานพยาบาลอื่น ๆ", subtitle: "ทุกที่ที่เกิดของเสียเหลวชีวการแพทย์" },
+    ],
+    faq: {
+      eyebrow: "คำถามที่พบบ่อย",
+      title: "ชัดเจนยิ่งขึ้นอีกนิด",
+      intro: "สาระสำคัญเกี่ยวกับ ECOKlien แนวทางการบำบัด และการใช้งานที่เหมาะสม",
+      items: [
+        {
+          question: "ECOKlien คืออะไร?",
+          answer: "ECOKlien คือระบบบำบัดของเสียเหลวชีวการแพทย์สำหรับสถานพยาบาลและห้องปฏิบัติการ ใช้เทคโนโลยีไฟฟ้าเคมีขั้นสูงในการบำบัดและฆ่าเชื้อของเสียเหลวที่อาจปนเปื้อน ด้วยการออกแบบที่กะทัดรัด เป็นโมดูลาร์ และพร้อมใช้งานสำหรับการบำบัดภายในสถานที่",
+        },
+        {
+          question: "ECOKlien บำบัดของเสียเหลวประเภทใดได้บ้าง?",
+          answer: "ECOKlien ออกแบบมาสำหรับของเสียเหลวที่อาจปนเปื้อนจากกิจกรรมทางการแพทย์และห้องปฏิบัติการ ได้แก่ เลือด สารคัดหลั่ง ของเสียจากการฟอกไต ปัสสาวะ เสมหะ และของเสียเหลวจากกระบวนการในห้องปฏิบัติการ",
+        },
+        {
+          question: "ECOKlien ใช้การบำบัดด้วยสารเคมีแบบดั้งเดิมหรือไม่?",
+          answer: "ไม่ใช้ ECOKlien ใช้แนวทางไฟฟ้าเคมีในการบำบัดและฆ่าเชื้อ ช่วยลดการพึ่งพาการเติมสารเคมีแบบดั้งเดิมและการจัดการที่เกี่ยวข้อง",
+        },
+        {
+          question: "ECOKlien ออกแบบมาสำหรับสถานที่ประเภทใด?",
+          answer: "โรงพยาบาล ห้องปฏิบัติการทางการแพทย์และการวิจัย ศูนย์ตรวจวินิจฉัย สถานที่ผ่าตัด และสถานพยาบาลอื่น ๆ ที่เกิดของเสียเหลวชีวการแพทย์",
+        },
+        {
+          question: "สามารถบำบัดภายในสถานที่ของเราได้หรือไม่?",
+          answer: "ได้ ECOKlien สร้างขึ้นเพื่อการบำบัดภายในสถานที่ นำการบำบัดเข้าใกล้จุดที่เกิดของเสียเหลวมากขึ้น แทนการพึ่งพาโครงสร้างพื้นฐานการบำบัดขนาดใหญ่ที่ซับซ้อน",
+        },
+        {
+          question: "เราจะหารือเรื่องรูปแบบที่เหมาะสมได้อย่างไร?",
+          answer: "ติดต่อทีมงานของเรา เนื่องจากแต่ละสถานที่มีความแตกต่างกัน รูปแบบที่เหมาะสมจึงพิจารณาตามสถานที่ กิจกรรม และความต้องการด้านการบำบัดของคุณ",
+        },
+      ],
+    },
+  },
+  // hi
+  {
+    discussFacility: "अपने संस्थान पर चर्चा करें",
+    purposeBuilt: "उन स्थानों के लिए विशेष रूप से निर्मित, जहाँ देखभाल और विज्ञान का काम होता है।",
+    hero: {
+      eyebrow: "उन्नत बायोमेडिकल तरल अपशिष्ट उपचार",
+      titleLines: ["बायोमेडिकल तरल अपशिष्ट का", "उपचार करें, आपके संस्थान से", "बाहर जाने से पहले"],
+      subtitle:
+        "उन्नत इलेक्ट्रोकेमिकल उपचार। स्वास्थ्य सेवा संस्थानों और प्रयोगशालाओं के लिए कॉम्पैक्ट, ऑन-साइट इंजीनियरिंग।",
+      exploreTechnology: "प्रौद्योगिकी जानें",
+      tags: ["इंजीनियरिंग", "स्वास्थ्य सेवा", "पर्यावरण प्रौद्योगिकी"],
+      badge: "ECOKlien / ऑन-साइट सिस्टम",
+      imageAlt: "ECOKlien ऑन-साइट सिस्टम यूनिट",
+      cardTitle: "स्रोत पर ही उपचार।",
+      cardText: "कॉम्पैक्ट। मॉड्यूलर। प्लग-एंड-प्ले।",
+    },
+    ticker: [
+      "उन्नत इलेक्ट्रोकेमिकल उपचार",
+      "रसायन-मुक्त उपचार",
+      "ऑन-साइट उपचार",
+      "स्वास्थ्य सेवा और प्रयोगशाला उपयोग",
+    ],
+    clinical: {
+      eyebrow: "हमारा प्रस्ताव",
+      points: [
+        { title: "उत्पत्ति के निकट", description: "उपचार को संस्थान के भीतर लाएँ।" },
+        { title: "रसायनों पर कम निर्भरता", description: "तरल अपशिष्ट के लिए इलेक्ट्रोकेमिकल पद्धति।" },
+        { title: "डिज़ाइन से ही व्यावहारिक", description: "कॉम्पैक्ट, मॉड्यूलर और प्लग-एंड-प्ले।" },
+      ],
+      titleLines: ["क्लिनिकल अपशिष्ट।", "उपचार का एक स्पष्ट तरीका।"],
+      paragraphs: [
+        "स्वास्थ्य सेवा संस्थानों से ऐसा तरल अपशिष्ट निकलता है, जिसे उत्पत्ति स्थल से आगे जाने से पहले सावधानीपूर्वक उपचार की आवश्यकता होती है। पारंपरिक तरीकों में रासायनिक डोज़िंग, कई चरणों में हैंडलिंग और ऐसा बुनियादी ढाँचा शामिल हो सकता है, जिसे हर संस्थान के अनुसार ढालना कठिन होता है।",
+        "ECOKlien एक अलग तरीका अपनाता है।",
+        "इंजीनियरिंग पर आधारित एक उपचार सिस्टम, जो उपचार को अपशिष्ट उत्पन्न होने के स्थान के निकट लाता है — एक कॉम्पैक्ट और मॉड्यूलर सिस्टम के माध्यम से संभावित रूप से दूषित तरल अपशिष्ट का साइट पर ही उपचार और कीटाणुशोधन करता है।",
+        "कम जटिलता। अधिक नियंत्रण। क्लिनिकल तरल अपशिष्ट के उपचार का एक अधिक व्यावहारिक तरीका।",
+      ],
+    },
+    sources: {
+      eyebrow: "ECOKlien किसका उपचार करता है",
+      titleLines: ["अलग-अलग स्रोत।", "एक केंद्रित उद्देश्य।"],
+      description:
+        "स्वास्थ्य सेवा और प्रयोगशाला गतिविधियों से उत्पन्न संभावित रूप से दूषित तरल अपशिष्ट का उपचार और कीटाणुशोधन।",
+      splashAlt: "तरल बायोमेडिकल अपशिष्ट की छींटें",
+    },
+    closerToCare: {
+      backdropAlt: "उपचार प्रक्रिया की पृष्ठभूमि",
+      eyebrow: "स्रोत पर ही उपचार",
+      titleLines: ["उपचार को देखभाल के", "और निकट लाएँ।"],
+      description:
+        "ECOKlien अपशिष्ट उत्पन्न होने के स्थान के निकट ऑन-साइट उपचार संभव बनाता है। इसका कॉम्पैक्ट डिज़ाइन एक व्यावहारिक तरीका प्रदान करता है, जो बड़े और जटिल उपचार ढाँचे पर निर्भरता कम करता है।",
+      withinFacility: "आपके संस्थान के भीतर",
+      healthcareTitle: "स्वास्थ्य सेवा",
+      healthcareText: "देखभाल और क्लिनिकल गतिविधियाँ",
+      laboratoryTitle: "प्रयोगशाला",
+      laboratoryText: "परीक्षण और अनुसंधान",
+      onSiteTitle: "ECOKlien ऑन-साइट उपचार",
+      onSiteText: "उपचार और कीटाणुशोधन / उत्पत्ति के निकट",
+      note: "यह केवल अवधारणात्मक स्थिति है। उपयुक्त कॉन्फ़िगरेशन हर संस्थान के अनुसार चर्चा से तय होता है।",
+    },
+    technology: {
+      eyebrow: "आपके संस्थान के लिए इंजीनियर किया गया",
+      titleLines: ["गंभीर प्रौद्योगिकी।", "व्यावहारिक आकार।"],
+      intro:
+        "एक कॉम्पैक्ट, मॉड्यूलर और प्लग-एंड-प्ले डिज़ाइन — ऑन-साइट तरल अपशिष्ट उपचार की वास्तविक ज़रूरतों को ध्यान में रखकर बनाया गया।",
+      imageAlt: "EcoKlien बायोमेडिकल तरल अपशिष्ट उपचार सिस्टम",
+      imageTag: "ECOKlien / बायोमेडिकल तरल अपशिष्ट उपचार सिस्टम",
+      specs: {
+        compact: {
+          title: "कॉम्पैक्ट आकार",
+          description:
+            "कम जगह घेरने वाला सिस्टम, जो उपचार को तरल अपशिष्ट उत्पन्न होने के स्थान के निकट लाता है।",
+        },
+        modular: {
+          title: "मॉड्यूलर कॉन्फ़िगरेशन",
+          description:
+            "डिज़ाइन से ही मॉड्यूलर, जिसका कॉन्फ़िगरेशन आपके संस्थान की उपचार आवश्यकताओं के आधार पर तय किया जाता है।",
+        },
+        plugAndPlay: {
+          title: "प्लग-एंड-प्ले सिस्टम",
+          description: "ऑन-साइट बायोमेडिकल तरल अपशिष्ट उपचार को अधिक व्यावहारिक बनाने के लिए डिज़ाइन किया गया।",
+        },
+        purposeBuilt: {
+          title: "विशेष रूप से निर्मित उपचार",
+          description: "स्वास्थ्य सेवा संस्थानों और प्रयोगशालाओं के लिए डिज़ाइन किया गया उपचार और कीटाणुशोधन।",
+        },
+      },
+    },
+    applications: {
+      eyebrow: "अनुप्रयोग",
+      titleLines: ["उन परिवेशों के लिए,", "जो कभी रुकते नहीं।"],
+      intro: "बायोमेडिकल तरल अपशिष्ट उत्पन्न करने वाले स्वास्थ्य सेवा संस्थानों और प्रयोगशालाओं के लिए डिज़ाइन किया गया।",
+      care: {
+        eyebrow: "देखभाल परिवेश",
+        title: "स्वास्थ्य सेवा संस्थान",
+        alt: "स्वास्थ्य सेवा संस्थान",
+      },
+      science: {
+        eyebrow: "विज्ञान परिवेश",
+        title: "प्रयोगशालाएँ",
+        alt: "प्रयोगशालाएँ",
+      },
+      facilities: [
+        { title: "अस्पताल और क्लिनिक", subtitle: "क्लिनिकल देखभाल से उत्पन्न बायोमेडिकल तरल अपशिष्ट।" },
+        { title: "चिकित्सा प्रयोगशालाएँ", subtitle: "प्रयोगशाला प्रक्रियाओं से उत्पन्न तरल अपशिष्ट।" },
+        { title: "डायग्नोस्टिक केंद्र", subtitle: "नैदानिक परीक्षण करने वाले संस्थानों के लिए।" },
+        { title: "सर्जिकल संस्थान", subtitle: "सर्जिकल देखभाल परिवेश से उत्पन्न तरल अपशिष्ट।" },
+        { title: "अनुसंधान प्रयोगशालाएँ", subtitle: "बायोमेडिकल अनुसंधान और प्रयोगशाला गतिविधियों के लिए।" },
+        { title: "अर्जेंट केयर क्लिनिक", subtitle: "पॉइंट-ऑफ़-केयर परिवेश" },
+        { title: "विशेषज्ञ देखभाल केंद्र", subtitle: "विशेषीकृत क्लिनिकल कार्यप्रवाह" },
+        { title: "एम्बुलेटरी सर्जिकल केंद्र", subtitle: "बाह्य रोगी प्रक्रिया क्षेत्रों के लिए" },
+        { title: "नर्सिंग होम", subtitle: "24/7 चिकित्सा सहायता देने वाले संस्थानों के लिए" },
+      ],
+    },
+    meta: {
+      title: "होम | ECOKlien बायोमेडिकल तरल अपशिष्ट उपचार",
+      description: "बायोमेडिकल तरल अपशिष्ट का उपचार आपके संस्थान से बाहर जाने से पहले करें। स्वास्थ्य सेवा संस्थानों और प्रयोगशालाओं के लिए उन्नत इलेक्ट्रोकेमिकल, ऑन-साइट उपचार।",
+    },
+    homeFacilities: [
+      { title: "अस्पताल", subtitle: "क्लिनिकल देखभाल से उत्पन्न बायोमेडिकल तरल अपशिष्ट।" },
+      { title: "चिकित्सा प्रयोगशालाएँ", subtitle: "प्रयोगशाला प्रक्रियाओं से उत्पन्न तरल अपशिष्ट।" },
+      { title: "डायग्नोस्टिक केंद्र", subtitle: "नैदानिक परीक्षण करने वाले संस्थानों के लिए।" },
+      { title: "सर्जिकल संस्थान", subtitle: "सर्जिकल देखभाल परिवेश से उत्पन्न तरल अपशिष्ट।" },
+      { title: "अनुसंधान प्रयोगशालाएँ", subtitle: "बायोमेडिकल अनुसंधान और प्रयोगशाला गतिविधियों के लिए।" },
+      { title: "अन्य स्वास्थ्य सेवा संस्थान", subtitle: "जहाँ बायोमेडिकल तरल अपशिष्ट उत्पन्न होता है।" },
+    ],
+    faq: {
+      eyebrow: "सामान्य प्रश्न",
+      title: "थोड़ी और स्पष्टता।",
+      intro: "ECOKlien, इसकी उपचार पद्धति और इसके उपयोग के स्थानों से जुड़ी मुख्य जानकारी।",
+      items: [
+        {
+          question: "ECOKlien क्या है?",
+          answer: "ECOKlien स्वास्थ्य सेवा संस्थानों और प्रयोगशालाओं के लिए एक बायोमेडिकल तरल अपशिष्ट उपचार सिस्टम है। यह संभावित रूप से दूषित तरल अपशिष्ट के उपचार और कीटाणुशोधन के लिए उन्नत इलेक्ट्रोकेमिकल प्रौद्योगिकी का उपयोग करता है, और इसका कॉम्पैक्ट, मॉड्यूलर व प्लग-एंड-प्ले डिज़ाइन ऑन-साइट उपचार के लिए बना है।",
+        },
+        {
+          question: "ECOKlien किस प्रकार के तरल अपशिष्ट का उपचार कर सकता है?",
+          answer: "ECOKlien स्वास्थ्य सेवा और प्रयोगशाला गतिविधियों से निकलने वाले संभावित रूप से दूषित तरल अपशिष्ट के लिए डिज़ाइन किया गया है, जिसमें रक्त, शारीरिक द्रव, डायलिसिस अपशिष्ट, मूत्र, बलगम और प्रयोगशाला प्रक्रियाओं से निकला तरल अपशिष्ट शामिल है।",
+        },
+        {
+          question: "क्या ECOKlien पारंपरिक रासायनिक उपचार का उपयोग करता है?",
+          answer: "नहीं। ECOKlien उपचार और कीटाणुशोधन के लिए इलेक्ट्रोकेमिकल पद्धति अपनाता है, जिससे पारंपरिक रासायनिक डोज़िंग और उससे जुड़ी हैंडलिंग पर निर्भरता कम होती है।",
+        },
+        {
+          question: "ECOKlien किन संस्थानों के लिए डिज़ाइन किया गया है?",
+          answer: "अस्पताल, चिकित्सा और अनुसंधान प्रयोगशालाएँ, डायग्नोस्टिक केंद्र, सर्जिकल संस्थान और अन्य स्वास्थ्य सेवा संस्थान, जहाँ बायोमेडिकल तरल अपशिष्ट उत्पन्न होता है।",
+        },
+        {
+          question: "क्या उपचार हमारे संस्थान के भीतर ही हो सकता है?",
+          answer: "हाँ। ECOKlien ऑन-साइट उपचार के लिए बनाया गया है, जो बड़े और जटिल उपचार ढाँचे पर निर्भर रहने के बजाय उपचार को तरल अपशिष्ट उत्पन्न होने के स्थान के निकट लाता है।",
+        },
+        {
+          question: "सही कॉन्फ़िगरेशन पर चर्चा कैसे करें?",
+          answer: "हमारी टीम से संपर्क करें। हर संस्थान अलग होता है, इसलिए उपयुक्त कॉन्फ़िगरेशन आपके संस्थान, उसकी गतिविधियों और उपचार आवश्यकताओं के आधार पर तय किया जाता है।",
+        },
+      ],
+    },
+  },
+  // vi
+  {
+    discussFacility: "Trao đổi về cơ sở của bạn",
+    purposeBuilt: "Thiết kế chuyên biệt cho những nơi diễn ra hoạt động chăm sóc và nghiên cứu khoa học.",
+    hero: {
+      eyebrow: "XỬ LÝ CHẤT THẢI LỎNG Y TẾ TIÊN TIẾN",
+      titleLines: ["Xử lý chất thải lỏng y tế", "trước khi chúng rời khỏi", "cơ sở của bạn"],
+      subtitle:
+        "Xử lý điện hóa tiên tiến. Giải pháp kỹ thuật nhỏ gọn, tại chỗ cho cơ sở y tế và phòng xét nghiệm.",
+      exploreTechnology: "Khám phá công nghệ",
+      tags: ["KỸ THUẬT", "Y TẾ", "CÔNG NGHỆ MÔI TRƯỜNG"],
+      badge: "ECOKlien / HỆ THỐNG TẠI CHỖ",
+      imageAlt: "Thiết bị hệ thống tại chỗ ECOKlien",
+      cardTitle: "Xử lý ngay tại nguồn.",
+      cardText: "Nhỏ gọn. Dạng module. Lắp đặt là chạy.",
+    },
+    ticker: [
+      "Xử lý điện hóa tiên tiến",
+      "Xử lý không dùng hóa chất",
+      "Xử lý tại chỗ",
+      "Dành cho y tế & phòng xét nghiệm",
+    ],
+    clinical: {
+      eyebrow: "GIÁ TRỊ CỐT LÕI",
+      points: [
+        { title: "Gần hơn với nơi phát sinh", description: "Đưa việc xử lý vào ngay trong cơ sở." },
+        { title: "Giảm phụ thuộc hóa chất", description: "Phương pháp điện hóa cho chất thải lỏng." },
+        { title: "Thiết thực từ thiết kế", description: "Nhỏ gọn, dạng module và lắp đặt là chạy." },
+      ],
+      titleLines: ["Chất thải lâm sàng.", "Một phương pháp xử lý rõ ràng hơn."],
+      paragraphs: [
+        "Các cơ sở y tế phát sinh chất thải lỏng cần được xử lý cẩn thận trước khi có thể đưa ra khỏi nơi phát sinh. Các phương pháp truyền thống có thể đòi hỏi châm hóa chất, nhiều bước xử lý thủ công và hạ tầng khó điều chỉnh cho phù hợp với từng cơ sở.",
+        "ECOKlien tiếp cận theo một cách khác.",
+        "Một hệ thống xử lý dựa trên nền tảng kỹ thuật, đưa việc xử lý đến gần nơi phát sinh chất thải hơn — xử lý và khử trùng chất thải lỏng có nguy cơ lây nhiễm ngay tại chỗ, bằng một hệ thống nhỏ gọn và dạng module.",
+        "Ít phức tạp hơn. Kiểm soát tốt hơn. Một cách thiết thực hơn để xử lý chất thải lỏng lâm sàng.",
+      ],
+    },
+    sources: {
+      eyebrow: "ECOKLIEN XỬ LÝ NHỮNG GÌ",
+      titleLines: ["Nhiều nguồn khác nhau.", "Một mục tiêu duy nhất."],
+      description:
+        "Xử lý và khử trùng chất thải lỏng có nguy cơ lây nhiễm phát sinh từ các hoạt động y tế và xét nghiệm.",
+      splashAlt: "Chất thải lỏng y tế bắn tung",
+    },
+    closerToCare: {
+      backdropAlt: "Nền minh họa quy trình xử lý",
+      eyebrow: "XỬ LÝ TẠI NGUỒN",
+      titleLines: ["Đưa việc xử lý đến gần hơn", "với nơi chăm sóc."],
+      description:
+        "ECOKlien cho phép xử lý tại chỗ, gần hơn với nơi phát sinh chất thải. Thiết kế nhỏ gọn mang lại giải pháp thiết thực, giảm phụ thuộc vào hạ tầng xử lý lớn và phức tạp.",
+      withinFacility: "NGAY TRONG CƠ SỞ CỦA BẠN",
+      healthcareTitle: "Y tế",
+      healthcareText: "HOẠT ĐỘNG CHĂM SÓC & LÂM SÀNG",
+      laboratoryTitle: "Phòng xét nghiệm",
+      laboratoryText: "XÉT NGHIỆM & NGHIÊN CỨU",
+      onSiteTitle: "Xử lý tại chỗ ECOKlien",
+      onSiteText: "XỬ LÝ & KHỬ TRÙNG / GẦN HƠN VỚI NƠI PHÁT SINH",
+      note: "Vị trí mang tính minh họa. Cấu hình phù hợp sẽ được trao đổi riêng cho từng cơ sở.",
+    },
+    technology: {
+      eyebrow: "Thiết kế cho cơ sở của bạn",
+      titleLines: ["Công nghệ nghiêm túc.", "Kích thước thực tế."],
+      intro:
+        "Thiết kế nhỏ gọn, dạng module và lắp đặt là chạy — được xây dựng dựa trên thực tế xử lý chất thải lỏng tại chỗ.",
+      imageAlt: "Hệ thống xử lý chất thải lỏng y tế EcoKlien",
+      imageTag: "ECOKlien / Hệ thống xử lý chất thải lỏng y tế",
+      specs: {
+        compact: {
+          title: "Thiết kế nhỏ gọn",
+          description:
+            "Hệ thống tiết kiệm không gian, đưa việc xử lý đến gần nơi phát sinh chất thải lỏng hơn.",
+        },
+        modular: {
+          title: "Cấu hình dạng module",
+          description:
+            "Thiết kế dạng module, cấu hình được trao đổi dựa trên nhu cầu xử lý của cơ sở bạn.",
+        },
+        plugAndPlay: {
+          title: "Hệ thống lắp đặt là chạy",
+          description: "Được thiết kế để việc xử lý chất thải lỏng y tế tại chỗ trở nên thiết thực hơn.",
+        },
+        purposeBuilt: {
+          title: "Xử lý chuyên dụng",
+          description: "Xử lý và khử trùng được thiết kế cho cơ sở y tế và phòng xét nghiệm.",
+        },
+      },
+    },
+    applications: {
+      eyebrow: "Ứng dụng",
+      titleLines: ["Dành cho những môi trường", "không thể ngừng hoạt động."],
+      intro: "Thiết kế cho cơ sở y tế và phòng xét nghiệm phát sinh chất thải lỏng y tế.",
+      care: {
+        eyebrow: "Môi trường chăm sóc",
+        title: "Cơ sở y tế",
+        alt: "Cơ sở y tế",
+      },
+      science: {
+        eyebrow: "Môi trường khoa học",
+        title: "Phòng xét nghiệm",
+        alt: "Phòng xét nghiệm",
+      },
+      facilities: [
+        { title: "Bệnh viện & Phòng khám", subtitle: "Chất thải lỏng y tế từ hoạt động chăm sóc lâm sàng." },
+        { title: "Phòng xét nghiệm y khoa", subtitle: "Chất thải lỏng phát sinh từ quy trình xét nghiệm." },
+        { title: "Trung tâm chẩn đoán", subtitle: "Dành cho cơ sở thực hiện xét nghiệm chẩn đoán." },
+        { title: "Cơ sở phẫu thuật", subtitle: "Chất thải lỏng từ môi trường phẫu thuật." },
+        { title: "Phòng thí nghiệm nghiên cứu", subtitle: "Dành cho hoạt động nghiên cứu y sinh và thí nghiệm." },
+        { title: "Phòng khám cấp cứu", subtitle: "Môi trường chăm sóc tại chỗ" },
+        { title: "Trung tâm chuyên khoa", subtitle: "Quy trình lâm sàng chuyên biệt" },
+        { title: "Trung tâm phẫu thuật trong ngày", subtitle: "Dành cho khu vực thủ thuật ngoại trú" },
+        { title: "Viện dưỡng lão", subtitle: "Dành cho cơ sở hỗ trợ y tế 24/7" },
+      ],
+    },
+    meta: {
+      title: "Trang chủ | ECOKlien xử lý chất thải lỏng y tế",
+      description: "Xử lý chất thải lỏng y tế trước khi chúng rời khỏi cơ sở của bạn. Xử lý điện hóa tiên tiến tại chỗ cho cơ sở y tế và phòng xét nghiệm.",
+    },
+    homeFacilities: [
+      { title: "Bệnh viện", subtitle: "Chất thải lỏng y tế từ hoạt động chăm sóc lâm sàng." },
+      { title: "Phòng xét nghiệm y khoa", subtitle: "Chất thải lỏng phát sinh từ quy trình xét nghiệm." },
+      { title: "Trung tâm chẩn đoán", subtitle: "Dành cho cơ sở thực hiện xét nghiệm chẩn đoán." },
+      { title: "Cơ sở phẫu thuật", subtitle: "Chất thải lỏng từ môi trường phẫu thuật." },
+      { title: "Phòng thí nghiệm nghiên cứu", subtitle: "Dành cho hoạt động nghiên cứu y sinh và thí nghiệm." },
+      { title: "Các cơ sở y tế khác", subtitle: "Nơi phát sinh chất thải lỏng y tế." },
+    ],
+    faq: {
+      eyebrow: "CÂU HỎI THƯỜNG GẶP",
+      title: "Rõ ràng hơn một chút.",
+      intro: "Những điều cốt lõi về ECOKlien, phương pháp xử lý và phạm vi ứng dụng.",
+      items: [
+        {
+          question: "ECOKlien là gì?",
+          answer: "ECOKlien là hệ thống xử lý chất thải lỏng y tế dành cho cơ sở y tế và phòng xét nghiệm. Hệ thống sử dụng công nghệ điện hóa tiên tiến để xử lý và khử trùng chất thải lỏng có nguy cơ lây nhiễm, với thiết kế nhỏ gọn, dạng module và lắp đặt là chạy để xử lý tại chỗ.",
+        },
+        {
+          question: "ECOKlien có thể xử lý những loại chất thải lỏng nào?",
+          answer: "ECOKlien được thiết kế cho chất thải lỏng có nguy cơ lây nhiễm từ các hoạt động y tế và xét nghiệm, bao gồm máu, dịch cơ thể, chất thải lọc máu, nước tiểu, đờm và chất thải lỏng từ quy trình xét nghiệm.",
+        },
+        {
+          question: "ECOKlien có sử dụng phương pháp xử lý hóa chất truyền thống không?",
+          answer: "Không. ECOKlien sử dụng phương pháp điện hóa để xử lý và khử trùng, giảm phụ thuộc vào việc châm hóa chất truyền thống và các thao tác đi kèm.",
+        },
+        {
+          question: "ECOKlien được thiết kế cho những cơ sở nào?",
+          answer: "Bệnh viện, phòng xét nghiệm y khoa và phòng thí nghiệm nghiên cứu, trung tâm chẩn đoán, cơ sở phẫu thuật và các cơ sở y tế khác có phát sinh chất thải lỏng y tế.",
+        },
+        {
+          question: "Có thể xử lý ngay trong cơ sở của chúng tôi không?",
+          answer: "Có. ECOKlien được xây dựng để xử lý tại chỗ, đưa việc xử lý đến gần nơi phát sinh chất thải lỏng hơn thay vì phụ thuộc vào hạ tầng xử lý lớn và phức tạp.",
+        },
+        {
+          question: "Làm thế nào để trao đổi về cấu hình phù hợp?",
+          answer: "Hãy liên hệ với đội ngũ của chúng tôi. Mỗi cơ sở đều khác nhau, vì vậy cấu hình phù hợp sẽ được trao đổi dựa trên cơ sở, các hoạt động và nhu cầu xử lý của bạn.",
+        },
+      ],
+    },
+  },
+  // id
+  {
+    discussFacility: "Diskusikan fasilitas Anda",
+    purposeBuilt: "Dirancang khusus untuk tempat-tempat di mana layanan kesehatan dan ilmu pengetahuan berlangsung.",
+    hero: {
+      eyebrow: "PENGOLAHAN LIMBAH CAIR BIOMEDIS CANGGIH",
+      titleLines: ["Olah limbah cair biomedis", "sebelum keluar dari", "fasilitas Anda"],
+      subtitle:
+        "Pengolahan elektrokimia canggih. Rekayasa ringkas di lokasi untuk fasilitas layanan kesehatan dan laboratorium.",
+      exploreTechnology: "Jelajahi teknologinya",
+      tags: ["REKAYASA", "KESEHATAN", "TEKNOLOGI LINGKUNGAN"],
+      badge: "ECOKlien / SISTEM DI LOKASI",
+      imageAlt: "Unit Sistem di Lokasi ECOKlien",
+      cardTitle: "Pengolahan langsung di sumbernya.",
+      cardText: "Ringkas. Modular. Plug-and-play.",
+    },
+    ticker: [
+      "Pengolahan elektrokimia canggih",
+      "Pengolahan tanpa bahan kimia",
+      "Pengolahan di lokasi",
+      "Untuk layanan kesehatan & laboratorium",
+    ],
+    clinical: {
+      eyebrow: "PROPOSISI KAMI",
+      points: [
+        { title: "Lebih dekat dengan sumbernya", description: "Hadirkan pengolahan di dalam fasilitas." },
+        { title: "Lebih sedikit ketergantungan pada bahan kimia", description: "Pendekatan elektrokimia untuk limbah cair." },
+        { title: "Praktis sejak dirancang", description: "Ringkas, modular, dan plug-and-play." },
+      ],
+      titleLines: ["Limbah klinis.", "Pendekatan pengolahan yang lebih jelas."],
+      paragraphs: [
+        "Fasilitas layanan kesehatan menghasilkan limbah cair yang memerlukan pengolahan cermat sebelum dapat dialirkan keluar dari titik timbulnya. Pendekatan konvensional dapat melibatkan dosis bahan kimia, beberapa tahap penanganan, dan infrastruktur yang sulit disesuaikan dengan setiap fasilitas.",
+        "ECOKlien mengambil pendekatan yang berbeda.",
+        "Sistem pengolahan berbasis rekayasa yang membawa pengolahan lebih dekat ke tempat limbah dihasilkan — mengolah dan mendisinfeksi limbah cair yang berpotensi terkontaminasi langsung di lokasi, melalui sistem yang ringkas dan modular.",
+        "Lebih sederhana. Lebih terkendali. Cara yang lebih praktis untuk mengolah limbah cair klinis.",
+      ],
+    },
+    sources: {
+      eyebrow: "APA YANG DIOLAH ECOKLIEN",
+      titleLines: ["Beragam sumber.", "Satu tujuan yang terfokus."],
+      description:
+        "Pengolahan dan disinfeksi limbah cair yang berpotensi terkontaminasi dari kegiatan layanan kesehatan dan laboratorium.",
+      splashAlt: "Percikan Limbah Cair Biomedis",
+    },
+    closerToCare: {
+      backdropAlt: "Latar belakang proses pengolahan",
+      eyebrow: "PENGOLAHAN DI SUMBERNYA",
+      titleLines: ["Dekatkan pengolahan", "dengan layanan."],
+      description:
+        "ECOKlien memungkinkan pengolahan di lokasi yang lebih dekat dengan sumber limbah. Desainnya yang ringkas menawarkan pendekatan praktis yang mengurangi ketergantungan pada infrastruktur pengolahan yang besar dan rumit.",
+      withinFacility: "DI DALAM FASILITAS ANDA",
+      healthcareTitle: "Layanan kesehatan",
+      healthcareText: "PERAWATAN & KEGIATAN KLINIS",
+      laboratoryTitle: "Laboratorium",
+      laboratoryText: "PENGUJIAN & PENELITIAN",
+      onSiteTitle: "Pengolahan di lokasi ECOKlien",
+      onSiteText: "PENGOLAHAN & DISINFEKSI / LEBIH DEKAT DENGAN SUMBERNYA",
+      note: "Penempatan konseptual. Konfigurasi yang tepat dibahas secara khusus untuk setiap fasilitas.",
+    },
+    technology: {
+      eyebrow: "Direkayasa untuk fasilitas Anda",
+      titleLines: ["Teknologi serius.", "Ukuran yang praktis."],
+      intro:
+        "Desain yang ringkas, modular, dan plug-and-play — dibangun berdasarkan kenyataan pengolahan limbah cair di lokasi.",
+      imageAlt: "Sistem Pengolahan Limbah Cair Biomedis EcoKlien",
+      imageTag: "ECOKlien / Sistem pengolahan limbah cair biomedis",
+      specs: {
+        compact: {
+          title: "Tapak ringkas",
+          description:
+            "Sistem hemat ruang yang membawa pengolahan lebih dekat ke tempat limbah cair dihasilkan.",
+        },
+        modular: {
+          title: "Konfigurasi modular",
+          description:
+            "Modular sejak dirancang, dengan konfigurasi yang dibahas sesuai kebutuhan pengolahan fasilitas Anda.",
+        },
+        plugAndPlay: {
+          title: "Sistem plug-and-play",
+          description: "Dirancang untuk menjadikan pengolahan limbah cair biomedis di lokasi lebih praktis.",
+        },
+        purposeBuilt: {
+          title: "Pengolahan yang dirancang khusus",
+          description: "Pengolahan dan disinfeksi yang dirancang untuk fasilitas layanan kesehatan dan laboratorium.",
+        },
+      },
+    },
+    applications: {
+      eyebrow: "Aplikasi",
+      titleLines: ["Untuk lingkungan", "yang tidak pernah berhenti."],
+      intro: "Dirancang untuk fasilitas layanan kesehatan dan laboratorium yang menghasilkan limbah cair biomedis.",
+      care: {
+        eyebrow: "Lingkungan perawatan",
+        title: "Fasilitas layanan kesehatan",
+        alt: "Fasilitas layanan kesehatan",
+      },
+      science: {
+        eyebrow: "Lingkungan ilmiah",
+        title: "Laboratorium",
+        alt: "Laboratorium",
+      },
+      facilities: [
+        { title: "Rumah Sakit & Klinik", subtitle: "Limbah cair biomedis dari perawatan klinis." },
+        { title: "Laboratorium medis", subtitle: "Limbah cair dari proses laboratorium." },
+        { title: "Pusat diagnostik", subtitle: "Untuk fasilitas yang melakukan pengujian diagnostik." },
+        { title: "Fasilitas bedah", subtitle: "Limbah cair dari lingkungan perawatan bedah." },
+        { title: "Laboratorium penelitian", subtitle: "Untuk penelitian biomedis dan kegiatan laboratorium." },
+        { title: "Klinik gawat darurat", subtitle: "Lingkungan layanan di titik perawatan" },
+        { title: "Pusat layanan spesialis", subtitle: "Alur kerja klinis khusus" },
+        { title: "Pusat bedah rawat jalan", subtitle: "Untuk area tindakan rawat jalan" },
+        { title: "Panti wreda", subtitle: "Untuk fasilitas dengan dukungan medis 24/7" },
+      ],
+    },
+    meta: {
+      title: "Beranda | Pengolahan limbah cair biomedis ECOKlien",
+      description: "Olah limbah cair biomedis sebelum keluar dari fasilitas Anda. Pengolahan elektrokimia canggih di lokasi untuk fasilitas layanan kesehatan dan laboratorium.",
+    },
+    homeFacilities: [
+      { title: "Rumah sakit", subtitle: "Limbah cair biomedis dari perawatan klinis." },
+      { title: "Laboratorium medis", subtitle: "Limbah cair dari proses laboratorium." },
+      { title: "Pusat diagnostik", subtitle: "Untuk fasilitas yang melakukan pengujian diagnostik." },
+      { title: "Fasilitas bedah", subtitle: "Limbah cair dari lingkungan perawatan bedah." },
+      { title: "Laboratorium penelitian", subtitle: "Untuk penelitian biomedis dan kegiatan laboratorium." },
+      { title: "Fasilitas layanan kesehatan lainnya", subtitle: "Tempat limbah cair biomedis dihasilkan." },
+    ],
+    faq: {
+      eyebrow: "PERTANYAAN UMUM",
+      title: "Sedikit lebih jelas.",
+      intro: "Hal-hal penting tentang ECOKlien, pendekatan pengolahannya, dan di mana sistem ini sesuai.",
+      items: [
+        {
+          question: "Apa itu ECOKlien?",
+          answer: "ECOKlien adalah sistem pengolahan limbah cair biomedis untuk fasilitas layanan kesehatan dan laboratorium. Sistem ini menggunakan teknologi elektrokimia canggih untuk mengolah dan mendisinfeksi limbah cair yang berpotensi terkontaminasi, dengan desain ringkas, modular, dan plug-and-play untuk pengolahan di lokasi.",
+        },
+        {
+          question: "Jenis limbah cair apa saja yang dapat diolah ECOKlien?",
+          answer: "ECOKlien dirancang untuk limbah cair yang berpotensi terkontaminasi dari kegiatan layanan kesehatan dan laboratorium, termasuk darah, cairan tubuh, limbah dialisis, urine, sputum, dan limbah cair dari proses laboratorium.",
+        },
+        {
+          question: "Apakah ECOKlien menggunakan pengolahan kimia konvensional?",
+          answer: "Tidak. ECOKlien menggunakan pendekatan elektrokimia untuk pengolahan dan disinfeksi, sehingga mengurangi ketergantungan pada dosis bahan kimia konvensional beserta penanganannya.",
+        },
+        {
+          question: "Untuk fasilitas apa saja ECOKlien dirancang?",
+          answer: "Rumah sakit, laboratorium medis dan penelitian, pusat diagnostik, fasilitas bedah, serta fasilitas layanan kesehatan lain yang menghasilkan limbah cair biomedis.",
+        },
+        {
+          question: "Dapatkah pengolahan dilakukan di dalam fasilitas kami?",
+          answer: "Ya. ECOKlien dibangun untuk pengolahan di lokasi, membawa pengolahan lebih dekat ke tempat limbah cair dihasilkan tanpa bergantung pada infrastruktur pengolahan yang besar dan rumit.",
+        },
+        {
+          question: "Bagaimana cara kami membahas konfigurasi yang tepat?",
+          answer: "Hubungi tim kami. Setiap fasilitas berbeda, sehingga konfigurasi yang tepat dibahas berdasarkan fasilitas Anda, kegiatannya, dan kebutuhan pengolahannya.",
         },
       ],
     },

@@ -129,6 +129,174 @@ export const photoGalleryMessages = defineMessages(
     cta: {
       title: "اكتشف كيف يمكن أن يتلاءم ECOKlien مع منشأتك.",
     },
+  },
+  // th
+  {
+    meta: {
+      title: "แกลเลอรีภาพ - EcoKlien | ระบบและสภาพแวดล้อมการใช้งาน",
+      description:
+        "รวมภาพระบบของ ECOKlien และสภาพแวดล้อมด้านการแพทย์และห้องปฏิบัติการที่ระบบออกแบบมาเพื่อรองรับ",
+    },
+    hero: {
+      breadcrumbHome: "หน้าแรก",
+      breadcrumbMedia: "สื่อ",
+      breadcrumbCurrent: "แกลเลอรีภาพ",
+      eyebrow: "แกลเลอรีภาพ",
+      titleLine1: "งานวิศวกรรม",
+      titleLine2: "ในอีกมุมมอง",
+      description:
+        "รวมภาพระบบของ ECOKlien และสภาพแวดล้อมด้านการแพทย์และห้องปฏิบัติการที่ระบบออกแบบมาเพื่อรองรับ",
+    },
+    grid: {
+      allEvents: "กิจกรรมทั้งหมด",
+      viewEvent: "ดูกิจกรรม",
+      eventPhotos: "ภาพกิจกรรม",
+      eventsCount: "{count} กิจกรรม",
+      searchPlaceholder: "ค้นหากิจกรรม ภาพ...",
+      clearSearch: "ล้างการค้นหา",
+      photosCount: "{count} ภาพ",
+      certificatesCount: "{count} ใบรับรอง",
+      videoCount: "{count} วิดีโอ",
+      relatedVideoCount: "{count} วิดีโอที่เกี่ยวข้อง",
+      videos: "วิดีโอ",
+      playVideo: "เล่นวิดีโอ",
+      watchOnYoutube: "ดูบน YouTube",
+      participationCertificates: "ใบรับรองการเข้าร่วม",
+      noResults: "ไม่พบกิจกรรมที่ตรงกับ “{query}”",
+      noResultsHint: "ลองใช้คำค้นอื่น หรือรีเซ็ตตัวกรองกิจกรรม",
+      resetFilters: "รีเซ็ตตัวกรอง",
+      footerNote:
+        "ภาพนิทรรศการ ใบรับรองการเข้าร่วม และสื่อต่าง ๆ บันทึกจากการเข้าร่วมงานระดับโลกและงานแสดงสินค้าในอุตสาหกรรมของ ECOKlien",
+    },
+    cta: {
+      title: "ดูว่า ECOKlien เหมาะกับสถานที่ของคุณอย่างไร",
+    },
+  },
+  // hi
+  {
+    meta: {
+      title: "फ़ोटो गैलरी - EcoKlien | सिस्टम और संस्थान परिवेश",
+      description:
+        "ECOKlien सिस्टम और उन स्वास्थ्य सेवा व प्रयोगशाला परिवेशों का दृश्य संग्रह, जिनके लिए इन्हें बनाया गया है।",
+    },
+    hero: {
+      breadcrumbHome: "होम",
+      breadcrumbMedia: "मीडिया",
+      breadcrumbCurrent: "फ़ोटो गैलरी",
+      eyebrow: "फ़ोटो गैलरी",
+      titleLine1: "इंजीनियरिंग,",
+      titleLine2: "एक नए नज़रिए से।",
+      description:
+        "ECOKlien सिस्टम और उन स्वास्थ्य सेवा व प्रयोगशाला परिवेशों का दृश्य संग्रह, जिनके लिए इन्हें बनाया गया है।",
+    },
+    grid: {
+      allEvents: "सभी कार्यक्रम",
+      viewEvent: "कार्यक्रम देखें",
+      eventPhotos: "कार्यक्रम की फ़ोटो",
+      eventsCount: "{count} कार्यक्रम",
+      searchPlaceholder: "कार्यक्रम, फ़ोटो खोजें...",
+      clearSearch: "खोज साफ़ करें",
+      photosCount: "{count} फ़ोटो",
+      certificatesCount: "{count} प्रमाणपत्र",
+      videoCount: "{count} वीडियो",
+      relatedVideoCount: "{count} संबंधित वीडियो",
+      videos: "वीडियो",
+      playVideo: "वीडियो चलाएँ",
+      watchOnYoutube: "YouTube पर देखें",
+      participationCertificates: "भागीदारी प्रमाणपत्र",
+      noResults: "“{query}” से मेल खाता कोई कार्यक्रम नहीं मिला।",
+      noResultsHint: "कोई दूसरा कीवर्ड आज़माएँ या कार्यक्रम फ़िल्टर रीसेट करें।",
+      resetFilters: "फ़िल्टर रीसेट करें",
+      footerNote:
+        "प्रदर्शनी की फ़ोटो, भागीदारी प्रमाणपत्र और मीडिया ECOKlien के वैश्विक कार्यक्रमों और उद्योग प्रदर्शनियों में भागीदारी से लिए गए हैं।",
+    },
+    cta: {
+      title: "देखें कि ECOKlien आपके संस्थान में कैसे उपयुक्त हो सकता है।",
+    },
+  },
+  // vi
+  {
+    meta: {
+      title: "Thư viện ảnh - EcoKlien | Hệ thống & Môi trường cơ sở",
+      description:
+        "Bộ sưu tập hình ảnh về các hệ thống ECOKlien cùng những môi trường y tế và phòng xét nghiệm mà chúng được thiết kế để phục vụ.",
+    },
+    hero: {
+      breadcrumbHome: "TRANG CHỦ",
+      breadcrumbMedia: "TRUYỀN THÔNG",
+      breadcrumbCurrent: "THƯ VIỆN ẢNH",
+      eyebrow: "THƯ VIỆN ẢNH",
+      titleLine1: "Kỹ thuật,",
+      titleLine2: "qua từng góc nhìn.",
+      description:
+        "Bộ sưu tập hình ảnh về các hệ thống ECOKlien cùng những môi trường y tế và phòng xét nghiệm mà chúng được thiết kế để phục vụ.",
+    },
+    grid: {
+      allEvents: "Tất cả sự kiện",
+      viewEvent: "Xem sự kiện",
+      eventPhotos: "ẢNH SỰ KIỆN",
+      eventsCount: "{count} SỰ KIỆN",
+      searchPlaceholder: "Tìm sự kiện, hình ảnh...",
+      clearSearch: "Xóa tìm kiếm",
+      photosCount: "{count} HÌNH ẢNH",
+      certificatesCount: "{count} CHỨNG NHẬN",
+      videoCount: "{count} VIDEO",
+      relatedVideoCount: "{count} VIDEO LIÊN QUAN",
+      videos: "VIDEO",
+      playVideo: "Phát video",
+      watchOnYoutube: "Xem trên YouTube",
+      participationCertificates: "CHỨNG NHẬN THAM GIA",
+      noResults: "Không tìm thấy sự kiện nào phù hợp với “{query}”.",
+      noResultsHint: "Hãy thử từ khóa khác hoặc đặt lại bộ lọc sự kiện.",
+      resetFilters: "Đặt lại bộ lọc",
+      footerNote:
+        "Hình ảnh triển lãm, chứng nhận tham gia và tư liệu truyền thông được ghi lại từ các sự kiện toàn cầu và triển lãm ngành mà ECOKlien đã tham dự.",
+    },
+    cta: {
+      title: "Tìm hiểu ECOKlien có thể phù hợp với cơ sở của bạn như thế nào.",
+    },
+  },
+  // id
+  {
+    meta: {
+      title: "Galeri Foto - EcoKlien | Sistem & Lingkungan Fasilitas",
+      description:
+        "Kumpulan visual sistem ECOKlien serta lingkungan layanan kesehatan dan laboratorium yang dilayaninya.",
+    },
+    hero: {
+      breadcrumbHome: "BERANDA",
+      breadcrumbMedia: "MEDIA",
+      breadcrumbCurrent: "GALERI FOTO",
+      eyebrow: "GALERI FOTO",
+      titleLine1: "Rekayasa,",
+      titleLine2: "dalam perspektif.",
+      description:
+        "Kumpulan visual sistem ECOKlien serta lingkungan layanan kesehatan dan laboratorium yang dilayaninya.",
+    },
+    grid: {
+      allEvents: "Semua acara",
+      viewEvent: "Lihat acara",
+      eventPhotos: "FOTO ACARA",
+      eventsCount: "{count} ACARA",
+      searchPlaceholder: "Cari acara, foto...",
+      clearSearch: "Hapus pencarian",
+      photosCount: "{count} FOTO",
+      certificatesCount: "{count} SERTIFIKAT",
+      videoCount: "{count} VIDEO",
+      relatedVideoCount: "{count} VIDEO TERKAIT",
+      videos: "VIDEO",
+      playVideo: "Putar video",
+      watchOnYoutube: "Tonton di YouTube",
+      participationCertificates: "SERTIFIKAT PARTISIPASI",
+      noResults: "Tidak ada acara yang cocok dengan “{query}”.",
+      noResultsHint: "Coba kata kunci lain atau atur ulang filter acara.",
+      resetFilters: "Atur ulang filter",
+      footerNote:
+        "Foto pameran, sertifikat partisipasi, dan media ini didokumentasikan dari keikutsertaan ECOKlien dalam berbagai acara global dan pameran industri.",
+    },
+    cta: {
+      title: "Lihat bagaimana ECOKlien dapat sesuai dengan fasilitas Anda.",
+    },
   }
 );
 
@@ -320,6 +488,258 @@ export const productGalleryMessages = defineMessages(
     cta: {
       title: "ما التهيئة المناسبة لمنشأتك؟",
     },
+  },
+  // th
+  {
+    meta: {
+      title: "แกลเลอรีผลิตภัณฑ์ - EcoKlien | รูปแบบระบบและรุ่น",
+      description:
+        "สำรวจระบบไฟฟ้าเคมีของ ECOKlien ตั้งแต่การบำบัดของเสียเหลวชีวการแพทย์ ณ แหล่งกำเนิด ไปจนถึงการบำบัดน้ำทิ้งโรงพยาบาล",
+    },
+    hero: {
+      breadcrumbHome: "หน้าแรก",
+      breadcrumbMedia: "สื่อ",
+      breadcrumbCurrent: "แกลเลอรีผลิตภัณฑ์",
+      eyebrow: "แกลเลอรีผลิตภัณฑ์",
+      titleLine1: "หนึ่งแพลตฟอร์ม",
+      titleLine2: "มองให้ใกล้ขึ้น",
+      description:
+        "สำรวจระบบไฟฟ้าเคมีของ ECOKlien ตั้งแต่การบำบัดของเสียเหลวชีวการแพทย์ ณ แหล่งกำเนิด ไปจนถึงการบำบัดน้ำทิ้งโรงพยาบาล",
+    },
+    grid: {
+      allProducts: "ผลิตภัณฑ์ทั้งหมด",
+      designedFor: "ออกแบบมาสำหรับ",
+      viewPhotos: "ดูภาพ",
+      productPhotos: "ภาพผลิตภัณฑ์",
+      cardsNote: "ภาพผลิตภัณฑ์แสดงให้เห็นกลุ่มระบบโดยรวม รูปแบบที่เหมาะสมจะพิจารณาตามแหล่งที่มา องค์ประกอบ และปริมาณของน้ำเสีย รวมถึงข้อกำหนดของสถานที่",
+      searchPlaceholder: "ค้นหามุมมอง มุมภาพ...",
+      clearSearch: "ล้างการค้นหา",
+      systemViewsCount: "{count} มุมมองระบบ",
+      configurationsCount: "{count} รูปแบบ",
+      viewSpecs: "ดูข้อมูลจำเพาะของระบบ",
+      noResults: "ไม่พบมุมมองระบบที่ตรงกับ “{query}”",
+      noResultsHint: "ลองใช้คำค้นอื่น หรือรีเซ็ตตัวกรองผลิตภัณฑ์",
+      resetFilters: "รีเซ็ตตัวกรอง",
+      footerNote:
+        "ภาพผลิตภัณฑ์แสดงมุมมองจริงของโครงสร้าง เครื่องปฏิกรณ์ภายใน แผงด้านหน้า และการเชื่อมต่อท่อของระบบบำบัดน้ำเสียแบบโมดูลาร์ของ ECOKlien",
+    },
+    tech: {
+      eyebrow: "ออกแบบเพื่อสถานที่ของคุณ",
+      titleLine1: "เทคโนโลยีจริงจัง",
+      titleLine2: "ขนาดใช้งานได้จริง",
+      description: "แนวทางการบำบัดภายในสถานที่ที่กะทัดรัด เป็นโมดูลาร์ และติดตั้งพร้อมใช้งาน",
+      familyAlt: "กลุ่มระบบ ECOKlien",
+      familyBadge: "ECOKlien / กลุ่มระบบ",
+      familyCaption: "แนวทางการบำบัดด้วยไฟฟ้าเคมีร่วมกัน",
+      sinkAlt: "อ่างรวบรวม ณ แหล่งกำเนิด",
+      sinkCaption: "ณ แหล่งกำเนิด / การรวบรวมของเสียเหลว",
+      features: {
+        compact: {
+          title: "ขนาดกะทัดรัด",
+          description: "ออกแบบอย่างประหยัดพื้นที่ เพื่อการบำบัดที่ใกล้จุดกำเนิดมากขึ้น",
+        },
+        modular: {
+          title: "รูปแบบโมดูลาร์",
+          description: "แนวทางที่ปรับให้เข้ากับความต้องการด้านการบำบัดของสถานที่ของคุณ",
+        },
+        plugAndPlay: {
+          title: "ติดตั้งพร้อมใช้งาน",
+          description: "ทำให้การบำบัดของเสียเหลวชีวการแพทย์ภายในสถานที่เป็นเรื่องที่ทำได้จริงมากขึ้น",
+        },
+      },
+    },
+    cta: {
+      title: "รูปแบบใดเหมาะกับสถานที่ของคุณ?",
+    },
+  },
+  // hi
+  {
+    meta: {
+      title: "उत्पाद गैलरी - EcoKlien | सिस्टम कॉन्फ़िगरेशन और मॉडल",
+      description:
+        "स्रोत पर बायोमेडिकल तरल अपशिष्ट उपचार से लेकर अस्पताल एफ्लुएंट उपचार तक, ECOKlien के इलेक्ट्रोकेमिकल सिस्टम देखें।",
+    },
+    hero: {
+      breadcrumbHome: "होम",
+      breadcrumbMedia: "मीडिया",
+      breadcrumbCurrent: "उत्पाद गैलरी",
+      eyebrow: "उत्पाद गैलरी",
+      titleLine1: "एक प्लेटफ़ॉर्म।",
+      titleLine2: "क़रीब से एक नज़र।",
+      description:
+        "स्रोत पर बायोमेडिकल तरल अपशिष्ट उपचार से लेकर अस्पताल एफ्लुएंट उपचार तक, ECOKlien के इलेक्ट्रोकेमिकल सिस्टम देखें।",
+    },
+    grid: {
+      allProducts: "सभी उत्पाद",
+      designedFor: "किसके लिए बना",
+      viewPhotos: "फ़ोटो देखें",
+      productPhotos: "उत्पाद की फ़ोटो",
+      cardsNote: "उत्पाद चित्र सिस्टम की रेंज दर्शाते हैं। उपयुक्त कॉन्फ़िगरेशन अपशिष्ट जल के स्रोत, संरचना, मात्रा और संस्थान की आवश्यकताओं के आधार पर तय किया जाता है।",
+      searchPlaceholder: "दृश्य, कोण खोजें...",
+      clearSearch: "खोज साफ़ करें",
+      systemViewsCount: "{count} सिस्टम दृश्य",
+      configurationsCount: "{count} कॉन्फ़िगरेशन",
+      viewSpecs: "सिस्टम विनिर्देश देखें",
+      noResults: "“{query}” से मेल खाता कोई सिस्टम दृश्य नहीं मिला।",
+      noResultsHint: "कोई दूसरा कीवर्ड आज़माएँ या उत्पाद फ़िल्टर रीसेट करें।",
+      resetFilters: "फ़िल्टर रीसेट करें",
+      footerNote:
+        "उत्पाद चित्रों में ECOKlien के मॉड्यूलर अपशिष्ट जल उपचार सिस्टम के वास्तविक बाहरी दृश्य, आंतरिक रिएक्टर, फ्रंट पैनल और प्लंबिंग कनेक्शन दिखाए गए हैं।",
+    },
+    tech: {
+      eyebrow: "आपके संस्थान के लिए इंजीनियर किया गया",
+      titleLine1: "गंभीर प्रौद्योगिकी।",
+      titleLine2: "व्यावहारिक आकार।",
+      description: "संस्थान के भीतर उपचार के लिए एक कॉम्पैक्ट, मॉड्यूलर और प्लग-एंड-प्ले तरीका।",
+      familyAlt: "ECOKlien सिस्टम श्रृंखला",
+      familyBadge: "ECOKlien / सिस्टम श्रृंखला",
+      familyCaption: "एक साझा इलेक्ट्रोकेमिकल उपचार पद्धति",
+      sinkAlt: "स्रोत पर संग्रहण सिंक",
+      sinkCaption: "स्रोत पर / तरल अपशिष्ट संग्रहण",
+      features: {
+        compact: {
+          title: "कॉम्पैक्ट आकार",
+          description: "अपशिष्ट उत्पन्न होने के स्थान के निकट उपचार के लिए कम जगह घेरने वाली इंजीनियरिंग।",
+        },
+        modular: {
+          title: "मॉड्यूलर कॉन्फ़िगरेशन",
+          description: "आपके संस्थान की उपचार आवश्यकताओं के अनुसार ढला तरीका।",
+        },
+        plugAndPlay: {
+          title: "प्लग-एंड-प्ले डिज़ाइन",
+          description: "ऑन-साइट बायोमेडिकल तरल अपशिष्ट उपचार को अधिक व्यावहारिक बनाता है।",
+        },
+      },
+    },
+    cta: {
+      title: "आपके संस्थान के लिए कौन-सा कॉन्फ़िगरेशन उपयुक्त है?",
+    },
+  },
+  // vi
+  {
+    meta: {
+      title: "Thư viện sản phẩm - EcoKlien | Cấu hình & Mẫu hệ thống",
+      description:
+        "Khám phá các hệ thống điện hóa của ECOKlien, từ xử lý chất thải lỏng y tế tại nguồn đến xử lý nước thải bệnh viện.",
+    },
+    hero: {
+      breadcrumbHome: "TRANG CHỦ",
+      breadcrumbMedia: "TRUYỀN THÔNG",
+      breadcrumbCurrent: "THƯ VIỆN SẢN PHẨM",
+      eyebrow: "THƯ VIỆN SẢN PHẨM",
+      titleLine1: "Một nền tảng.",
+      titleLine2: "Cận cảnh chi tiết.",
+      description:
+        "Khám phá các hệ thống điện hóa của ECOKlien, từ xử lý chất thải lỏng y tế tại nguồn đến xử lý nước thải bệnh viện.",
+    },
+    grid: {
+      allProducts: "Tất cả sản phẩm",
+      designedFor: "THIẾT KẾ CHO",
+      viewPhotos: "Xem ảnh",
+      productPhotos: "ẢNH SẢN PHẨM",
+      cardsNote: "Hình ảnh sản phẩm minh họa dải hệ thống. Cấu hình phù hợp sẽ được trao đổi dựa trên nguồn nước thải, thành phần, lưu lượng và yêu cầu của cơ sở.",
+      searchPlaceholder: "Tìm góc nhìn, góc chụp...",
+      clearSearch: "Xóa tìm kiếm",
+      systemViewsCount: "{count} GÓC NHÌN HỆ THỐNG",
+      configurationsCount: "{count} CẤU HÌNH",
+      viewSpecs: "Xem thông số hệ thống",
+      noResults: "Không tìm thấy góc nhìn hệ thống nào phù hợp với “{query}”.",
+      noResultsHint: "Hãy thử từ khóa khác hoặc đặt lại bộ lọc sản phẩm.",
+      resetFilters: "Đặt lại bộ lọc",
+      footerNote:
+        "Hình ảnh sản phẩm thể hiện chân thực kiến trúc tổng thể, lò phản ứng bên trong, bảng điều khiển phía trước và các đầu nối đường ống của hệ thống xử lý nước thải dạng module ECOKlien.",
+    },
+    tech: {
+      eyebrow: "THIẾT KẾ CHO CƠ SỞ CỦA BẠN",
+      titleLine1: "Công nghệ nghiêm túc.",
+      titleLine2: "Kích thước thực tế.",
+      description: "Giải pháp xử lý ngay trong cơ sở: nhỏ gọn, dạng module và lắp đặt là chạy.",
+      familyAlt: "Dòng hệ thống ECOKlien",
+      familyBadge: "ECOKlien / DÒNG HỆ THỐNG",
+      familyCaption: "CHUNG MỘT PHƯƠNG PHÁP XỬ LÝ ĐIỆN HÓA",
+      sinkAlt: "Bồn thu gom tại nguồn",
+      sinkCaption: "TẠI NGUỒN / THU GOM CHẤT THẢI LỎNG",
+      features: {
+        compact: {
+          title: "Thiết kế nhỏ gọn",
+          description: "Kỹ thuật tối ưu không gian, đưa việc xử lý đến gần nơi phát sinh hơn.",
+        },
+        modular: {
+          title: "Cấu hình dạng module",
+          description: "Giải pháp được điều chỉnh theo nhu cầu xử lý của cơ sở bạn.",
+        },
+        plugAndPlay: {
+          title: "Lắp đặt là chạy",
+          description: "Giúp việc xử lý chất thải lỏng y tế tại chỗ trở nên thiết thực hơn.",
+        },
+      },
+    },
+    cta: {
+      title: "Cấu hình nào phù hợp với cơ sở của bạn?",
+    },
+  },
+  // id
+  {
+    meta: {
+      title: "Galeri Produk - EcoKlien | Konfigurasi & Model Sistem",
+      description:
+        "Jelajahi sistem elektrokimia ECOKlien, mulai dari pengolahan limbah cair biomedis di titik sumber hingga pengolahan efluen rumah sakit.",
+    },
+    hero: {
+      breadcrumbHome: "BERANDA",
+      breadcrumbMedia: "MEDIA",
+      breadcrumbCurrent: "GALERI PRODUK",
+      eyebrow: "GALERI PRODUK",
+      titleLine1: "Satu platform.",
+      titleLine2: "Lihat lebih dekat.",
+      description:
+        "Jelajahi sistem elektrokimia ECOKlien, mulai dari pengolahan limbah cair biomedis di titik sumber hingga pengolahan efluen rumah sakit.",
+    },
+    grid: {
+      allProducts: "Semua produk",
+      designedFor: "DIRANCANG UNTUK",
+      viewPhotos: "Lihat foto",
+      productPhotos: "FOTO PRODUK",
+      cardsNote: "Gambar produk menggambarkan rangkaian sistem. Konfigurasi yang tepat dibahas berdasarkan sumber, komposisi, dan volume air limbah serta kebutuhan fasilitas.",
+      searchPlaceholder: "Cari tampilan, sudut...",
+      clearSearch: "Hapus pencarian",
+      systemViewsCount: "{count} TAMPILAN SISTEM",
+      configurationsCount: "{count} KONFIGURASI",
+      viewSpecs: "Lihat spesifikasi sistem",
+      noResults: "Tidak ada tampilan sistem yang cocok dengan “{query}”.",
+      noResultsHint: "Coba kata kunci lain atau atur ulang filter produk.",
+      resetFilters: "Atur ulang filter",
+      footerNote:
+        "Gambar produk menampilkan tampilan arsitektural asli, reaktor internal, panel depan, dan sambungan perpipaan dari sistem pengolahan air limbah modular ECOKlien.",
+    },
+    tech: {
+      eyebrow: "DIREKAYASA UNTUK FASILITAS ANDA",
+      titleLine1: "Teknologi serius.",
+      titleLine2: "Ukuran yang praktis.",
+      description: "Pendekatan pengolahan yang ringkas, modular, dan plug-and-play di dalam fasilitas.",
+      familyAlt: "Keluarga Sistem ECOKlien",
+      familyBadge: "ECOKlien / KELUARGA SISTEM",
+      familyCaption: "SATU PENDEKATAN PENGOLAHAN ELEKTROKIMIA YANG SAMA",
+      sinkAlt: "Wastafel Pengumpulan di Titik Sumber",
+      sinkCaption: "TITIK SUMBER / PENGUMPULAN LIMBAH CAIR",
+      features: {
+        compact: {
+          title: "Tapak ringkas",
+          description: "Rekayasa hemat ruang untuk pengolahan yang lebih dekat dengan sumber limbah.",
+        },
+        modular: {
+          title: "Konfigurasi modular",
+          description: "Pendekatan yang disesuaikan dengan kebutuhan pengolahan fasilitas Anda.",
+        },
+        plugAndPlay: {
+          title: "Desain plug-and-play",
+          description: "Menjadikan pengolahan limbah cair biomedis di lokasi lebih praktis.",
+        },
+      },
+    },
+    cta: {
+      title: "Konfigurasi mana yang sesuai dengan fasilitas Anda?",
+    },
   }
 );
 
@@ -345,6 +765,38 @@ export const galleryLightboxMessages = defineMessages(
     close: "إغلاق الصورة",
     previous: "الصورة السابقة",
     next: "الصورة التالية",
+  },
+  // th
+  {
+    fallbackTitle: "ตัวอย่างแกลเลอรี",
+    fallbackAlt: "ตัวอย่างแกลเลอรี",
+    close: "ปิดภาพ",
+    previous: "ภาพก่อนหน้า",
+    next: "ภาพถัดไป",
+  },
+  // hi
+  {
+    fallbackTitle: "गैलरी पूर्वावलोकन",
+    fallbackAlt: "गैलरी पूर्वावलोकन",
+    close: "चित्र बंद करें",
+    previous: "पिछली फ़ोटो",
+    next: "अगली फ़ोटो",
+  },
+  // vi
+  {
+    fallbackTitle: "Xem trước thư viện",
+    fallbackAlt: "Xem trước thư viện",
+    close: "Đóng ảnh",
+    previous: "Ảnh trước",
+    next: "Ảnh tiếp theo",
+  },
+  // id
+  {
+    fallbackTitle: "Pratinjau Galeri",
+    fallbackAlt: "Pratinjau galeri",
+    close: "Tutup gambar",
+    previous: "Foto sebelumnya",
+    next: "Foto berikutnya",
   }
 );
 

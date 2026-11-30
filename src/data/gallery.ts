@@ -401,15 +401,16 @@ export interface GalleryTranslations {
   galleryCertificates: TextOf<Pick<CertificateItem, "id" | "title" | "eyebrow">, "id">[];
 }
 
-const galleryTranslations: Record<TranslatedLocale, GalleryTranslations> = {
+// Languages without a content file yet (th, hi, vi, id) show the English captions.
+const galleryTranslations: Partial<Record<TranslatedLocale, GalleryTranslations>> = {
   es: galleryEs,
   ar: galleryAr,
 };
 
 /** Product gallery items in the given language (untranslated items fall back to English). */
 export function getProductGalleryItems(locale: Locale): ProductGalleryItem[] {
-  if (locale === "en") return productGalleryItems;
-  const tr = galleryTranslations[locale].productGallery;
+  const tr = locale === "en" ? undefined : galleryTranslations[locale]?.productGallery;
+  if (!tr) return productGalleryItems;
   const topLevel = tr.map(({ views: _views, ...rest }) => rest); // eslint-disable-line @typescript-eslint/no-unused-vars
   return localizeList(locale, productGalleryItems, { [locale]: topLevel }, "id").map((item) => ({
     ...item,
@@ -419,8 +420,8 @@ export function getProductGalleryItems(locale: Locale): ProductGalleryItem[] {
 
 /** Photo gallery events (with photos, video and certificates) in the given language. */
 export function getGalleryEvents(locale: Locale): EventItem[] {
-  if (locale === "en") return galleryEvents;
-  const tr = galleryTranslations[locale];
+  const tr = locale === "en" ? undefined : galleryTranslations[locale];
+  if (!tr) return galleryEvents;
   return localizeList(locale, galleryEvents, { [locale]: tr.galleryEvents }, "id").map((event) => ({
     ...event,
     photos: localizeList(locale, event.photos, { [locale]: tr.galleryPhotos }, "id"),

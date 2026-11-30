@@ -197,5 +197,221 @@ export const glossaryMessages = defineMessages(
       backToGlossary: "→ العودة إلى المسرد",
       readDefinition: "اقرأ التعريف",
     },
+  },
+  // th
+  {
+    meta: {
+      title: "อภิธานศัพท์ - EcoKlien | อภิธานศัพท์ชีวการแพทย์",
+      description:
+        "คำศัพท์สำคัญเกี่ยวกับของเสียเหลวชีวการแพทย์ น้ำเสียโรงพยาบาล การดื้อยาต้านจุลชีพ BOD ตะกอน และโรคที่มีน้ำเป็นสื่อ",
+      termTitle: (title: string) => `${title} - อภิธานศัพท์ EcoKlien`,
+    },
+    breadcrumb: {
+      home: "หน้าแรก",
+      media: "สื่อ",
+      glossary: "อภิธานศัพท์",
+    },
+    hero: {
+      eyebrow: "อภิธานศัพท์",
+      titleLines: ["อภิธานศัพท์", "ชีวการแพทย์"],
+      description:
+        "ทำความเข้าใจคำศัพท์เบื้องหลังการดูแลสุขภาพที่ปลอดภัยยิ่งขึ้น สำรวจคำสำคัญด้านของเสียชีวการแพทย์ น้ำ และการบำบัด",
+    },
+    index: {
+      searchPlaceholder: "ค้นหาในอภิธานศัพท์...",
+      searchLabel: "ค้นหาในอภิธานศัพท์",
+      clearSearch: "ล้างการค้นหา",
+      termCount: (n: number) => `${n} คำศัพท์`,
+      letterFilterLabel: "กรองตามตัวอักษร",
+      allTerms: "คำศัพท์ทั้งหมด",
+      title: "สำรวจคำศัพท์",
+      definitionCount: (n: number) => `A–Z / ${n} คำนิยาม`,
+      emptyTitle: (query: string) => `ไม่พบคำศัพท์ที่ตรงกับ “${query}”`,
+      emptyHint: "ลองใช้คำค้นอื่น หรือรีเซ็ตตัวกรองตัวอักษร",
+      showAll: "แสดงคำศัพท์ทั้งหมด",
+      footnoteAll: (total: number) => `แสดงคำศัพท์ทั้งหมด ${total} คำจากอภิธานศัพท์ชีวการแพทย์ของ ECOKlien`,
+      footnoteSome: (shown: number, total: number) =>
+        `แสดง ${shown} จาก ${total} คำศัพท์ในอภิธานศัพท์ชีวการแพทย์ของ ECOKlien`,
+    },
+    term: {
+      eyebrow: "อภิธานศัพท์ชีวการแพทย์",
+      termGuide: "คู่มือคำศัพท์",
+      inSimpleTerms: "อธิบายแบบง่าย",
+      inThisGuide: "ในคู่มือนี้",
+      sidebarTitleLines: ["ความชัดเจน", "สำหรับสถานที่ของคุณ"],
+      sidebarText: "มีคำถามเกี่ยวกับของเสียหรือข้อกำหนดการบำบัดของคุณ? พูดคุยกับทีมงานของเรา",
+      contactUs: "ติดต่อเรา",
+      sourcesTitle: "แหล่งอ้างอิงและอ่านเพิ่มเติม",
+      sourcesNav: "แหล่งอ้างอิง",
+      disclaimer:
+        "อภิธานศัพท์นี้จัดทำขึ้นเพื่อให้ความรู้ทั่วไป การบำบัด การปล่อยทิ้ง และการนำกลับมาใช้ใหม่ ต้องเป็นไปตามกฎหมายท้องถิ่นที่เกี่ยวข้องและข้อกำหนดเฉพาะของแต่ละสถานที่",
+      previousTerm: "คำก่อนหน้า",
+      nextTerm: "คำถัดไป",
+      keepExploring: "สำรวจต่อ",
+      backToGlossary: "← กลับไปที่อภิธานศัพท์",
+      readDefinition: "อ่านคำนิยาม",
+    },
+  },
+  // hi
+  {
+    meta: {
+      title: "शब्दावली - EcoKlien | बायोमेडिकल शब्दावली",
+      description:
+        "बायोमेडिकल तरल अपशिष्ट, अस्पताल अपशिष्ट जल, रोगाणुरोधी प्रतिरोध, BOD, स्लज और जलजनित रोगों से जुड़े प्रमुख शब्द।",
+      termTitle: (title: string) => `${title} - EcoKlien शब्दावली`,
+    },
+    breadcrumb: {
+      home: "होम",
+      media: "मीडिया",
+      glossary: "शब्दावली",
+    },
+    hero: {
+      eyebrow: "शब्दावली",
+      titleLines: ["बायोमेडिकल", "शब्दावली।"],
+      description:
+        "सुरक्षित स्वास्थ्य सेवा से जुड़े शब्दों की स्पष्ट समझ। बायोमेडिकल अपशिष्ट, जल और उपचार के प्रमुख शब्द जानें।",
+    },
+    index: {
+      searchPlaceholder: "शब्दावली में खोजें...",
+      searchLabel: "शब्दावली में खोजें",
+      clearSearch: "खोज साफ़ करें",
+      termCount: (n: number) => `${n} शब्द`,
+      letterFilterLabel: "अक्षर के अनुसार फ़िल्टर करें",
+      allTerms: "सभी शब्द",
+      title: "शब्दों को जानें।",
+      definitionCount: (n: number) => `A–Z / ${n} परिभाषाएँ`,
+      emptyTitle: (query: string) => `आपकी खोज “${query}” से कोई शब्द मेल नहीं खाता।`,
+      emptyHint: "कोई दूसरा कीवर्ड आज़माएँ या अक्षर फ़िल्टर रीसेट करें।",
+      showAll: "सभी शब्द दिखाएँ",
+      footnoteAll: (total: number) => `ECOKlien बायोमेडिकल शब्दावली के सभी ${total} शब्द दिखाए जा रहे हैं।`,
+      footnoteSome: (shown: number, total: number) =>
+        `ECOKlien बायोमेडिकल शब्दावली के ${total} में से ${shown} शब्द दिखाए जा रहे हैं।`,
+    },
+    term: {
+      eyebrow: "बायोमेडिकल शब्दावली",
+      termGuide: "शब्द मार्गदर्शिका",
+      inSimpleTerms: "सरल शब्दों में",
+      inThisGuide: "इस मार्गदर्शिका में",
+      sidebarTitleLines: ["आपके संस्थान के लिए", "स्पष्टता।"],
+      sidebarText: "अपनी अपशिष्ट धारा या उपचार आवश्यकताओं के बारे में कोई प्रश्न है? हमारी टीम से बात करें।",
+      contactUs: "संपर्क करें",
+      sourcesTitle: "स्रोत और आगे पढ़ें",
+      sourcesNav: "स्रोत",
+      disclaimer:
+        "यह शब्दावली सामान्य जानकारी के लिए है। उपचार, निस्सरण और पुन: उपयोग लागू स्थानीय नियमों और संस्थान-विशिष्ट आवश्यकताओं के अनुरूप होना चाहिए।",
+      previousTerm: "पिछला शब्द",
+      nextTerm: "अगला शब्द",
+      keepExploring: "और जानें।",
+      backToGlossary: "← शब्दावली पर वापस जाएँ",
+      readDefinition: "परिभाषा पढ़ें",
+    },
+  },
+  // vi
+  {
+    meta: {
+      title: "Thuật ngữ - EcoKlien | Từ điển thuật ngữ y sinh",
+      description:
+        "Các thuật ngữ chính về chất thải lỏng y tế, nước thải bệnh viện, kháng kháng sinh, BOD, bùn thải và các bệnh lây truyền qua nước.",
+      termTitle: (title: string) => `${title} - Thuật ngữ EcoKlien`,
+    },
+    breadcrumb: {
+      home: "TRANG CHỦ",
+      media: "TRUYỀN THÔNG",
+      glossary: "THUẬT NGỮ",
+    },
+    hero: {
+      eyebrow: "THUẬT NGỮ",
+      titleLines: ["Từ điển", "thuật ngữ y sinh."],
+      description:
+        "Hiểu rõ hơn những thuật ngữ đằng sau một nền y tế an toàn hơn. Khám phá các thuật ngữ chính về chất thải y tế, nước và xử lý.",
+    },
+    index: {
+      searchPlaceholder: "Tìm trong từ điển thuật ngữ...",
+      searchLabel: "Tìm trong từ điển thuật ngữ",
+      clearSearch: "Xóa tìm kiếm",
+      termCount: (n: number) => `${n} THUẬT NGỮ`,
+      letterFilterLabel: "Lọc theo chữ cái",
+      allTerms: "Tất cả thuật ngữ",
+      title: "Khám phá các thuật ngữ.",
+      definitionCount: (n: number) => `A–Z / ${n} ĐỊNH NGHĨA`,
+      emptyTitle: (query: string) => `Không có thuật ngữ nào khớp với “${query}”.`,
+      emptyHint: "Hãy thử từ khóa khác hoặc đặt lại bộ lọc chữ cái.",
+      showAll: "Hiển thị tất cả thuật ngữ",
+      footnoteAll: (total: number) => `Đang hiển thị tất cả ${total} thuật ngữ trong từ điển y sinh ECOKlien.`,
+      footnoteSome: (shown: number, total: number) =>
+        `Đang hiển thị ${shown} trên ${total} thuật ngữ trong từ điển y sinh ECOKlien.`,
+    },
+    term: {
+      eyebrow: "TỪ ĐIỂN THUẬT NGỮ Y SINH",
+      termGuide: "HƯỚNG DẪN THUẬT NGỮ",
+      inSimpleTerms: "NÓI ĐƠN GIẢN",
+      inThisGuide: "TRONG HƯỚNG DẪN NÀY",
+      sidebarTitleLines: ["Rõ ràng cho", "cơ sở của bạn."],
+      sidebarText: "Bạn có câu hỏi về dòng chất thải hoặc yêu cầu xử lý của mình? Hãy trao đổi với đội ngũ của chúng tôi.",
+      contactUs: "Liên hệ",
+      sourcesTitle: "Nguồn & tài liệu tham khảo",
+      sourcesNav: "Nguồn",
+      disclaimer:
+        "Từ điển thuật ngữ này chỉ nhằm mục đích nâng cao nhận thức chung. Việc xử lý, xả thải và tái sử dụng phải tuân thủ các quy định hiện hành tại địa phương và yêu cầu riêng của từng cơ sở.",
+      previousTerm: "THUẬT NGỮ TRƯỚC",
+      nextTerm: "THUẬT NGỮ TIẾP THEO",
+      keepExploring: "Tiếp tục khám phá.",
+      backToGlossary: "← Quay lại từ điển thuật ngữ",
+      readDefinition: "Đọc định nghĩa",
+    },
+  },
+  // id
+  {
+    meta: {
+      title: "Glosarium - EcoKlien | Glosarium Biomedis",
+      description:
+        "Istilah-istilah kunci seputar limbah cair biomedis, air limbah rumah sakit, resistansi antimikroba, BOD, lumpur, dan penyakit yang ditularkan melalui air.",
+      termTitle: (title: string) => `${title} - Glosarium EcoKlien`,
+    },
+    breadcrumb: {
+      home: "BERANDA",
+      media: "MEDIA",
+      glossary: "GLOSARIUM",
+    },
+    hero: {
+      eyebrow: "GLOSARIUM",
+      titleLines: ["Glosarium", "biomedis."],
+      description:
+        "Pemahaman yang lebih jelas tentang istilah-istilah di balik layanan kesehatan yang lebih aman. Jelajahi istilah kunci seputar limbah biomedis, air, dan pengolahan.",
+    },
+    index: {
+      searchPlaceholder: "Cari di glosarium...",
+      searchLabel: "Cari di glosarium",
+      clearSearch: "Hapus pencarian",
+      termCount: (n: number) => `${n} ISTILAH`,
+      letterFilterLabel: "Filter berdasarkan huruf",
+      allTerms: "Semua istilah",
+      title: "Jelajahi istilahnya.",
+      definitionCount: (n: number) => `A–Z / ${n} DEFINISI`,
+      emptyTitle: (query: string) => `Tidak ada istilah yang cocok dengan pencarian “${query}”.`,
+      emptyHint: "Coba kata kunci lain atau atur ulang filter huruf.",
+      showAll: "Tampilkan semua istilah",
+      footnoteAll: (total: number) => `Menampilkan seluruh ${total} istilah dari glosarium biomedis ECOKlien.`,
+      footnoteSome: (shown: number, total: number) =>
+        `Menampilkan ${shown} dari ${total} istilah dari glosarium biomedis ECOKlien.`,
+    },
+    term: {
+      eyebrow: "GLOSARIUM BIOMEDIS",
+      termGuide: "PANDUAN ISTILAH",
+      inSimpleTerms: "SECARA SEDERHANA",
+      inThisGuide: "DALAM PANDUAN INI",
+      sidebarTitleLines: ["Kejelasan untuk", "fasilitas Anda."],
+      sidebarText: "Punya pertanyaan tentang aliran limbah atau kebutuhan pengolahan Anda? Bicarakan dengan tim kami.",
+      contactUs: "Hubungi Kami",
+      sourcesTitle: "Sumber & bacaan lanjutan",
+      sourcesNav: "Sumber",
+      disclaimer:
+        "Glosarium ini ditujukan sebagai informasi umum. Pengolahan, pembuangan, dan pemanfaatan ulang harus memenuhi peraturan setempat yang berlaku serta persyaratan khusus fasilitas.",
+      previousTerm: "ISTILAH SEBELUMNYA",
+      nextTerm: "ISTILAH BERIKUTNYA",
+      keepExploring: "Terus jelajahi.",
+      backToGlossary: "← Kembali ke glosarium",
+      readDefinition: "Baca definisi",
+    },
   }
 );

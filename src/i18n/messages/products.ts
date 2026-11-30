@@ -116,5 +116,157 @@ export const productMessages = defineMessages(
         close: "إغلاق",
       },
     },
+  },
+  // th
+  {
+    technology: {
+      eyebrow: "ผลิตภัณฑ์",
+      headingLines: ["พบกับ BML ของ ECOKlien — หนึ่งระบบ", "หลายขั้นตอนการบำบัด"],
+      imageTag: "ECOKlien / ระบบบำบัดของเสียเหลวชีวการแพทย์",
+    },
+    flow: {
+      backgroundAlt: "พื้นหลังระลอกของเหลวในการบำบัด",
+      fluidAlt: "ของเหลวชีวภาพกระเซ็น",
+      fluidsHeadingLines: ["ตั้งแต่เลือด", "ถึงสารคัดหลั่ง"],
+      streams: {
+        lab: "กระบวนการในห้องปฏิบัติการ",
+        dialysis: "ของเสียจากการฟอกไต",
+        sputum: "เสมหะ",
+        urine: "ปัสสาวะ",
+        blood: "เลือด",
+        fluids: "สารคัดหลั่ง",
+      },
+    },
+    configurations: {
+      modelName: "ชื่อรุ่น",
+      capacity: "กำลังการบำบัด (LPD)",
+      modelType: "ประเภทรุ่น",
+      types: { economy: "อีโคโนมี", mini: "มินิ", commercial: "เชิงพาณิชย์" },
+      parameters: "พารามิเตอร์",
+      liquidWaste: "ของเสียเหลว",
+      rawEffluent: "น้ำเสีย (น้ำทิ้งดิบ)",
+      flowRate: "อัตราการไหล (ลิตร/ชั่วโมง)",
+      treatedWater: "น้ำที่ผ่านการบำบัด",
+      ctaImageAlt: "ระบบ ECOKlien ในห้องปฏิบัติการ",
+      brochure: {
+        title: "ดาวน์โหลดโบรชัวร์",
+        description: "กรอกรายละเอียดเพื่อดาวน์โหลดโบรชัวร์ {product} หรือส่งคำถามถึงเรา",
+        close: "ปิด",
+      },
+    },
+  },
+  // hi
+  {
+    technology: {
+      eyebrow: "उत्पाद",
+      headingLines: ["मिलिए ECOKlien के BML से — एक सिस्टम।", "उपचार के कई चरण।"],
+      imageTag: "ECOKlien / बायोमेडिकल तरल अपशिष्ट उपचार सिस्टम",
+    },
+    flow: {
+      backgroundAlt: "द्रव तरंगों वाली उपचार पृष्ठभूमि",
+      fluidAlt: "जैव-अपशिष्ट द्रव की छींटें",
+      fluidsHeadingLines: ["रक्त से लेकर शारीरिक", "द्रवों तक।"],
+      streams: {
+        lab: "प्रयोगशाला प्रक्रियाएँ",
+        dialysis: "डायलिसिस अपशिष्ट",
+        sputum: "बलगम",
+        urine: "मूत्र",
+        blood: "रक्त",
+        fluids: "शारीरिक द्रव",
+      },
+    },
+    configurations: {
+      modelName: "मॉडल का नाम",
+      capacity: "उपचार क्षमता (LPD)",
+      modelType: "मॉडल प्रकार",
+      types: { economy: "इकोनॉमी", mini: "मिनी", commercial: "कमर्शियल" },
+      parameters: "मापदंड",
+      liquidWaste: "तरल अपशिष्ट",
+      rawEffluent: "अपशिष्ट जल (अनुपचारित एफ्लुएंट)",
+      flowRate: "प्रवाह दर (लीटर/घंटा)",
+      treatedWater: "उपचारित जल",
+      ctaImageAlt: "प्रयोगशाला में स्थापित ECOKlien सिस्टम",
+      brochure: {
+        title: "ब्रोशर डाउनलोड करें",
+        description: "{product} ब्रोशर डाउनलोड करने के लिए अपना विवरण भरें, या हमसे कोई प्रश्न पूछें।",
+        close: "बंद करें",
+      },
+    },
+  },
+  // vi
+  {
+    technology: {
+      eyebrow: "SẢN PHẨM",
+      headingLines: ["Giới thiệu BML của ECOKlien — Một hệ thống.", "Nhiều giai đoạn xử lý."],
+      imageTag: "ECOKlien / Hệ thống xử lý chất thải lỏng y tế",
+    },
+    flow: {
+      backgroundAlt: "Nền gợn sóng chất lỏng xử lý",
+      fluidAlt: "Chất lỏng thải sinh học bắn tung",
+      fluidsHeadingLines: ["Từ máu đến", "dịch cơ thể."],
+      streams: {
+        lab: "Quy trình xét nghiệm",
+        dialysis: "Chất thải lọc máu",
+        sputum: "Đờm",
+        urine: "Nước tiểu",
+        blood: "Máu",
+        fluids: "Dịch cơ thể",
+      },
+    },
+    configurations: {
+      modelName: "Tên mẫu",
+      capacity: "Công suất xử lý (LPD)",
+      modelType: "Loại mẫu",
+      types: { economy: "Tiết kiệm", mini: "Mini", commercial: "Thương mại" },
+      parameters: "Thông số",
+      liquidWaste: "Chất thải lỏng",
+      rawEffluent: "Nước thải (chưa xử lý)",
+      flowRate: "Lưu lượng (L/giờ)",
+      treatedWater: "Nước sau xử lý",
+      ctaImageAlt: "Hệ thống ECOKlien trong phòng xét nghiệm",
+      brochure: {
+        title: "Tải brochure",
+        description: "Điền thông tin để tải brochure {product}, hoặc gửi câu hỏi cho chúng tôi.",
+        close: "Đóng",
+      },
+    },
+  },
+  // id
+  {
+    technology: {
+      eyebrow: "PRODUK KAMI",
+      headingLines: ["Kenali BML dari ECOKlien — Satu sistem.", "Beragam tahap pengolahan."],
+      imageTag: "ECOKlien / Sistem pengolahan limbah cair biomedis",
+    },
+    flow: {
+      backgroundAlt: "Latar belakang riak cairan pengolahan",
+      fluidAlt: "Percikan cairan limbah biologis",
+      fluidsHeadingLines: ["Dari darah hingga", "cairan tubuh."],
+      streams: {
+        lab: "Proses laboratorium",
+        dialysis: "Limbah dialisis",
+        sputum: "Sputum",
+        urine: "Urine",
+        blood: "Darah",
+        fluids: "Cairan tubuh",
+      },
+    },
+    configurations: {
+      modelName: "Nama model",
+      capacity: "Kapasitas pengolahan (LPD)",
+      modelType: "Tipe model",
+      types: { economy: "Ekonomi", mini: "Mini", commercial: "Komersial" },
+      parameters: "Parameter",
+      liquidWaste: "Limbah cair",
+      rawEffluent: "Air limbah (efluen mentah)",
+      flowRate: "Laju alir (L/jam)",
+      treatedWater: "Air hasil olahan",
+      ctaImageAlt: "Sistem ECOKlien di lingkungan laboratorium",
+      brochure: {
+        title: "Unduh brosur",
+        description: "Isi data Anda untuk mengunduh brosur {product}, atau ajukan pertanyaan kepada kami.",
+        close: "Tutup",
+      },
+    },
   }
 );
